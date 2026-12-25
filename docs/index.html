@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UrbaIQ: two cameras froze</title>
+<meta name="description" content="The same city twice. In one of them, traffic lights check each other.">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ground:#dfe7d3;--road:#fff;--ink:#17281d;--soft:#4b5f51;--go:#1d6b4a;--stop:#d8321f;--sign:#0b5b3a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 17px/1.5 Overpass,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:30px 20px 70px}
+.sign{background:var(--sign);color:#fff;border-radius:14px;padding:22px 26px;box-shadow:inset 0 0 0 3px var(--sign),inset 0 0 0 6px #fff}
+h1{font-size:clamp(2.1rem,6.5vw,4.2rem);line-height:.98;letter-spacing:-.025em;font-weight:900;margin:0}
+.sign p{font-size:clamp(1.05rem,2.2vw,1.3rem);margin:.6em 0 0;max-width:46ch}
+.two{display:grid;gap:26px;margin-top:24px}
+h2{font-size:1.35rem;line-height:1.15;font-weight:800;margin:0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:8px}
+.stopped{text-align:right;line-height:1.05;white-space:nowrap}
+.stopped b{display:block;font-size:2.3rem;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.bad .stopped b{color:var(--stop)}.good .stopped b{color:var(--go)}
+canvas{display:block;width:100%;aspect-ratio:1;border-radius:10px;background:#c9d6b8}
+.news{min-height:3em;margin:8px 0 0;color:var(--soft)}
+.bar{position:sticky;bottom:0;display:flex;gap:16px;align-items:center;background:var(--ground);padding:14px 0;margin-top:6px}
+button{font:inherit;font-weight:800;background:var(--ink);color:#fff;border:0;border-radius:99px;padding:10px 22px;cursor:pointer;min-width:6.2em}
+input{flex:1;accent-color:var(--sign);min-width:0}
+time{font-weight:800;font-variant-numeric:tabular-nums}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;color:var(--soft)}
+.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px}
+section{margin-top:44px;max-width:64ch}
+a{color:var(--sign);font-weight:700}
+:focus-visible{outline:3px solid var(--stop);outline-offset:3px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="sign"><h1>Two cameras froze</h1><p>The same city, the same cars, the same two broken cameras. In one city, traffic lights check each other.</p></div>
+<div class="two">
+<div class="bad"><div class="head"><h2>Each light trusts its own camera</h2><div class="stopped"><b id="n0">0</b>cars stopped</div></div><canvas id="c0"></canvas><p class="news" id="t0"></p></div>
+<div class="good"><div class="head"><h2>Neighbours check each other</h2><div class="stopped"><b id="n1">0</b>cars stopped</div></div><canvas id="c1"></canvas><p class="news" id="t1"></p></div>
+</div>
+<div class="bar"><button id="play">Pause</button><input id="at" type="range" min="0" value="0" aria-label="Time"><time id="clock"></time></div>
+<p class="key"><span><i style="background:var(--go)"></i>Moving</span><span><i style="background:var(--stop)"></i>Stopped</span><span><i style="background:none;border:3px solid var(--stop)"></i>Frozen camera, still believed</span><span><i style="background:none;border:3px solid #1b4fc0"></i>Caught by its neighbours</span></p>
+<section>
+<p>A frozen camera keeps showing the same picture. The light believes it, and always helps the same road. The neighbours notice: "we sent you ten cars, and you say that nobody came."</p>
+<p>This is one hour of simulated traffic. The left city is not naive: it has the safety timer of real controllers, so nobody waits for ever. The measures on many hours, and what did not work, are in <a href="https://github.com/Bartal-Mohamed-Amine/urbaiq">the project</a>.</p>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id),still=matchMedia('(prefers-reduced-motion:reduce)').matches
+let film,time=0,playing=!still,last
+function unpack(city){
+  const raw=Uint8Array.from(atob(city.cars),c=>c.charCodeAt(0)),data=new Uint16Array(raw.buffer);let at=0
+  city.frames=city.counts.map(n=>{const cars=new Map();for(let k=0;k<n;k++,at+=3)cars.set(data[at],[data[at+1]/2,(data[at+2]&0x7fff)/2,data[at+2]>>15]);return cars})
+}
+function draw(canvas,city,k,part){
+  const box=canvas.clientWidth*devicePixelRatio;if(canvas.width!=Math.round(box))canvas.width=canvas.height=Math.round(box)
+  const g=canvas.getContext('2d'),z=canvas.width/film.size[0],X=x=>(x-film.origin[0])*z,Y=y=>canvas.height-(y-film.origin[1])*z
+  g.clearRect(0,0,canvas.width,canvas.height)
+  const rows=[...new Set(Object.values(film.lights).map(p=>p[1]))],columns=[...new Set(Object.values(film.lights).map(p=>p[0]))]
+  g.fillStyle='#fff';for(const y of rows)g.fillRect(0,Y(y)-9*z,canvas.width,18*z);for(const x of columns)g.fillRect(X(x)-9*z,0,18*z,canvas.height)
+  const now=film.from+(k+part)*film.step
+  for(const name of city.frozen){
+    if(now<film.fault_at)continue
+    const [x,y]=film.lights[name],caught=city.caught[name]&&now>=city.caught[name]
+    g.strokeStyle=caught?'#1b4fc0':'#d8321f';g.lineWidth=9*z;g.beginPath();g.arc(X(x),Y(y),38*z,0,7);g.stroke()
+  }
+  const here=city.frames[k],next=city.frames[Math.min(k+1,city.frames.length-1)],r=Math.max(1.6*devicePixelRatio,5.2*z);let stopped=0
+  for(const [id,[x,y,s]] of here){
+    const to=next.get(id)||[x,y];stopped+=s
+    g.fillStyle=s?'#d8321f':'#1d6b4a';g.beginPath();g.arc(X(x+(to[0]-x)*part),Y(y+(to[1]-y)*part),r,0,7);g.fill()
+  }
+  return stopped
+}
+function show(){
+  const k=Math.min(Math.floor(time),film.count-1),part=k==film.count-1?0:time-k,now=film.from+time*film.step
+  ;[film.cities.alone,film.cities.neighbours].forEach((city,i)=>{
+    $('n'+i).textContent=draw($('c'+i),city,k,part)
+    const found=city.frozen.map(n=>city.caught[n]).filter(t=>t&&now>=t)
+    $('t'+i).textContent=now<film.fault_at?'All the cameras work.':!found.length?'Two cameras are frozen. Nobody has noticed.':found.length<2?`One was caught after ${found[0]-film.fault_at} seconds. The other is still believed.`:`Both were caught, after ${found.map(t=>t-film.fault_at).sort((a,b)=>a-b).join(' and ')} seconds. Their neighbours now guide them.`
+  })
+  $('at').value=time;const s=Math.floor(now);$('clock').textContent=`${Math.floor(s/60)} min ${String(s%60).padStart(2,'0')}`
+}
+function run(t){if(playing){time+=(t-(last??t))/1000*2.4;if(time>=film.count-1){time=film.count-1;stop()}show()}last=t;requestAnimationFrame(run)}
+function stop(){playing=false;$('play').textContent=time>=film.count-1?'Again':'Play'}
+$('play').onclick=()=>{if(playing)stop();else{if(time>=film.count-1)time=0;playing=true;$('play').textContent='Pause'}}
+$('at').oninput=e=>{time=+e.target.value;stop();show()}
+fetch('film.json').then(r=>r.json()).then(f=>{film=f;f.count=f.cities.alone.counts.length;Object.values(f.cities).forEach(unpack);$('at').max=f.count-1;$('at').step=.1;if(still)stop();show();requestAnimationFrame(run)}).catch(()=>$('t0').textContent='The film could not be loaded.')
+addEventListener('resize',()=>film&&show())
+</script>
+</body>
+</html>
