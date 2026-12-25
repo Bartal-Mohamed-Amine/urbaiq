@@ -19,6 +19,7 @@ The city is a grid of 16 intersections in [SUMO](https://eclipse.dev/sumo/), a t
 | When a camera lies, can the neighbours catch it? | **Yes.** In about a minute, and the city stays almost normal |
 | When a whole district goes silent, can equations find its traffic? | **A little.** 1.5% better than only asking the neighbours |
 | Can the empty side of a road lend a lane to the full side? | **Yes.** 23% less travel time, and 44% less than roads that decide alone when cameras break |
+| Can signs share the traffic, without phones? | **Yes.** 14% less travel time when 30% of drivers already have a phone, 39% less than when everybody takes the closest way |
 | When 60% of the messages are lost, does it still work? | **Yes.** No difference, if each message carries a running total |
 
 Seconds that a car needs to cross the city, on average over 60 hours of traffic:
@@ -181,13 +182,25 @@ No central computer: each crossroad only hears from its neighbours how far each 
 
 Every hour of this test is a new city, with blocks of different lengths. The strong rival is a city where **every** driver has a phone with perfect, live information.
 
-**What counts as success, written before the test,** on 100 new cities:
+![The same hour twice: one road full and the others empty, then the traffic shared](docs/share.svg)
 
-| Case | Rule |
-|---|---|
-| Busy. 30% of drivers have a phone, and half of the others follow the signs | at least 10% faster than the same phones without signs, interval above zero |
-| Busy. Everybody follows the signs | at least 1% faster than when everybody has a phone, interval above zero |
-| Quiet. 30% have a phone, and half of the others follow the signs | at most 1% slower than without signs (whole interval) |
+Seconds that a car needs to cross the city, on 100 new cities:
+
+| Who guides the drivers | Busy | Quiet |
+|---|---|---|
+| Nobody: everybody takes the closest way | 455 | 192 |
+| 30% have a phone | 311 | 191 |
+| **30% have a phone, half of the others follow the signs** | **259** | **190** |
+| Everybody has a perfect phone | 255 | 191 |
+| **Everybody follows the signs** | **250** | **190** |
+
+| Rule written before the test | Result | |
+|---|---|---|
+| Busy, 30% phones: at least 10% faster with the signs | 14.0% (between 11.9 and 16.3) | Passed |
+| Busy, signs for all against phones for all: at least 1% faster | 1.9% (between 1.5 and 2.2) | Passed |
+| Quiet, 30% phones: at most 1% slower with the signs | 0.3% faster (between 0.1 and 0.5) | Passed |
+
+Most of the gain comes from **reaching drivers who have no phone**. Only a small part, 1.9%, comes from thinking of the whole city instead of each driver. And it is enough that half of the drivers without a phone obey: the city is then only 1.3% slower than with a perfect phone in every car.
 
 ## What the maths says
 
@@ -212,6 +225,7 @@ I read the research on traffic after level 4, and it explained several of my res
 - The usual flow of a road and the share of cars that turn were set by hand for this city.
 - The faults are simple. A camera that miscounts a little would be harder to catch.
 - In level 7, drivers keep the way they had planned. Real ones would move to the road with three lanes. The tide only goes between west and east, and only these roads lend lanes.
+- In level 8, drivers who follow no guide never leave the closest way, even in a jam. Real ones learn, so the real gain would be smaller. A sign here names 16 exits: a real one would have to group them.
 
 ## Next
 
@@ -230,8 +244,9 @@ python -m urbaiq.whole results 60    # level 4: everything together
 python -m urbaiq.district results 200  # level 5: a silent district
 python -m urbaiq.lost results 100    # level 6: lost messages
 python -m urbaiq.tides results 60 usual  # level 7: lanes that change direction
+python -m urbaiq.share results 100 busy  # level 8: signs that share the traffic
 ```
 
-The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist), [`results-trust`](../../tree/results-trust), [`results-whole`](../../tree/results-whole), [`results-district`](../../tree/results-district), [`results-lost`](../../tree/results-lost) and [`results-tides`](../../tree/results-tides).
+The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist), [`results-trust`](../../tree/results-trust), [`results-whole`](../../tree/results-whole), [`results-district`](../../tree/results-district), [`results-lost`](../../tree/results-lost), [`results-tides`](../../tree/results-tides) and [`results-share`](../../tree/results-share).
 
 MIT license.
