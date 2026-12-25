@@ -1,71 +1,119 @@
 # UrbaIQ
 
-Can traffic lights work better if they talk to their neighbours?
+**What happens to a city when its traffic cameras fail? Here, the neighbours step in.**
 
-Each intersection has its own small brain. It sees only the last 80 metres of its roads, and it can hear short messages from the four intersections around it: *I just sent you six cars. The road after you is full. My light is green towards you.* I call these messages **border signals**. The long-term idea is a puzzle: intersections form districts, districts form a city, and every piece only talks to the pieces it touches.
+Each intersection runs its own lights and sees only the last 80 metres of its roads. It also talks to the four intersections around it: *I just sent you six cars. The road after you is full.* I call these messages **border signals**.
 
-Before building the puzzle, this first step checks the piece it stands on: **do border signals help at all?**
+**[Watch two cities with the same two frozen cameras](https://bartal-mohamed-amine.github.io/urbaiq/)**
 
-## The test
+[![The same city twice: a long queue on the left, where nobody checks the cameras](docs/page.png)](https://bartal-mohamed-amine.github.io/urbaiq/)
 
-The city is a grid of 16 intersections in [SUMO](https://eclipse.dev/sumo/), a traffic simulator used in research. Two brains learn by trial and error (PPO). They have the same size, the same training hours and the same goal. The only difference: one hears its neighbours, the other hears silence.
+## In short
 
-They are compared with each other, and with three usual methods: a fixed cycle, the longest queue first, and *max pressure*, the reference in research.
+The city is a grid of 16 intersections in [SUMO](https://eclipse.dev/sumo/), a traffic simulator used in research. I started with one idea: lights that talk should work better. **It was wrong, and then it was right somewhere else.**
 
-### What counts as success, written before the final test
+| Question | Answer |
+|---|---|
+| When every camera works, do border signals help? | **No.** 0.5% slower, which is nothing |
+| When a camera is broken, can the neighbours replace it? | **Yes.** Up to 9% less travel time than the usual backup |
+| When a camera lies, can the neighbours catch it? | **Yes.** In 53 seconds, and the city stays almost normal |
 
-Five trainings of each brain, then 40 hours of traffic that no training has used.
+Seconds that a car needs to cross the city, on average over 60 hours of traffic:
 
-1. **Everything works.** Border signals help if they save at least 2% of the travel time, and the 95% interval stays above zero.
-2. **4 cameras out of 16 are broken.** Same rule for the travel time in the whole city. And around the broken intersections, at least 5% fewer cars standing still, with an interval above zero. A blind intersection could still know what its neighbours send it.
-3. A brain is worth using only if it also beats max pressure, with an interval above zero.
+| | All cameras work | 2 of 16 frozen | 4 roads wrongly shown empty |
+|---|---|---|---|
+| Max pressure, the reference in research | 222 | 899 | 326 |
+| The same, with the safety timer of real controllers | 224 | 387 | 289 |
+| Each intersection checks its own camera | 222 | 249 | 270 |
+| **The neighbours check** | **222** | **234** | **248** |
 
-If a rule is not met, the answer is no, and it will be written here.
+For every test, I wrote what would count as success **before** running it, and used hours of traffic that nothing else had used.
 
-## Level 2: neighbours become eyes
+## Level 1: do border signals help? No.
 
-A blind intersection does not have to guess in the dark. Its neighbours know how many cars they sent to it, and how many came out of its green lights. With that, it can share its green time between its roads, even if it sees nothing. This part learns nothing: it is a rule that can be read in [`eyes.py`](urbaiq/eyes.py).
+Two brains learned by trial and error (PPO), five times each, during 1,000 hours of traffic. Same size, same goal, same hours. One hears its neighbours, the other hears silence. Then 40 new hours.
 
-It is compared with two others, on 100 hours of traffic that nothing else uses, with 0 to 12 broken cameras out of 16:
+| Rule written before | Result | |
+|---|---|---|
+| All cameras work: at least 2% faster with the signals | 0.5% slower (between -1.0 and +0.1) | Failed |
+| 4 of 16 broken: at least 2% faster | 1.2% faster (between -1.6 and +4.1) | Failed |
+| 4 of 16 broken: 5% fewer cars stopped there | 0.6% more (between 8.1 more and 6.2 fewer) | Failed |
 
-- **The usual backup:** a fixed cycle at the broken intersections, the best of the six that I tried.
-- **Covered ears:** exactly the same rule, but the neighbours say nothing. Without this twin, I would have counted the gain of a better cycle as a gain of the messages.
+An intersection that sees its own queues does not need to be told about them. An early trial with one training had shown 11% fewer stopped cars around the broken cameras. With five trainings it disappeared: it was luck.
 
-**What counts as success, written before the test.** With 4 and with 8 broken cameras: at least 3% less travel time than the usual backup, at least 2% less than covered ears, and every 95% interval above zero.
+One thing did work: **the brain that learned alone beats max pressure by 3.6%** when all cameras work (between 2.6 and 4.7).
 
-## Level 3: neighbours catch the liars
+## Level 2: the neighbours become the eyes
 
-A broken camera that says so is the easy case. A **frozen** camera keeps showing the same picture. The light believes it, always gives green to the same road, and the queues reach the next intersections. In my first tries, two frozen cameras out of 16 made the average trip four times longer.
+So the signals are useless when you can see. What about when you cannot?
 
-But the neighbours know better: *we sent you ten cars, and you say that nobody came.* A camera that contradicts them is not believed any more, and its intersection becomes a blind one, helped by level 2.
+The neighbours know how many cars they sent to a blind intersection, and how many came out of its green lights. That is enough to share its green time fairly between its roads. No learning here, only a rule of about sixty lines in [`eyes.py`](urbaiq/eyes.py).
 
-Two faults: 2 cameras that freeze, and 4 cameras that show one road as empty. The rivals are strong on purpose: max pressure with the safety timer of real controllers, and an intersection that **checks itself alone** (a picture that never changes, a road that stays empty for too long), with the best of five settings.
+I compared it with the usual backup, a well-tuned fixed cycle, and with a twin that has **covered ears**: the same rule, but nobody tells it anything. Without the twin, I would have credited the messages with the gain of a better cycle.
 
-**What counts as success, written before the test,** on 60 hours that nothing else uses: for both faults, at least 3% less travel time than checking alone, with the 95% interval above zero. And without any fault, at most 0.5% slower than plain max pressure.
+| Broken cameras, of 16 | Less travel time than the usual backup | Of which, thanks to the messages |
+|---|---|---|
+| 2 | 6.7% | 4.9% |
+| 4 | 9.1% | 5.9% |
+| 6 | 8.7% | 5.1% |
+| 8 | 8.3% | 4.2% |
+| 12 | 6.2% | 1.2% |
+
+The rules asked for 3% and 2% with 4 and with 8 broken cameras, and every interval above zero, on 100 hours. **Passed.** With 12 broken cameras, almost nobody is left to speak, and the messages stop helping.
+
+## Level 3: the neighbours catch the liars
+
+A broken camera that says so is the easy case. A **frozen** one keeps showing the same picture. Its light believes it and always helps the same road, until the queues block the next intersections: two frozen cameras make the average trip four times longer.
+
+But the neighbours know better: *we sent you ten cars, and you say that nobody came.* A camera that contradicts them is not believed any more, and level 2 takes over.
+
+The strongest rival has no neighbours but doubts itself: a picture that never changes, a road that stays empty for too long. I gave it the best of five settings.
+
+| Rule written before, on 60 hours | Result | |
+|---|---|---|
+| 2 frozen cameras: 3% faster than checking alone | 5.0% (between 3.2 and 6.9) | Passed |
+| 4 roads shown empty: 3% faster than checking alone | 7.0% (between 3.8 and 10.0) | Passed |
+| No fault: at most 0.5% slower than max pressure | no difference | Passed |
+
+A road shown as empty is found in 109 seconds instead of 386. But only 70% of them are found: at the edge of the city, some roads have no neighbour to ask.
+
+## Level 4: all the pieces together
+
+The brain that learned alone drives where the camera is trusted. The neighbours check it, and replace its eyes when needed.
+
+**What counts as success, written before the test,** on 60 new hours and with all five brains: without fault, at least 2% faster than max pressure. With each fault, at least 2% faster than level 3. Every 95% interval above zero.
+
+*The test is running. The result will be written here, good or bad.*
 
 ## What did not work
 
-- **Guessing the hidden queues.** A small neural network learned to guess them from the messages, and its guesses were decent. But when it guessed a queue too small, it stopped serving it, the queue grew, and it never found out. Cars lost 25% more time than with the usual backup.
+- **Guessing the hidden queues.** A small neural network learned to guess them from the messages, and its guesses were decent. But when it guessed a queue too small, it stopped serving it, the queue grew, and it never found out.
 - **Holding the green for a group of cars that a neighbour announces.** Slightly worse than not holding it.
+- **A blind brain that always takes its favourite light.** It never changed it, and cars waited 22 minutes. It now keeps a little chance in its choices, and a clock that says how long each side has waited.
 
-## What the first small trainings taught
+## Limits
 
-These were one training of each brain, compared on 10 to 14 other hours. They are not results, but they changed the design.
+- It is a simulation of a regular grid, with invented traffic, no pedestrians, no buses and no accidents.
+- The messages always arrive. Real networks lose some.
+- The usual flow of a road and the share of cars that turn were set by hand for this city.
+- The faults are simple. A camera that miscounts a little would be harder to catch.
 
-- **With all cameras working, the messages added nothing** (between +0.1% and -1.3%). Each intersection already sees what it needs.
-- **With broken cameras, they may help where it matters:** 11% fewer cars standing still around the blind intersections, but almost no change for the whole city (0.8%, which could be luck).
-- **Max pressure is hard to beat.** The brains were 0 to 2% faster with all cameras, and slightly slower with broken ones.
-- **A blind brain got stuck.** It always chose its favourite light and never changed it, so cars waited 22 minutes. Two things fixed it: keeping a little chance in the choice, and a clock that says how long each side has waited.
+## Next
+
+Districts: groups of intersections that watch each other at a higher level, so that a silent group can be found the same way as a silent camera. And messages that get lost.
 
 ## Run it
 
 ```bash
 pip install -r requirements.txt
 python -m pytest
-python -m urbaiq.learn border 0      # one training
-python -m urbaiq.compare results 40  # every method on the same hours
-python -m urbaiq.resist results 100  # more and more broken cameras
-python -m urbaiq.trust results 60    # cameras that lie
+python -m urbaiq.learn border 0      # level 1: one training
+python -m urbaiq.compare results 40  # level 1: every method on the same hours
+python -m urbaiq.resist results 100  # level 2: more and more broken cameras
+python -m urbaiq.trust results 60    # level 3: cameras that lie
+python -m urbaiq.whole results 60    # level 4: everything together
 ```
+
+The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist) and [`results-trust`](../../tree/results-trust).
 
 MIT license.
