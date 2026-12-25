@@ -259,6 +259,21 @@ Seconds that a car needs to cross a busy city when everybody follows the signs, 
 
 Protecting full roads brought nothing. In these cities the longest queues are at the doors, before the first crossroad, so there is little left to protect inside.
 
+## Level 11: real streets, in Maârif
+
+Everything so far happened in an invented grid. This is [a real part of Maârif](maps/maarif.osm.xml), in Casablanca, around Boulevard Brahim Roudani: its streets, one-ways, lanes and forbidden turns, from OpenStreetMap.
+
+The map has only **one crossroad with lights**. So here the lights of UrbaIQ have little to do, and the signs of level 8 work alone. [The traffic is invented](urbaiq/street.py): nobody gave me counts. Drivers cross the neighbourhood from one edge of the map to another. Without help, they take the way that is fastest when the streets are empty.
+
+**What counts as success, written before the test,** on 100 new hours of each kind:
+
+| Case | Rule |
+|---|---|
+| Busy. 30% of drivers have a phone, and half of the others follow the signs | at least 8% faster than the same phones without signs, interval above zero |
+| Busy. Everybody follows the signs | at least 5% faster than when everybody has a phone, interval above zero |
+| Busy, same drivers as the first line | at most 10% more metres driven in small streets than without signs |
+| Quiet, same drivers as the first line | at most 1% slower than without signs (whole interval) |
+
 ## What the maths says
 
 I read the research on traffic after level 4, and it explained several of my results. **[MATHS.md](MATHS.md)** goes level by level, with the doctorates on each question.
