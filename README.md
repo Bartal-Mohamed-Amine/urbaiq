@@ -202,6 +202,20 @@ Seconds that a car needs to cross the city, on 100 new cities:
 
 Most of the gain comes from **reaching drivers who have no phone**. Only a small part, 1.9%, comes from thinking of the whole city instead of each driver. And it is enough that half of the drivers without a phone obey: the city is then only 1.3% slower than with a perfect phone in every car.
 
+## Level 9: the city follows its own plan
+
+Level 7 moves the lanes, level 8 moves the drivers. They can help each other: the signs send cars to a road, and the road opens a lane for them. The signs then see that this road has three lanes, and can send more.
+
+A third part comes from research on [left turns](https://pure.psu.edu/en/publications/improving-urban-street-network-efficiency-by-prohibiting-conflict/): a car that turns left stops everybody else, so a full crossroad works better when its drivers go around the block. Here, each crossroad raises the price of its left turns only while it is full.
+
+**What counts as success, written before the test,** on 100 new cities of each kind. 30% of the drivers have a phone, and where there are signs, half of the others follow them:
+
+| Case | Rule |
+|---|---|
+| Busy | signs and lanes together: at least 8% faster than the signs alone, **and** at least 8% faster than the lanes alone, intervals above zero |
+| Full (11,000 cars per hour, more than the city can take) | fewer left turns: at least 2% faster than signs and lanes without it, interval above zero |
+| Quiet | everything together: at most 1% slower than phones only (whole interval) |
+
 ## What the maths says
 
 I read the research on traffic after level 4, and it explained several of my results. **[MATHS.md](MATHS.md)** goes level by level, with the doctorates on each question.
