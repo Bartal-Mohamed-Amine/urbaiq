@@ -3,6 +3,7 @@ import pytest
 
 from urbaiq.city import gates, paths
 from urbaiq.compare import interval
+from urbaiq.eyes import CoveredEars, NeighbourEyes
 from urbaiq.mind import INPUTS, SIZE, choose, see, think
 from urbaiq.traffic import write
 from urbaiq.usual import Fixed, MaxPressure
@@ -115,3 +116,41 @@ def test_every_gate_can_reach_every_other_side():
     for start in ('west', 'south'):
         for end in ('east', 'north'):
             assert paths(gates()[start, 'in'][0], gates()[end, 'out'][3])
+
+
+def test_with_working_cameras_the_neighbours_change_nothing():
+    lost = []
+    for method in (MaxPressure, NeighbourEyes):
+        world = World(3, cars_per_hour=4000).start()
+        drive(world, method(), 60)
+        lost.append(world.lost)
+    assert lost[0] == lost[1]
+
+
+def test_a_blind_intersection_never_uses_its_own_camera():
+    """Changing what it would have seen must not change what it does."""
+    lost = []
+    for lie in (0, 50):
+        world, act = World(8, broken=4, cars_per_hour=5000).start(), NeighbourEyes()
+        for _ in range(150):
+            world.seen[world.blind] += lie
+            world.stopped[world.blind] += lie
+            world.step(act(world))
+        lost.append(world.lost)
+    assert lost[0] == lost[1]
+
+
+def test_a_blind_intersection_forgets_nobody():
+    for method in (NeighbourEyes, CoveredEars):
+        world, act, longest = World(8, broken=8, cars_per_hour=5000).start(), method(), 0
+        for _ in range(200):
+            world.step(act(world))
+            longest = max(longest, world.waited[world.blind].max())
+        assert longest <= 150
+
+
+def test_the_busy_road_gets_more_green():
+    act = NeighbourEyes()
+    act.come, act.left = np.array([[.2, 1.5, .2, 1.5]]), np.array([[.04, .3, .04, .3]])
+    greens = act.greens(0)
+    assert greens[2] > 1.5 * greens[0]
