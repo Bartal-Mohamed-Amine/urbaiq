@@ -1,0 +1,42 @@
+{
+ "hours": 100,
+ "seconds_per_car": {
+  "closest_way": 192.2,
+  "phones_30": 190.7,
+  "phones_30_signs_35": 190.1,
+  "phones_100": 190.7,
+  "signs_100": 190.1
+ },
+ "phones_30_signs_35_better_than_phones_30_percent": {
+  "mean": 0.3,
+  "interval_95": [
+   0.1,
+   0.5
+  ],
+  "hours_won": 64
+ },
+ "phones_30_signs_35_better_than_closest_way_percent": {
+  "mean": 1.0,
+  "interval_95": [
+   0.5,
+   1.6
+  ],
+  "hours_won": 70
+ },
+ "signs_100_better_than_phones_100_percent": {
+  "mean": 0.3,
+  "interval_95": [
+   0.2,
+   0.4
+  ],
+  "hours_won": 68
+ },
+ "phones_30_signs_35_better_than_phones_100_percent": {
+  "mean": 0.3,
+  "interval_95": [
+   0.2,
+   0.5
+  ],
+  "hours_won": 71
+ }
+}
