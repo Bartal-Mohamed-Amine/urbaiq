@@ -99,6 +99,14 @@ Seconds that a car needs to cross the city, on these 60 hours:
 
 With two frozen cameras, the whole system is only 4% slower than max pressure in a city where nothing is broken.
 
+## Level 5: a whole district goes silent
+
+A power cut does not choose its cameras one by one. When four neighbouring intersections go silent together, some roads have nobody left on either end to count their cars.
+
+But cars do not vanish. What leaves an intersection came in by its other roads: about 60% straight, 20% from each turn. So each hidden road gives an equation, and what the borders count gives the others. [`district.py`](urbaiq/district.py) solves them together, and every hidden road gets its flow back.
+
+**What counts as success, written before the test,** on 200 new hours, in two cases: a silent square of four intersections, and 8 broken cameras placed at random. In both, at least 2% faster than level 2, which only listens to the direct neighbours, with the 95% interval above zero.
+
 ## What did not work
 
 - **Guessing the hidden queues.** A small neural network learned to guess them from the messages, and its guesses were decent. But when it guessed a queue too small, it stopped serving it, the queue grew, and it never found out.
