@@ -107,7 +107,7 @@ A power cut does not choose its cameras one by one. When four neighbouring inter
 
 But cars do not vanish. What leaves an intersection came in by its other roads: about 60% straight, 20% from each turn. So each hidden road gives an equation, and what the borders count gives the others. [`district.py`](urbaiq/district.py) solves them together, and every hidden road gets its flow back.
 
-On paper it always works, unless the whole city is silent. But a counting error at the border grows on its way inside. This is by how much, at worst, in a city of 36 intersections:
+On paper, it works for every silent square I tried, except the whole city. But a counting error at the border grows on its way inside. This is by how much, at worst, in a city of 36 intersections:
 
 | Silent square | In the middle of the city | On an edge | In a corner |
 |---|---|---|---|
@@ -141,13 +141,13 @@ Running totals make the loss disappear. But the damage was smaller than I expect
 
 I read the research on traffic after level 4, and it explained several of my results.
 
-- **Why level 1 failed.** Max pressure is [proven](https://link.springer.com/10.1007/978-1-4614-6243-9_2) to keep the queues under control whenever any method can, using only the queues next to each intersection. There was little left for messages to win.
+- **Why level 1 failed.** Max pressure is [proven](https://link.springer.com/10.1007/978-1-4614-6243-9_2) to keep the queues under control whenever any method can (in a simplified model where roads never fill up), using only the queues next to each intersection. There was little left for messages to win.
 - **Why the neighbours can replace a camera.** Finding the traffic of a road that nobody counts, from the roads around it, is a [known problem](https://doi.org/10.1016/j.trb.2012.02.001) with exact answers. That research asks where to put the sensors. Here the sensors have failed, and the lights must go on.
 - **Why more cars can mean less traffic.** A [measure in Yokohama](https://escholarship.org/uc/item/1b07t4q7) showed that a whole city has one curve between how full it is and how well it flows. My city has it too: with 36 intersections, about 10,700 cars arrive per hour when 13,000 want to cross, and no more when 16,000 do.
 
 ## What did not work
 
-- **Districts that close their doors when they are full.** Research does this with success at [the edge of crowded zones](https://arxiv.org/abs/2210.10453). I tried four simple versions with 11,000 and 14,000 cars per hour. None beat max pressure, and the strict ones doubled the travel time. My zones may be too small, only nine intersections.
+- **Districts that close their doors when they are full.** Research does this with success at [the edge of crowded zones](https://arxiv.org/abs/2210.10453). I tried four simple versions, on four hours each, with 11,000 and 14,000 cars per hour. None beat max pressure, and the strictest one doubled the travel time. My zones may be too small, only nine intersections.
 
 - **Guessing the hidden queues.** A small neural network learned to guess them from the messages, and its guesses were decent. But when it guessed a queue too small, it stopped serving it, the queue grew, and it never found out.
 - **Holding the green for a group of cars that a neighbour announces.** Slightly worse than not holding it.
