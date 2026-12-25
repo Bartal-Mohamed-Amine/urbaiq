@@ -107,6 +107,14 @@ But cars do not vanish. What leaves an intersection came in by its other roads: 
 
 **What counts as success, written before the test,** on 200 new hours, in two cases: a silent square of four intersections, and 8 broken cameras placed at random. In both, at least 2% faster than level 2, which only listens to the direct neighbours, with the 95% interval above zero.
 
+## Level 6: messages that never arrive
+
+So far every message arrived. Real networks lose some.
+
+A message that says *three cars since my last message* is gone for ever when it is lost. A message that says *1,482 cars since this morning* repairs all the lost ones before it. So the neighbours should send [running totals](urbaiq/lost.py).
+
+**What counts as success, written before the test,** on 100 new hours with 8 broken cameras and 60% of the messages lost: running totals lose at most 2% compared with a perfect network (whole 95% interval), and beat simple counts by at least 2%, with the interval above zero.
+
 ## What did not work
 
 - **Guessing the hidden queues.** A small neural network learned to guess them from the messages, and its guesses were decent. But when it guessed a queue too small, it stopped serving it, the queue grew, and it never found out.
