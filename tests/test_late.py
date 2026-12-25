@@ -50,3 +50,12 @@ def test_no_light_sends_cars_into_a_full_road():
     lights.full = lambda w: np.ones((w.count, 4), bool)
     after = lights.scores(world)
     assert (after <= before).all() and (after < before).any()
+
+
+def test_a_car_that_jumps_over_a_road_breaks_nothing():
+    world = drive(LateWorld(7, city=7, cars_per_hour=5000, follow=1, late=300, say='crowd'), 300)
+    car, road = next((c, k) for c, k in world.came_from.items() if k < world.inside)
+    far = next(r for r in world.enters if world.number[r] not in world.after[road] and world.number[r] != road)
+    before = world.pool[:world.inside].sum()
+    world.guess({r: {car} if r == far else set() for r in world.enters})
+    assert world.came_from[car] == world.number[far] and abs(world.pool[:world.inside].sum() - before) < 1e-6
