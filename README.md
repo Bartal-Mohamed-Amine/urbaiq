@@ -171,6 +171,24 @@ When every camera works, a road can decide almost as well alone: talking brings 
 
 The clock keeps one win: on a usual day with broken cameras, it is 7% faster, because it needs no camera at all. A real city should keep it as a last resort.
 
+## Level 8: signs that share the traffic
+
+The closest road is not always the fastest: everybody knows it, so everybody takes it. A phone can show another way, but many drivers do not use one, and a phone looks for the best way *for its driver*, not for the city.
+
+So the city itself speaks. Each crossroad has a sign: *to this exit, turn left*. The signs change every five seconds, and a road that fills up looks longer to them than it is, because one more car slows down all those behind it.
+
+No central computer: each crossroad only hears from its neighbours how far each exit is, adds its own road, and keeps the best turn. This is how the first networks of the internet found their ways (Bellman-Ford).
+
+Every hour of this test is a new city, with blocks of different lengths. The strong rival is a city where **every** driver has a phone with perfect, live information.
+
+**What counts as success, written before the test,** on 100 new cities:
+
+| Case | Rule |
+|---|---|
+| Busy. 30% of drivers have a phone, and half of the others follow the signs | at least 10% faster than the same phones without signs, interval above zero |
+| Busy. Everybody follows the signs | at least 1% faster than when everybody has a phone, interval above zero |
+| Quiet. 30% have a phone, and half of the others follow the signs | at most 1% slower than without signs (whole interval) |
+
 ## What the maths says
 
 I read the research on traffic after level 4, and it explained several of my results. **[MATHS.md](MATHS.md)** goes level by level, with the doctorates on each question.
@@ -193,7 +211,6 @@ I read the research on traffic after level 4, and it explained several of my res
 - Messages can be lost, but never late, wrong, or sent by somebody who lies.
 - The usual flow of a road and the share of cars that turn were set by hand for this city.
 - The faults are simple. A camera that miscounts a little would be harder to catch.
-
 - In level 7, drivers keep the way they had planned. Real ones would move to the road with three lanes. The tide only goes between west and east, and only these roads lend lanes.
 
 ## Next
