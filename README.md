@@ -22,6 +22,22 @@ Five trainings of each brain, then 40 hours of traffic that no training has used
 
 If a rule is not met, the answer is no, and it will be written here.
 
+## Level 2: neighbours become eyes
+
+A blind intersection does not have to guess in the dark. Its neighbours know how many cars they sent to it, and how many came out of its green lights. With that, it can share its green time between its roads, even if it sees nothing. This part learns nothing: it is a rule that can be read in [`eyes.py`](urbaiq/eyes.py).
+
+It is compared with two others, on 100 hours of traffic that nothing else uses, with 0 to 12 broken cameras out of 16:
+
+- **The usual backup:** a fixed cycle at the broken intersections, the best of the six that I tried.
+- **Covered ears:** exactly the same rule, but the neighbours say nothing. Without this twin, I would have counted the gain of a better cycle as a gain of the messages.
+
+**What counts as success, written before the test.** With 4 and with 8 broken cameras: at least 3% less travel time than the usual backup, at least 2% less than covered ears, and every 95% interval above zero.
+
+### What did not work
+
+- **Guessing the hidden queues.** A small neural network learned to guess them from the messages, and its guesses were decent. But when it guessed a queue too small, it stopped serving it, the queue grew, and it never found out. Cars lost 25% more time than with the usual backup.
+- **Holding the green for a group of cars that a neighbour announces.** Slightly worse than not holding it.
+
 ## What the first small trainings taught
 
 These were one training of each brain, compared on 10 to 14 other hours. They are not results, but they changed the design.
@@ -38,6 +54,7 @@ pip install -r requirements.txt
 python -m pytest
 python -m urbaiq.learn border 0      # one training
 python -m urbaiq.compare results 40  # every method on the same hours
+python -m urbaiq.resist results 100  # more and more broken cameras
 ```
 
 MIT license.
