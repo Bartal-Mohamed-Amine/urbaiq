@@ -21,6 +21,7 @@ The city is a grid of 16 intersections in [SUMO](https://eclipse.dev/sumo/), a t
 | Can the empty side of a road lend a lane to the full side? | **Yes.** 23% less travel time, and 44% less than roads that decide alone when cameras break |
 | Can signs share the traffic, without phones? | **Yes.** 14% less travel time when 30% of drivers already have a phone, 39% less than when everybody takes the closest way |
 | Can signs and moving lanes help each other? | **Yes, in a busy city.** 23% fewer seconds than with phones only. When the city is full, the lanes should stay still |
+| Are late signs dangerous? | **Yes, when everybody obeys them:** 48% slower. Naming several good turns, or imagining the crowd, wins back more than half of it |
 | When 60% of the messages are lost, does it still work? | **Yes.** No difference, if each message carries a running total |
 
 Seconds that a car needs to cross the city, on average over 60 hours of traffic:
@@ -239,13 +240,24 @@ In a busy city, signs and lanes together are the best I have: 23% fewer seconds 
 - **Say less:** when several turns are almost as good, the sign names them all, and the drivers spread by themselves.
 - **The crowd:** the city imagines the next ten minutes, sees where the crowd would wait, changes the signs, and starts again, four times. It does not know where anybody goes: it guesses, from the turns that the cameras count.
 
-**What counts as success, written before the test,** each on 100 new cities:
+Seconds that a car needs to cross a busy city when everybody follows the signs, on 100 new cities:
 
-| Idea | Rule |
+| The signs | Seconds |
 |---|---|
-| Protect, in a full city | at least 1% faster than max pressure, interval above zero |
-| Say less, with signs 5 minutes late | at least 10% faster than late signs that name the best turn, interval above zero |
-| The crowd, with signs 5 minutes late | at least 10% faster than late signs that name the best turn, interval above zero |
+| Live | 248 |
+| 5 minutes late, naming the best turn | 369 |
+| 5 minutes late, saying less | 301 |
+| **5 minutes late, imagining the crowd** | **292** |
+
+| Rule written before the test, each on 100 new cities | Result | |
+|---|---|---|
+| Protect, in a full city: at least 1% faster than max pressure | 0.2% slower (between -0.8 and 0.4) | Failed |
+| Say less, with late signs: at least 10% faster | 17.6% (between 15.7 and 19.4) | Passed |
+| The crowd, with late signs: at least 10% faster | 19.6% (between 17.4 and 21.9) | Passed |
+
+**Late information is dangerous when everybody obeys it:** the city becomes 48% slower than with live signs. Both answers win back more than half of the loss. Imagining the crowd is the best, but saying less is almost as good, and it is only one line on a sign: *left or straight on, both are fine*.
+
+Protecting full roads brought nothing. In these cities the longest queues are at the doors, before the first crossroad, so there is little left to protect inside.
 
 ## What the maths says
 
@@ -272,6 +284,7 @@ I read the research on traffic after level 4, and it explained several of my res
 - In level 7, drivers keep the way they had planned. Real ones would move to the road with three lanes. The tide only goes between west and east, and only these roads lend lanes.
 - In level 8, drivers who follow no guide never leave the closest way, even in a jam. Real ones learn, so the real gain would be smaller. A sign here names 16 exits: a real one would have to group them.
 - In level 9, nothing was tested with broken cameras: the signs and the lanes count every car.
+- In level 10, everybody obeys the signs, and the delay is always five minutes. How fast roads empty was set by hand for these cities.
 
 ## Next
 
@@ -292,8 +305,10 @@ python -m urbaiq.lost results 100    # level 6: lost messages
 python -m urbaiq.tides results 60 usual  # level 7: lanes that change direction
 python -m urbaiq.share results 100 busy  # level 8: signs that share the traffic
 python -m urbaiq.plan results 100 busy   # level 9: signs and lanes together
+python -m urbaiq.late results 100        # level 10: signs that are late
+python -m urbaiq.protect results 100     # level 10: roads that block the others
 ```
 
-The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist), [`results-trust`](../../tree/results-trust), [`results-whole`](../../tree/results-whole), [`results-district`](../../tree/results-district), [`results-lost`](../../tree/results-lost), [`results-tides`](../../tree/results-tides), [`results-share`](../../tree/results-share) and [`results-plan`](../../tree/results-plan).
+The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist), [`results-trust`](../../tree/results-trust), [`results-whole`](../../tree/results-whole), [`results-district`](../../tree/results-district), [`results-lost`](../../tree/results-lost), [`results-tides`](../../tree/results-tides), [`results-share`](../../tree/results-share), [`results-plan`](../../tree/results-plan) and [`results-ideas`](../../tree/results-ideas).
 
 MIT license.
