@@ -5,6 +5,7 @@ from urbaiq.city import gates, paths
 from urbaiq.compare import interval
 from urbaiq.district import SHARES, echo, equations, solvable
 from urbaiq.eyes import BRAINS, CheckedAlone, CoveredEars, NeighbourEyes, Watchful, Whole
+from urbaiq.lost import Lossy
 from urbaiq.mind import INPUTS, SIZE, Trained, choose, see, think
 from urbaiq.traffic import write
 from urbaiq.usual import Fixed, MaxPressure
@@ -211,3 +212,11 @@ def test_what_can_be_solved(world):
     blind[[0, 1, 4, 5]] = True                      # a district in a corner of the city
     assert solvable(world, blind) and echo(world, blind) > 1
     assert not solvable(world, np.ones(world.count, bool)), "when everybody is silent, nobody can know"
+
+
+def test_a_running_total_repairs_the_messages_lost_before_it():
+    news = np.random.default_rng(1).integers(0, 4, (400, 2, 16, 4)).astype(float)
+    counts, totals = Lossy(.6, False), Lossy(.6, True)
+    heard = [sum(ears.receive(n) for n in news).sum() for ears in (counts, totals)]
+    assert heard[0] < .45 * news.sum()
+    assert heard[1] + totals.owed.sum() == news.sum() and heard[1] > .98 * news.sum()
