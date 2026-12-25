@@ -3,8 +3,8 @@ import pytest
 
 from urbaiq.city import gates, paths
 from urbaiq.compare import interval
-from urbaiq.eyes import CheckedAlone, CoveredEars, NeighbourEyes, Watchful
-from urbaiq.mind import INPUTS, SIZE, choose, see, think
+from urbaiq.eyes import BRAINS, CheckedAlone, CoveredEars, NeighbourEyes, Watchful, Whole
+from urbaiq.mind import INPUTS, SIZE, Trained, choose, see, think
 from urbaiq.traffic import write
 from urbaiq.usual import Fixed, MaxPressure
 from urbaiq.world import LEAST_GREEN, PHASES, World
@@ -177,3 +177,11 @@ def test_a_frozen_camera_really_shows_an_old_picture():
 def test_the_rival_without_neighbours_hears_nothing():
     world = World(4, cars_per_hour=5000, frozen=2).start()
     assert not any(CheckedAlone().hears(world, i, side) for i in range(world.count) for side in range(4))
+
+
+def test_the_whole_system_uses_its_brain_where_it_can_see():
+    world, whole = World(6, broken=4, cars_per_hour=5000).start(), Whole()
+    drive(world, Fixed(), 40)
+    brain = Trained(BRAINS / 'alone-0.npz')
+    sees = ~world.blind
+    assert (whole(world)[sees] == brain(world)[sees]).all()
