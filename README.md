@@ -111,9 +111,14 @@ But cars do not vanish. What leaves an intersection came in by its other roads: 
 
 So far every message arrived. Real networks lose some.
 
-A message that says *three cars since my last message* is gone for ever when it is lost. A message that says *1,482 cars since this morning* repairs all the lost ones before it. So the neighbours should send [running totals](urbaiq/lost.py).
+A message that says *three cars since my last message* is gone for ever when it is lost. A message that says *1,482 cars since this morning* repairs all the lost ones before it. So the neighbours can send [running totals](urbaiq/lost.py) instead.
 
-**What counts as success, written before the test,** on 100 new hours with 8 broken cameras and 60% of the messages lost: running totals lose at most 2% compared with a perfect network (whole 95% interval), and beat simple counts by at least 2%, with the interval above zero.
+| Rule written before, on 100 hours with 8 broken cameras and 60% of the messages lost | Result | |
+|---|---|---|
+| Running totals: at most 2% slower than a perfect network | no difference (between 0.4% slower and 0.5% faster) | Passed |
+| Running totals: at least 2% faster than simple counts | 1.7% (between 0.8 and 2.7) | Failed |
+
+Running totals make the loss disappear. But the damage was smaller than I expected: with simple counts and 60% of the messages lost, the city is only 1.9% slower. The green time depends on *how the traffic is shared* between the roads, and losing messages everywhere hardly changes the shares. Running totals still cost nothing, so they stay.
 
 ## What did not work
 
@@ -124,7 +129,7 @@ A message that says *three cars since my last message* is gone for ever when it 
 ## Limits
 
 - It is a simulation of a regular grid, with invented traffic, no pedestrians, no buses and no accidents.
-- The messages always arrive. Real networks lose some.
+- Messages can be lost, but never late, wrong, or sent by somebody who lies.
 - The usual flow of a road and the share of cars that turn were set by hand for this city.
 - The faults are simple. A camera that miscounts a little would be harder to catch.
 
