@@ -17,6 +17,8 @@ The city is a grid of 16 intersections in [SUMO](https://eclipse.dev/sumo/), a t
 | When every camera works, do border signals help? | **No.** 0.5% slower, which is nothing |
 | When a camera is broken, can the neighbours replace it? | **Yes.** Up to 9% less travel time than the usual backup |
 | When a camera lies, can the neighbours catch it? | **Yes.** In about a minute, and the city stays almost normal |
+| When a whole district goes silent, can equations find its traffic? | **A little.** 1.5% better than only asking the neighbours |
+| When 60% of the messages are lost, does it still work? | **Yes.** No difference, if each message carries a running total |
 
 Seconds that a car needs to cross the city, on average over 60 hours of traffic:
 
@@ -105,7 +107,22 @@ A power cut does not choose its cameras one by one. When four neighbouring inter
 
 But cars do not vanish. What leaves an intersection came in by its other roads: about 60% straight, 20% from each turn. So each hidden road gives an equation, and what the borders count gives the others. [`district.py`](urbaiq/district.py) solves them together, and every hidden road gets its flow back.
 
-**What counts as success, written before the test,** on 200 new hours, in two cases: a silent square of four intersections, and 8 broken cameras placed at random. In both, at least 2% faster than level 2, which only listens to the direct neighbours, with the 95% interval above zero.
+On paper it always works, unless the whole city is silent. But a counting error at the border grows on its way inside. This is by how much, at worst, in a city of 36 intersections:
+
+| Silent square | In the middle of the city | On an edge | In a corner |
+|---|---|---|---|
+| 2 x 2 | 1.2 times | 3.7 times | 7.5 times |
+| 3 x 3 | 1.4 times | 7.2 times | 26 times |
+| 4 x 4 | 1.5 times | 13 times | 111 times |
+
+What matters is not how big the silent district is, but **how much of it is surrounded by neighbours who can speak**.
+
+| Rule written before, on 200 hours | Result | |
+|---|---|---|
+| A silent square of 4: at least 2% faster than level 2 | 1.5% (between 0.9 and 2.2) | Failed |
+| 8 broken at random: at least 2% faster than level 2 | 0.6% slower (between -1.3 and +0.2) | Failed |
+
+The equations bring a small, real gain when a district goes dark, and nothing when the broken cameras are scattered: there, almost every road already has a neighbour to speak for it. My first trials, on 16 hours, had promised 3 to 4% in both cases. The simple rule of level 2 is hard to beat.
 
 ## Level 6: messages that never arrive
 
@@ -120,7 +137,17 @@ A message that says *three cars since my last message* is gone for ever when it 
 
 Running totals make the loss disappear. But the damage was smaller than I expected: with simple counts and 60% of the messages lost, the city is only 1.9% slower. The green time depends on *how the traffic is shared* between the roads, and losing messages everywhere hardly changes the shares. Running totals still cost nothing, so they stay.
 
+## What the maths says
+
+I read the research on traffic after level 4, and it explained several of my results.
+
+- **Why level 1 failed.** Max pressure is [proven](https://link.springer.com/10.1007/978-1-4614-6243-9_2) to keep the queues under control whenever any method can, using only the queues next to each intersection. There was little left for messages to win.
+- **Why the neighbours can replace a camera.** Finding the traffic of a road that nobody counts, from the roads around it, is a [known problem](https://doi.org/10.1016/j.trb.2012.02.001) with exact answers. That research asks where to put the sensors. Here the sensors have failed, and the lights must go on.
+- **Why more cars can mean less traffic.** A [measure in Yokohama](https://escholarship.org/uc/item/1b07t4q7) showed that a whole city has one curve between how full it is and how well it flows. My city has it too: with 36 intersections, about 10,700 cars arrive per hour when 13,000 want to cross, and no more when 16,000 do.
+
 ## What did not work
+
+- **Districts that close their doors when they are full.** Research does this with success at [the edge of crowded zones](https://arxiv.org/abs/2210.10453). I tried four simple versions with 11,000 and 14,000 cars per hour. None beat max pressure, and the strict ones doubled the travel time. My zones may be too small, only nine intersections.
 
 - **Guessing the hidden queues.** A small neural network learned to guess them from the messages, and its guesses were decent. But when it guessed a queue too small, it stopped serving it, the queue grew, and it never found out.
 - **Holding the green for a group of cars that a neighbour announces.** Slightly worse than not holding it.
@@ -135,7 +162,7 @@ Running totals make the loss disappear. But the damage was smaller than I expect
 
 ## Next
 
-Districts: groups of intersections that watch each other at a higher level, so that a silent group can be found the same way as a silent camera. And messages that get lost.
+A real neighbourhood instead of a grid, with its real streets. Then messages from somebody who lies.
 
 ## Run it
 
@@ -147,8 +174,10 @@ python -m urbaiq.compare results 40  # level 1: every method on the same hours
 python -m urbaiq.resist results 100  # level 2: more and more broken cameras
 python -m urbaiq.trust results 60    # level 3: cameras that lie
 python -m urbaiq.whole results 60    # level 4: everything together
+python -m urbaiq.district results 200  # level 5: a silent district
+python -m urbaiq.lost results 100    # level 6: lost messages
 ```
 
-The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist), [`results-trust`](../../tree/results-trust) and [`results-whole`](../../tree/results-whole).
+The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist), [`results-trust`](../../tree/results-trust), [`results-whole`](../../tree/results-whole), [`results-district`](../../tree/results-district) and [`results-lost`](../../tree/results-lost).
 
 MIT license.
