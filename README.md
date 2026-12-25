@@ -19,6 +19,7 @@ The city is a grid of 16 intersections in [SUMO](https://eclipse.dev/sumo/), a t
 | When a camera lies, can the neighbours catch it? | **Yes.** In about a minute, and the city stays almost normal |
 | When a whole district goes silent, can equations find its traffic? | **A little.** 1.5% better than only asking the neighbours |
 | Can the empty side of a road lend a lane to the full side? | **Yes.** 23% less travel time, and 44% less than roads that decide alone when cameras break |
+| Does it work in real streets? | **Yes, in Maârif, for the signs.** 11% faster than with phones only, and 13% faster than if everybody had a phone |
 | Can signs share the traffic, without phones? | **Yes.** 14% less travel time when 30% of drivers already have a phone, 39% less than when everybody takes the closest way |
 | Can signs and moving lanes help each other? | **Yes, in a busy city.** 23% fewer seconds than with phones only. When the city is full, the lanes should stay still |
 | Are late signs dangerous? | **Yes, when everybody obeys them:** 48% slower. Naming several good turns, or imagining the crowd, wins back more than half of it |
@@ -265,14 +266,28 @@ Everything so far happened in an invented grid. This is [a real part of Maârif]
 
 The map has only **one crossroad with lights**. So here the lights of UrbaIQ have little to do, and the signs of level 8 work alone. [The traffic is invented](urbaiq/street.py): nobody gave me counts. Drivers cross the neighbourhood from one edge of the map to another. Without help, they take the way that is fastest when the streets are empty.
 
-**What counts as success, written before the test,** on 100 new hours of each kind:
+![The same hour in Maârif: first the boulevard and the small streets are full, then the traffic is shared](docs/maarif.svg)
 
-| Case | Rule |
-|---|---|
-| Busy. 30% of drivers have a phone, and half of the others follow the signs | at least 8% faster than the same phones without signs, interval above zero |
-| Busy. Everybody follows the signs | at least 5% faster than when everybody has a phone, interval above zero |
-| Busy, same drivers as the first line | at most 10% more metres driven in small streets than without signs |
-| Quiet, same drivers as the first line | at most 1% slower than without signs (whole interval) |
+*One of the worst hours, chosen to show the idea. The averages are below. Map © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).*
+
+Averages over 100 new hours of each kind:
+
+| Who guides the drivers | Busy: seconds | Busy: metres in small streets | Quiet: seconds |
+|---|---|---|---|
+| Nobody: the usual way | 309 | 384 | 130 |
+| 30% have a phone | 199 | 449 | 131 |
+| **30% have a phone, half of the others follow the signs** | **173** | 455 | **130** |
+| Everybody has a phone | 185 | 502 | 132 |
+| **Everybody follows the signs** | **159** | **440** | **130** |
+
+| Rule written before the test | Result | |
+|---|---|---|
+| Busy, 30% phones: at least 8% faster with the signs | 11.0% (between 8.4 and 13.6) | Passed |
+| Busy, signs for all against phones for all: at least 5% faster | 13.2% (between 12.2 and 14.3) | Passed |
+| Busy, 30% phones: at most 10% more metres in small streets with the signs | 1.3% more | Passed |
+| Quiet, 30% phones: at most 1% slower with the signs | 0.2% faster (between 0.1 and 0.3) | Passed |
+
+In the invented grid, thinking of everybody instead of each driver was worth only 2%. In real streets it is worth **13%**: a real neighbourhood has a few boulevards that everybody wants and many small streets around them, so the choice of each driver costs more to the others. The signs also send fewer cars into small streets than phones do.
 
 ## What the maths says
 
@@ -300,10 +315,11 @@ I read the research on traffic after level 4, and it explained several of my res
 - In level 8, drivers who follow no guide never leave the closest way, even in a jam. Real ones learn, so the real gain would be smaller. A sign here names 16 exits: a real one would have to group them.
 - In level 9, nothing was tested with broken cameras: the signs and the lanes count every car.
 - In level 10, everybody obeys the signs, and the delay is always five minutes. How fast roads empty was set by hand for these cities.
+- In level 11, the streets are real but the traffic is not: how many cars, from where, and to where, was invented. Nobody parks, crosses on foot or takes a bus. At crossroads without lights, a car stuck for two minutes is lifted out of the knot: 9% of the cars when nobody is guided, 0.5% with phones and signs.
 
 ## Next
 
-A real neighbourhood instead of a grid, with its real streets. Then messages from somebody who lies.
+A bigger part of Casablanca, with more lights, so that the lights, the signs and the broken cameras can work together. And real counts of cars, if a city shares them.
 
 ## Run it
 
@@ -322,8 +338,9 @@ python -m urbaiq.share results 100 busy  # level 8: signs that share the traffic
 python -m urbaiq.plan results 100 busy   # level 9: signs and lanes together
 python -m urbaiq.late results 100        # level 10: signs that are late
 python -m urbaiq.protect results 100     # level 10: roads that block the others
+python -m urbaiq.street results 100 busy # level 11: real streets
 ```
 
-The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist), [`results-trust`](../../tree/results-trust), [`results-whole`](../../tree/results-whole), [`results-district`](../../tree/results-district), [`results-lost`](../../tree/results-lost), [`results-tides`](../../tree/results-tides), [`results-share`](../../tree/results-share), [`results-plan`](../../tree/results-plan) and [`results-ideas`](../../tree/results-ideas).
+The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist), [`results-trust`](../../tree/results-trust), [`results-whole`](../../tree/results-whole), [`results-district`](../../tree/results-district), [`results-lost`](../../tree/results-lost), [`results-tides`](../../tree/results-tides), [`results-share`](../../tree/results-share), [`results-plan`](../../tree/results-plan), [`results-ideas`](../../tree/results-ideas) and [`results-street`](../../tree/results-street).
 
 MIT license.
