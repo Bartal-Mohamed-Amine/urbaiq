@@ -22,7 +22,7 @@ METHODS = {'max_pressure': MaxPressure, 'safety_timer': SafeMaxPressure, 'checke
 def hour(task):
     """Seconds per car, faults found, seconds to find them, and hours of false alarm."""
     method, seed, fault = task
-    act, world = METHODS[method](), World(seed, **FAULTS[fault]).start()
+    act, world = method(), World(seed, **FAULTS[fault]).start()
     bad = world.freezes | world.empties.any(1)
     found, false, done = np.full(world.count, np.nan), 0, False
     while not done:
@@ -35,26 +35,30 @@ def hour(task):
     return world.result(), len(times), times.sum(), false
 
 
-def main(folder, hours):
+def main(folder, hours, first=FIRST, file='trust.json', ours='checked_by_neighbours', methods=METHODS):
+    """`ours` can be several methods whose names start the same way: several trainings of the same idea."""
+    mine = [m for m in methods if m.startswith(ours)]
     report = {'hours': hours}
     with mp.get_context('spawn').Pool() as pool:
         for fault, what in FAULTS.items():
-            tasks = [(m, FIRST + s, fault) for m in METHODS for s in range(hours)]
-            all_ = dict(zip(METHODS, np.array(pool.map(hour, tasks, chunksize=1)).reshape(len(METHODS), hours, 4)))
-            line = {'seconds_per_car': {m: round(float(x[:, 0].mean()), 1) for m, x in all_.items()},
-                    'false_alarm_hours_per_hour': {m: round(float(x[:, 3].mean()), 3) for m, x in all_.items()}}
+            tasks = [(m, first + s, fault) for m in methods.values() for s in range(hours)]
+            every = np.array(pool.map(hour, tasks, chunksize=1)).reshape(len(methods), hours, 4)
+            groups = {m: every[[k]] for k, m in enumerate(methods) if m not in mine}
+            groups[ours] = every[[k for k, m in enumerate(methods) if m in mine]]
+            line = {'seconds_per_car': {m: round(float(x[..., 0].mean()), 1) for m, x in groups.items()},
+                    'false_alarm_hours_per_hour': {m: round(float(x[..., 3].mean()), 3) for m, x in groups.items()}}
             if what:
                 total = sum(what.values()) * hours
-                line['faults_found_percent'] = {m: round(100 * float(x[:, 1].sum()) / total) for m, x in all_.items()}
-                line['seconds_to_find'] = {m: round(float(x[:, 2].sum() / x[:, 1].sum())) if x[:, 1].sum() else None for m, x in all_.items()}
-            ours = all_['checked_by_neighbours'][:, 0]
-            for other in ('max_pressure', 'safety_timer', 'checked_alone'):
-                gain = 100 * (1 - ours / all_[other][:, 0])[None]
-                line[f'better_than_{other}_percent'] = {'mean': round(float(gain.mean()), 1), 'interval_95': interval(gain), 'hours_won': round(100 * float((gain > 0).mean()))}
+                line['faults_found_percent'] = {m: round(100 * float(x[..., 1].sum()) / total / len(x)) for m, x in groups.items()}
+                line['seconds_to_find'] = {m: round(float(x[..., 2].sum() / x[..., 1].sum())) if x[..., 1].sum() else None for m, x in groups.items()}
+            for other in groups:
+                if other != ours:
+                    gain = 100 * (1 - groups[ours][..., 0] / groups[other][..., 0])
+                    line[f'better_than_{other}_percent'] = {'mean': round(float(gain.mean()), 1), 'interval_95': interval(gain), 'hours_won': round(100 * float((gain > 0).mean()))}
             report[fault] = line
             print(fault, json.dumps(line), flush=True)
     Path(folder).mkdir(exist_ok=True)
-    (Path(folder) / 'trust.json').write_text(json.dumps(report, indent=1))
+    (Path(folder) / file).write_text(json.dumps(report, indent=1))
 
 
 if __name__ == '__main__':
