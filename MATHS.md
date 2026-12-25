@@ -77,3 +77,20 @@ UrbaIQ uses a simple version: each car already on a road counts for three more s
 Known work: [Zaidi, Kulcsár and Wymeersch, 2016](https://research.chalmers.se/en/publication/512008) guide cars and lights together, with the rules of communication networks. [Han and others](https://arxiv.org/abs/1809.05933) study electronic signs over many days, and warn that they can make things worse in the long run, because drivers adapt.
 
 **For UrbaIQ:** the price of anarchy is small in my cities, 1.9%. The big gain is somewhere else: signs reach the drivers that phones do not.
+
+## 8. Can the plan be smarter? (level 9)
+
+What other doctorates suggest for a city that guides its drivers, and what happened when I tried it.
+
+| Idea | Where it comes from | In my cities |
+|---|---|---|
+| Announce what **will** happen, not what is happening. Good advice is a fixed point: the forecast must stay true after the drivers react to it | [Bottom, MIT, 2000](https://dspace.mit.edu/bitstream/1721.1/31095/2/48246572-MIT.pdf) and [Kaysi, MIT](https://dspace.mit.edu/server/api/core/bitstreams/fb7c6d85-67aa-40b5-acaf-b90148ea8b82/content) | No clear gain (between 0 and 1% in trials). Another [study](https://arxiv.org/abs/2105.11790) says why: jams from old information appear when the delay is long, and my signs change every five seconds |
+| Guide only some drivers, and choose their way knowing that the others are selfish (Stackelberg routing) | [Roughgarden, Cornell, 2002](https://www.timroughgarden.org/papers/thesis.pdf), then [Swamy](https://math.uwaterloo.ca/~cswamy/papers/stackelberg-journ.pdf) | Already half true: 35% of drivers who listen are enough. Asking them to compensate more for the others brought nothing |
+| Change the roads and the ways at the same time | [Wollenstein-Betech and others](https://par.nsf.gov/servlets/purl/10382023) | The best result in a busy city, but it does not help when the city is full: level 9 |
+| Turn left less often when the city is full | [DePrator, Hitchcock and Gayah](https://pure.psu.edu/en/publications/improving-urban-street-network-efficiency-by-prohibiting-conflict/) | No gain in level 9, on 100 cities |
+
+Not tried yet:
+
+- **Say less.** In [information design](https://www.ideals.illinois.edu/items/136497) (Massicot, Illinois, 2025), a city chooses what it reveals, because telling everything to everybody is not always best.
+- **Jams that block the road behind.** [Vargas Koch, Aachen, 2020](https://publications.rwth-aachen.de/record/807846) studies flows that change over time, where a full road blocks the one before it. It could tell which road to protect first.
+- **Drivers as a crowd.** In mean field games, each driver reacts to the crowd and the crowd is made of drivers. [Cabannes, Berkeley, 2022](https://digitalassets.lib.berkeley.edu/techreports/ucb/incoming/EECS-2023-52.pdf) uses them for navigation apps at the size of a city.
