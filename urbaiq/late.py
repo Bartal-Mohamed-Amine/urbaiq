@@ -75,8 +75,10 @@ class LateWorld(PlanWorld):
                     outside[k] += 1
                     self.pool[k] += self.leave / self.leave.sum()
                     continue
-                turn = int(np.flatnonzero(self.after[before] == k)[0])
-                likely = (self.pool[before] + 1e-6) * (.05 + (self.ways[before].argmin(0) == turn) if hasattr(self, 'ways') else 1)
+                likely = self.pool[before] + 1e-6
+                turn = np.flatnonzero(self.after[before] == k)              # empty when the simulator lifts a stuck car over a road
+                if len(turn) and hasattr(self, 'ways'):
+                    likely = likely * (.05 + (self.ways[before].argmin(0) == turn[0]))
                 likely /= likely.sum()
                 left = max(0, self.pool[before].sum() - 1)                  # exactly one car less
                 rest = np.maximum(0, self.pool[before] - likely)
