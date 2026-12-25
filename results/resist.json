@@ -1,0 +1,143 @@
+{
+ "hours": 100,
+ "broken": {
+  "0": {
+   "seconds_per_car": {
+    "usual_backup": 218.9,
+    "covered_ears": 218.9,
+    "neighbour_eyes": 218.9
+   },
+   "better_than_usual_backup_percent": {
+    "mean": 0.0,
+    "interval_95": [
+     0.0,
+     0.0
+    ],
+    "hours_won": 0
+   },
+   "better_than_covered_ears_percent": {
+    "mean": 0.0,
+    "interval_95": [
+     0.0,
+     0.0
+    ],
+    "hours_won": 0
+   }
+  },
+  "2": {
+   "seconds_per_car": {
+    "usual_backup": 255.5,
+    "covered_ears": 249.8,
+    "neighbour_eyes": 233.8
+   },
+   "better_than_usual_backup_percent": {
+    "mean": 6.7,
+    "interval_95": [
+     5.0,
+     8.5
+    ],
+    "hours_won": 85
+   },
+   "better_than_covered_ears_percent": {
+    "mean": 4.9,
+    "interval_95": [
+     3.3,
+     6.6
+    ],
+    "hours_won": 57
+   }
+  },
+  "4": {
+   "seconds_per_car": {
+    "usual_backup": 281.4,
+    "covered_ears": 270.4,
+    "neighbour_eyes": 251.0
+   },
+   "better_than_usual_backup_percent": {
+    "mean": 9.1,
+    "interval_95": [
+     7.4,
+     10.9
+    ],
+    "hours_won": 90
+   },
+   "better_than_covered_ears_percent": {
+    "mean": 5.9,
+    "interval_95": [
+     4.3,
+     7.5
+    ],
+    "hours_won": 67
+   }
+  },
+  "6": {
+   "seconds_per_car": {
+    "usual_backup": 299.6,
+    "covered_ears": 287.6,
+    "neighbour_eyes": 270.5
+   },
+   "better_than_usual_backup_percent": {
+    "mean": 8.7,
+    "interval_95": [
+     7.0,
+     10.4
+    ],
+    "hours_won": 91
+   },
+   "better_than_covered_ears_percent": {
+    "mean": 5.1,
+    "interval_95": [
+     3.6,
+     6.7
+    ],
+    "hours_won": 63
+   }
+  },
+  "8": {
+   "seconds_per_car": {
+    "usual_backup": 317.8,
+    "covered_ears": 303.4,
+    "neighbour_eyes": 288.9
+   },
+   "better_than_usual_backup_percent": {
+    "mean": 8.3,
+    "interval_95": [
+     6.6,
+     9.9
+    ],
+    "hours_won": 88
+   },
+   "better_than_covered_ears_percent": {
+    "mean": 4.2,
+    "interval_95": [
+     2.8,
+     5.6
+    ],
+    "hours_won": 64
+   }
+  },
+  "12": {
+   "seconds_per_car": {
+    "usual_backup": 344.3,
+    "covered_ears": 325.3,
+    "neighbour_eyes": 320.9
+   },
+   "better_than_usual_backup_percent": {
+    "mean": 6.2,
+    "interval_95": [
+     4.6,
+     7.8
+    ],
+    "hours_won": 84
+   },
+   "better_than_covered_ears_percent": {
+    "mean": 1.2,
+    "interval_95": [
+     0.4,
+     2.0
+    ],
+    "hours_won": 51
+   }
+  }
+ }
+}
