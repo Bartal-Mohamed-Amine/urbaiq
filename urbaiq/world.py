@@ -28,17 +28,19 @@ class World:
         net = network()
         self.names = sorted(light.getID() for light in net.getTrafficLights())
         place = {name: i for i, name in enumerate(self.names)}
-        self.lanes, self.far, self.neighbour = [], [], []
+        self.lanes, self.near, self.far, self.neighbour = [], [], [], []
         for name in self.names:
             links = {index: lane for lane, _, index in net.getTLS(name).getConnections()}
-            lanes, far, around = [], [], []
+            lanes, close, far, around = [], [], [], []
             for side in range(4):
                 near = links[4 * side].getEdge()                         # the last 80 metres: what the camera sees
                 before = next(iter(near.getIncoming()))                  # the rest of the road: nobody sees it
                 lanes.append([lane.getID() for lane in near.getLanes()])
+                close.append(near.getID())
                 far.append(before.getID())
                 around.append(place.get(before.getFromNode().getID(), -1))
             self.lanes.append(lanes)
+            self.near.append(close)
             self.far.append(far)
             self.neighbour.append(around)
         self.count = len(self.names)
@@ -58,6 +60,7 @@ class World:
         for name in self.names:
             libsumo.trafficlight.setRedYellowGreenState(name, PHASES[0])
         self.sent, self.on_road = np.zeros((6, self.count, 4)), [[set()] * 4 for _ in range(self.count)]
+        self.met, self.in_camera = np.zeros((self.count, 4)), [[set()] * 4 for _ in range(self.count)]
         self.look()
         return self
 
@@ -75,6 +78,9 @@ class World:
                 now = set(libsumo.edge.getLastStepVehicleIDs(self.far[i][side]))
                 arrived[i, side] = len(now - self.on_road[i][side])
                 self.on_road[i][side] = now
+                here = set(libsumo.edge.getLastStepVehicleIDs(self.near[i][side]))
+                self.met[i, side] = len(here - self.in_camera[i][side])     # cars that came into view in the last five seconds
+                self.in_camera[i][side] = here
         self.sent = np.concatenate([arrived[None], self.sent[:-1]])     # cars that entered each road, in steps of five seconds, newest first
         # What the cameras really give: nothing, when they are broken
         works = ~self.blind[:, None]
