@@ -20,6 +20,7 @@ The city is a grid of 16 intersections in [SUMO](https://eclipse.dev/sumo/), a t
 | When a whole district goes silent, can equations find its traffic? | **A little.** 1.5% better than only asking the neighbours |
 | Can the empty side of a road lend a lane to the full side? | **Yes.** 23% less travel time, and 44% less than roads that decide alone when cameras break |
 | Can signs share the traffic, without phones? | **Yes.** 14% less travel time when 30% of drivers already have a phone, 39% less than when everybody takes the closest way |
+| Can signs and moving lanes help each other? | **Yes, in a busy city.** 23% fewer seconds than with phones only. When the city is full, the lanes should stay still |
 | When 60% of the messages are lost, does it still work? | **Yes.** No difference, if each message carries a running total |
 
 Seconds that a car needs to cross the city, on average over 60 hours of traffic:
@@ -208,13 +209,26 @@ Level 7 moves the lanes, level 8 moves the drivers. They can help each other: th
 
 A third part comes from research on [left turns](https://pure.psu.edu/en/publications/improving-urban-street-network-efficiency-by-prohibiting-conflict/): a car that turns left stops everybody else, so a full crossroad works better when its drivers go around the block. Here, each crossroad raises the price of its left turns only while it is full.
 
-**What counts as success, written before the test,** on 100 new cities of each kind. 30% of the drivers have a phone, and where there are signs, half of the others follow them:
+Seconds that a car needs to cross the city, on 100 new cities of each kind. 30% of the drivers have a phone, and where there are signs, half of the others follow them:
 
-| Case | Rule |
-|---|---|
-| Busy | signs and lanes together: at least 8% faster than the signs alone, **and** at least 8% faster than the lanes alone, intervals above zero |
-| Full (11,000 cars per hour, more than the city can take) | fewer left turns: at least 2% faster than signs and lanes without it, interval above zero |
-| Quiet | everything together: at most 1% slower than phones only (whole interval) |
+| | Quiet | Busy | Full: more cars than the city can take |
+|---|---|---|---|
+| Phones only | 190 | 305 | 619 |
+| Lanes that move | 187 | 287 | 669 |
+| Signs | 190 | 255 | **477** |
+| **Signs and lanes** | 188 | **233** | 484 |
+| Signs, lanes, fewer left turns | 188 | 234 | 488 |
+
+| Rule written before the test | Result | |
+|---|---|---|
+| Busy: signs and lanes at least 8% faster than the signs alone, and than the lanes alone | 7.6% (between 6.1 and 9.0) and 13.1% (between 10.2 and 16.4) | Failed, just below |
+| Full: fewer left turns at least 2% faster | 1.9% slower (between -4.8 and 1.0) | Failed |
+| Quiet: everything together at most 1% slower than phones only | 1.0% faster (between 0.8 and 1.2) | Passed |
+
+In a busy city, signs and lanes together are the best I have: 23% fewer seconds than phones only. But each kind of day has its own answer:
+
+- **When the city is full, lending lanes hurts.** Both sides of the road are full, so the side that lends its lane loses as much as the other gains. Only sharing the traffic still helps.
+- **The left turns brought nothing.** My first trials had promised 9%, on six cities. A hundred cities say no.
 
 ## What the maths says
 
@@ -240,6 +254,7 @@ I read the research on traffic after level 4, and it explained several of my res
 - The faults are simple. A camera that miscounts a little would be harder to catch.
 - In level 7, drivers keep the way they had planned. Real ones would move to the road with three lanes. The tide only goes between west and east, and only these roads lend lanes.
 - In level 8, drivers who follow no guide never leave the closest way, even in a jam. Real ones learn, so the real gain would be smaller. A sign here names 16 exits: a real one would have to group them.
+- In level 9, nothing was tested with broken cameras: the signs and the lanes count every car.
 
 ## Next
 
@@ -259,8 +274,9 @@ python -m urbaiq.district results 200  # level 5: a silent district
 python -m urbaiq.lost results 100    # level 6: lost messages
 python -m urbaiq.tides results 60 usual  # level 7: lanes that change direction
 python -m urbaiq.share results 100 busy  # level 8: signs that share the traffic
+python -m urbaiq.plan results 100 busy   # level 9: signs and lanes together
 ```
 
-The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist), [`results-trust`](../../tree/results-trust), [`results-whole`](../../tree/results-whole), [`results-district`](../../tree/results-district), [`results-lost`](../../tree/results-lost), [`results-tides`](../../tree/results-tides) and [`results-share`](../../tree/results-share).
+The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist), [`results-trust`](../../tree/results-trust), [`results-whole`](../../tree/results-whole), [`results-district`](../../tree/results-district), [`results-lost`](../../tree/results-lost), [`results-tides`](../../tree/results-tides), [`results-share`](../../tree/results-share) and [`results-plan`](../../tree/results-plan).
 
 MIT license.
