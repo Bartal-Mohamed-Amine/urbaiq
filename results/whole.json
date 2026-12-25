@@ -1,0 +1,141 @@
+{
+ "hours": 60,
+ "no fault": {
+  "seconds_per_car": {
+   "max_pressure": 217.2,
+   "safety_timer": 219.6,
+   "checked_by_neighbours": 217.2,
+   "whole": 209.6
+  },
+  "false_alarm_hours_per_hour": {
+   "max_pressure": 0.0,
+   "safety_timer": 0.0,
+   "checked_by_neighbours": 0.0,
+   "whole": 0.0
+  },
+  "better_than_max_pressure_percent": {
+   "mean": 3.7,
+   "interval_95": [
+    2.7,
+    4.7
+   ],
+   "hours_won": 85
+  },
+  "better_than_safety_timer_percent": {
+   "mean": 4.7,
+   "interval_95": [
+    3.9,
+    5.5
+   ],
+   "hours_won": 96
+  },
+  "better_than_checked_by_neighbours_percent": {
+   "mean": 3.7,
+   "interval_95": [
+    2.8,
+    4.7
+   ],
+   "hours_won": 85
+  }
+ },
+ "2 frozen cameras": {
+  "seconds_per_car": {
+   "max_pressure": 879.3,
+   "safety_timer": 375.8,
+   "checked_by_neighbours": 236.3,
+   "whole": 225.8
+  },
+  "false_alarm_hours_per_hour": {
+   "max_pressure": 0.0,
+   "safety_timer": 0.0,
+   "checked_by_neighbours": 0.013,
+   "whole": 0.011
+  },
+  "faults_found_percent": {
+   "max_pressure": 0,
+   "safety_timer": 0,
+   "checked_by_neighbours": 100,
+   "whole": 100
+  },
+  "seconds_to_find": {
+   "max_pressure": null,
+   "safety_timer": null,
+   "checked_by_neighbours": 68,
+   "whole": 61
+  },
+  "better_than_max_pressure_percent": {
+   "mean": 73.8,
+   "interval_95": [
+    72.5,
+    75.0
+   ],
+   "hours_won": 100
+  },
+  "better_than_safety_timer_percent": {
+   "mean": 36.6,
+   "interval_95": [
+    32.9,
+    40.2
+   ],
+   "hours_won": 100
+  },
+  "better_than_checked_by_neighbours_percent": {
+   "mean": 4.4,
+   "interval_95": [
+    3.2,
+    5.8
+   ],
+   "hours_won": 90
+  }
+ },
+ "4 roads wrongly shown empty": {
+  "seconds_per_car": {
+   "max_pressure": 321.3,
+   "safety_timer": 282.0,
+   "checked_by_neighbours": 249.0,
+   "whole": 234.7
+  },
+  "false_alarm_hours_per_hour": {
+   "max_pressure": 0.0,
+   "safety_timer": 0.0,
+   "checked_by_neighbours": 0.022,
+   "whole": 0.017
+  },
+  "faults_found_percent": {
+   "max_pressure": 0,
+   "safety_timer": 0,
+   "checked_by_neighbours": 75,
+   "whole": 74
+  },
+  "seconds_to_find": {
+   "max_pressure": null,
+   "safety_timer": null,
+   "checked_by_neighbours": 147,
+   "whole": 122
+  },
+  "better_than_max_pressure_percent": {
+   "mean": 21.7,
+   "interval_95": [
+    17.1,
+    26.6
+   ],
+   "hours_won": 86
+  },
+  "better_than_safety_timer_percent": {
+   "mean": 14.2,
+   "interval_95": [
+    10.6,
+    17.8
+   ],
+   "hours_won": 83
+  },
+  "better_than_checked_by_neighbours_percent": {
+   "mean": 5.8,
+   "interval_95": [
+    4.5,
+    7.0
+   ],
+   "hours_won": 92
+  }
+ }
+}
