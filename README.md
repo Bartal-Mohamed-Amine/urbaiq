@@ -8,9 +8,13 @@ Each intersection runs its own lights and sees only the last 80 metres of its ro
 
 [![The same city twice: a long queue on the left, where nobody checks the cameras](docs/page.png)](https://bartal-mohamed-amine.github.io/urbaiq/)
 
+It can also **guide the drivers**: signs at the crossroads that share the traffic between the streets. Below, the same busy hour in Maârif, a real neighbourhood of Casablanca, with invented traffic. [Averages and limits](#level-11-real-streets-in-maârif)
+
+[![The same hour in Maârif: first full streets, then the traffic is shared](docs/maarif.svg)](#level-11-real-streets-in-maârif)
+
 ## In short
 
-The city is a grid of 16 intersections in [SUMO](https://eclipse.dev/sumo/), a traffic simulator used in research. I started with one idea: lights that talk should work better. **It was wrong, and then it was right somewhere else.**
+Until level 10, the city is a grid of 16 intersections in [SUMO](https://eclipse.dev/sumo/), a traffic simulator used in research. I started with one idea: lights that talk should work better. **It was wrong, and then it was right somewhere else.**
 
 | Question | Answer |
 |---|---|
