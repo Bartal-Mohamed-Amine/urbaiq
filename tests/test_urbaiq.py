@@ -3,6 +3,7 @@ import pytest
 
 from urbaiq.city import gates, paths
 from urbaiq.compare import interval
+from urbaiq.district import SHARES, echo, equations, solvable
 from urbaiq.eyes import BRAINS, CheckedAlone, CoveredEars, NeighbourEyes, Watchful, Whole
 from urbaiq.mind import INPUTS, SIZE, Trained, choose, see, think
 from urbaiq.traffic import write
@@ -185,3 +186,28 @@ def test_the_whole_system_uses_its_brain_where_it_can_see():
     brain = Trained(BRAINS / 'alone-0.npz')
     sees = ~world.blind
     assert (whole(world)[sees] == brain(world)[sees]).all()
+
+
+def flows_of_a_made_up_city(world, rng):
+    """Flows that respect the equations everywhere: random cars at the gates, then every road follows."""
+    everything = np.ones(world.count, bool)
+    place, lines, _, habit = equations(world, everything)
+    values = np.where(habit, rng.uniform(.2, 1, len(place)), 0)
+    return np.linalg.solve(lines, values).reshape(world.count, 4)
+
+
+def test_a_silent_district_is_found_again_from_its_borders(world):
+    flow = flows_of_a_made_up_city(world, np.random.default_rng(0))
+    went = np.array([[sum(share * flow[i, (side - turn) % 4] for turn, share in SHARES.items()) for side in range(4)] for i in range(world.count)])
+    blind = np.zeros(world.count, bool)
+    blind[[5, 6, 9, 10]] = True                     # the four intersections in the middle
+    place, lines, values, habit = equations(world, blind, flow, went)
+    found = np.linalg.lstsq(lines[~habit], values[~habit], rcond=None)[0]
+    assert found == pytest.approx([flow[road] for road in place], abs=1e-6)
+
+
+def test_what_can_be_solved(world):
+    blind = np.zeros(world.count, bool)
+    blind[[0, 1, 4, 5]] = True                      # a district in a corner of the city
+    assert solvable(world, blind) and echo(world, blind) > 1
+    assert not solvable(world, np.ones(world.count, bool)), "when everybody is silent, nobody can know"
