@@ -89,8 +89,8 @@ What other doctorates suggest for a city that guides its drivers, and what happe
 | Change the roads and the ways at the same time | [Wollenstein-Betech and others](https://par.nsf.gov/servlets/purl/10382023) | The best result in a busy city, but it does not help when the city is full: level 9 |
 | Turn left less often when the city is full | [DePrator, Hitchcock and Gayah](https://pure.psu.edu/en/publications/improving-urban-street-network-efficiency-by-prohibiting-conflict/) | No gain in level 9, on 100 cities |
 
-Not tried yet:
+## 9. Three more ideas from doctorates (level 10)
 
-- **Say less.** In [information design](https://www.ideals.illinois.edu/items/136497) (Massicot, Illinois, 2025), a city chooses what it reveals, because telling everything to everybody is not always best.
-- **Jams that block the road behind.** [Vargas Koch, Aachen, 2020](https://publications.rwth-aachen.de/record/807846) studies flows that change over time, where a full road blocks the one before it. It could tell which road to protect first.
-- **Drivers as a crowd.** In mean field games, each driver reacts to the crowd and the crowd is made of drivers. [Cabannes, Berkeley, 2022](https://digitalassets.lib.berkeley.edu/techreports/ucb/incoming/EECS-2023-52.pdf) uses them for navigation apps at the size of a city.
+- **Say less.** In [information design](https://www.ideals.illinois.edu/items/136497) (Massicot, Illinois, 2025), a city chooses what it reveals, because telling everything to everybody is not always best. *In my cities:* no gain with live signs, 17.6% with signs that are five minutes late.
+- **Drivers as a crowd.** In mean field games, each driver reacts to the crowd, and the crowd is made of drivers. Two questions are solved together: forward in time, *where will the crowd be?* and backward in time, *what is the best way from there?* A good plan answers both at once. [Cabannes, Berkeley, 2022](https://digitalassets.lib.berkeley.edu/techreports/ucb/incoming/EECS-2023-52.pdf) proposes them for navigation apps at the size of a city. *In my cities:* no gain with live signs, 19.6% with late ones.
+- **Jams that block the road behind.** [Vargas Koch, Aachen, 2020](https://publications.rwth-aachen.de/record/807846) studies flows that change over time, where a full road blocks the one before it. *In my cities:* closing the door of full roads brought nothing.
