@@ -154,6 +154,17 @@ class SignWorld(LaneWorld):
         self.guide()
         return self
 
+    def think(self, fresh):
+        """For the cities that do more than show signs. fresh: the cars that just entered each road."""
+
+    def crowd(self):
+        """How crowded each road is, in cars on two lanes."""
+        return self.count_of
+
+    def detour(self):
+        """Seconds added to each left turn, to send cars around the block."""
+        return 0
+
     def guide(self):
         """Count the cars of each road, refresh the signs, and let the cars that arrive read them."""
         fresh, cars_now = {}, np.zeros(self.inside)
@@ -163,8 +174,9 @@ class SignWorld(LaneWorld):
             cars_now[k] = len(now) + libsumo.edge.getLastStepVehicleNumber(road + 'n')
         self.count_of += STEP / MEMORY * (cars_now - self.count_of)
         left = np.array([BAY * self.stopped[i, 2 * side + 1] for i, side in self.enters.values()])
+        self.think(fresh)
         if self.follow:
-            self.told, signs = self.ask(self.told, self.free + LIGHT + CARE * self.count_of, left)
+            self.told, signs = self.ask(self.told, self.free + LIGHT + CARE * self.crowd(), left + self.detour())
         if self.phones and self.second % 10 == 0:
             self.map = self.settle(np.array([min(900, libsumo.edge.getTraveltime(r) + libsumo.edge.getTraveltime(r + 'n')) for r in self.enters]), left)[1]
         for road, cars in fresh.items():
