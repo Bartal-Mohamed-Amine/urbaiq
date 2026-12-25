@@ -15,13 +15,21 @@ LOCAL, BORDER = 26, 20                          # numbers seen by the cameras, a
 
 
 class World:
-    def __init__(self, seed, broken=0, cars_per_hour=None, sumo_seed=None):
+    def __init__(self, seed, broken=0, cars_per_hour=None, sumo_seed=None, frozen=0, empty=0):
         self.file, self.cars = write(seed, cars_per_hour)
         self.seed = seed if sumo_seed is None else sumo_seed
         self.lay_out()
         # Intersections whose cameras do not work during this hour
         self.blind = np.zeros(self.count, bool)
         self.blind[np.random.default_rng([seed, 77]).permutation(self.count)[:broken]] = True
+        # Cameras that will freeze: they keep showing the same picture, and nobody is told
+        order = np.random.default_rng([seed, 78]).permutation(self.count)
+        order = order[~self.blind[order]]
+        self.freezes = np.isin(np.arange(self.count), order[:frozen])
+        # Cameras of one side that will say "nobody", whatever comes
+        self.empties = np.zeros((self.count, 4), bool)
+        self.empties[order[frozen:frozen + empty], np.random.default_rng([seed, 79]).integers(0, 4, empty)] = True
+        self.fault_at = 600
 
     def lay_out(self):
         """Find, for each intersection, its cameras and its neighbours."""
@@ -81,10 +89,22 @@ class World:
                 here = set(libsumo.edge.getLastStepVehicleIDs(self.near[i][side]))
                 self.met[i, side] = len(here - self.in_camera[i][side])     # cars that came into view in the last five seconds
                 self.in_camera[i][side] = here
+        frozen = self.freezes & (self.second >= self.fault_at)
+        if frozen.any():        # a frozen camera sees no new car, neither coming nor leaving
+            self.met[frozen] = 0
+            for i, around in enumerate(self.neighbour):
+                arrived[i] *= [j < 0 or not frozen[j] for j in around]
         self.sent = np.concatenate([arrived[None], self.sent[:-1]])     # cars that entered each road, in steps of five seconds, newest first
         # What the cameras really give: nothing, when they are broken
         works = ~self.blind[:, None]
-        self.stopped_seen, self.all_seen = self.stopped * works, self.seen * works
+        fresh = self.stopped * works, self.seen * works
+        if frozen.any():
+            fresh = tuple(np.where(frozen[:, None], old, new) for old, new in zip((self.stopped_seen, self.all_seen), fresh))
+        if self.second >= self.fault_at and self.empties.any():
+            hole = np.repeat(self.empties, 2, axis=1)
+            fresh = tuple(np.where(hole, 0, x) for x in fresh)
+            self.met[self.empties] = 0
+        self.stopped_seen, self.all_seen = fresh
 
     def may_change(self):
         return self.since >= LEAST_GREEN
