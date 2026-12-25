@@ -16,16 +16,15 @@ The city is a grid of 16 intersections in [SUMO](https://eclipse.dev/sumo/), a t
 |---|---|
 | When every camera works, do border signals help? | **No.** 0.5% slower, which is nothing |
 | When a camera is broken, can the neighbours replace it? | **Yes.** Up to 9% less travel time than the usual backup |
-| When a camera lies, can the neighbours catch it? | **Yes.** In 53 seconds, and the city stays almost normal |
+| When a camera lies, can the neighbours catch it? | **Yes.** In about a minute, and the city stays almost normal |
 
 Seconds that a car needs to cross the city, on average over 60 hours of traffic:
 
 | | All cameras work | 2 of 16 frozen | 4 roads wrongly shown empty |
 |---|---|---|---|
-| Max pressure, the reference in research | 222 | 899 | 326 |
-| The same, with the safety timer of real controllers | 224 | 387 | 289 |
-| Each intersection checks its own camera | 222 | 249 | 270 |
-| **The neighbours check** | **222** | **234** | **248** |
+| Max pressure, the reference in research | 217 | 879 | 321 |
+| The same, with the safety timer of real controllers | 220 | 376 | 282 |
+| **UrbaIQ** | **210** | **226** | **235** |
 
 For every test, I wrote what would count as success **before** running it, and used hours of traffic that nothing else had used.
 
@@ -83,7 +82,22 @@ The brain that learned alone drives where the camera is trusted. The neighbours 
 
 **What counts as success, written before the test,** on 60 new hours and with all five brains: without fault, at least 2% faster than max pressure. With each fault, at least 2% faster than level 3. Every 95% interval above zero.
 
-*The test is running. The result will be written here, good or bad.*
+| Rule written before | Result | |
+|---|---|---|
+| No fault: 2% faster than max pressure | 3.7% (between 2.7 and 4.7) | Passed |
+| 2 frozen cameras: 2% faster than level 3 | 4.4% (between 3.2 and 5.8) | Passed |
+| 4 roads shown empty: 2% faster than level 3 | 5.8% (between 4.5 and 7.0) | Passed |
+
+Seconds that a car needs to cross the city, on these 60 hours:
+
+| | All cameras work | 2 of 16 frozen | 4 roads wrongly shown empty |
+|---|---|---|---|
+| Max pressure | 217 | 879 | 321 |
+| With a safety timer | 220 | 376 | 282 |
+| Level 3 | 217 | 236 | 249 |
+| **The whole system** | **210** | **226** | **235** |
+
+With two frozen cameras, the whole system is only 4% slower than max pressure in a city where nothing is broken.
 
 ## What did not work
 
@@ -114,6 +128,6 @@ python -m urbaiq.trust results 60    # level 3: cameras that lie
 python -m urbaiq.whole results 60    # level 4: everything together
 ```
 
-The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist) and [`results-trust`](../../tree/results-trust).
+The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist), [`results-trust`](../../tree/results-trust) and [`results-whole`](../../tree/results-whole).
 
 MIT license.
