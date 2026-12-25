@@ -4,6 +4,7 @@ Each road has two lanes each way, as before. The lane near the middle can be len
 A lent lane opens for the borrower only when the last car of the lender has left it.
 """
 import math
+import os
 import random
 import subprocess
 from functools import lru_cache
@@ -31,6 +32,7 @@ def build():
     if NET.exists():
         return NET
     HERE.mkdir(parents=True, exist_ok=True)
+    draft = lambda kind: HERE / f'draft{os.getpid()}.{kind}.xml'
     nodes, edges, links = [], [], []
     inside = [(x, y) for x in range(SIDE) for y in range(SIDE)]
     for x, y in inside:
@@ -54,9 +56,10 @@ def build():
                       [(right, 0, 0), (straight, 0, 0), (straight, 1, 1), (straight, 1, 0), (straight, 2, 2), (straight, 2, 1), (left, 3, 1), (left, 3, 0)]]
     for kind, rows in (('nod', nodes), ('edg', edges), ('con', links)):
         tag = {'nod': 'nodes', 'edg': 'edges', 'con': 'connections'}[kind]
-        (HERE / f'lanes.{kind}.xml').write_text(f'<{tag}>\n' + '\n'.join(dict.fromkeys(rows)) + f'\n</{tag}>\n')
-    subprocess.run([sumolib.checkBinary('netconvert'), '-n', str(HERE / 'lanes.nod.xml'), '-e', str(HERE / 'lanes.edg.xml'), '-x', str(HERE / 'lanes.con.xml'),
-                    '--no-turnarounds', 'true', '-o', str(NET)], check=True, capture_output=True)
+        draft(kind).write_text(f'<{tag}>\n' + '\n'.join(dict.fromkeys(rows)) + f'\n</{tag}>\n')
+    subprocess.run([sumolib.checkBinary('netconvert'), '-n', str(draft('nod')), '-e', str(draft('edg')), '-x', str(draft('con')),
+                    '--no-turnarounds', 'true', '-o', str(draft('net'))], check=True, capture_output=True)
+    draft('net').replace(NET)               # in one move: several simulations may start together
     return NET
 
 
