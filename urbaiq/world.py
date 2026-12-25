@@ -4,7 +4,7 @@ import numpy as np
 import libsumo
 import sumolib
 
-from .city import SIDE, network
+from .city import SIDE, build, network
 from .traffic import HOUR, write
 
 STEP, YELLOW, LEAST_GREEN = 5, 3, 10            # seconds
@@ -15,6 +15,8 @@ LOCAL, BORDER = 26, 20                          # numbers seen by the cameras, a
 
 
 class World:
+    length = HOUR               # seconds of traffic
+
     def __init__(self, seed, broken=0, cars_per_hour=None, sumo_seed=None, frozen=0, empty=0, dark=0):
         self.file, self.cars = write(seed, cars_per_hour)
         self.seed = seed if sumo_seed is None else sumo_seed
@@ -34,6 +36,9 @@ class World:
         self.empties = np.zeros((self.count, 4), bool)
         self.empties[order[frozen:frozen + empty], np.random.default_rng([seed, 79]).integers(0, 4, empty)] = True
         self.fault_at = 600
+
+    def network_file(self):
+        return build()
 
     def lay_out(self):
         """Find, for each intersection, its cameras and its neighbours."""
@@ -56,21 +61,22 @@ class World:
             self.far.append(far)
             self.neighbour.append(around)
         self.count = len(self.names)
+        self.lights = [PHASES] * self.count                              # what each phase looks like, at each intersection
 
     def start(self):
         try:
             libsumo.close()
         except Exception:
             pass
-        libsumo.start([sumolib.checkBinary('sumo'), '-n', str(network_file()), '-r', str(self.file), '--seed', str(self.seed % 2**31), '--no-step-log', '--no-warnings',
+        libsumo.start([sumolib.checkBinary('sumo'), '-n', str(self.network_file()), '-r', str(self.file), '--seed', str(self.seed % 2**31), '--no-step-log', '--no-warnings',
                        '--time-to-teleport', '-1', '--waiting-time-memory', '1000', '--step-length', '1'])
         self.phase = np.zeros(self.count, int)
         self.since = np.full(self.count, LEAST_GREEN)
         self.waited = np.zeros((self.count, 4))      # seconds since each phase was last green
         self.second = 0
         self.lost = 0.0             # car-seconds spent in the city, or waiting to enter it
-        for name in self.names:
-            libsumo.trafficlight.setRedYellowGreenState(name, PHASES[0])
+        for name, lights in zip(self.names, self.lights):
+            libsumo.trafficlight.setRedYellowGreenState(name, lights[0])
         self.sent, self.on_road = np.zeros((6, self.count, 4)), [[set()] * 4 for _ in range(self.count)]
         self.met, self.in_camera = np.zeros((self.count, 4)), [[set()] * 4 for _ in range(self.count)]
         self.look()
@@ -82,10 +88,10 @@ class World:
         arrived = np.zeros((self.count, 4))
         for i in range(self.count):
             for side in range(4):
-                right, straight, left = self.lanes[i][side]
-                self.stopped[i, 2 * side] = lane.getLastStepHaltingNumber(right) + lane.getLastStepHaltingNumber(straight)
+                *through, left = self.lanes[i][side]
+                self.stopped[i, 2 * side] = sum(lane.getLastStepHaltingNumber(x) for x in through)
                 self.stopped[i, 2 * side + 1] = lane.getLastStepHaltingNumber(left)
-                self.seen[i, 2 * side] = lane.getLastStepVehicleNumber(right) + lane.getLastStepVehicleNumber(straight)
+                self.seen[i, 2 * side] = sum(lane.getLastStepVehicleNumber(x) for x in through)
                 self.seen[i, 2 * side + 1] = lane.getLastStepVehicleNumber(left)
                 now = set(libsumo.edge.getLastStepVehicleIDs(self.far[i][side]))
                 arrived[i, side] = len(now - self.on_road[i][side])
@@ -118,11 +124,11 @@ class World:
         wanted = np.where(self.may_change(), wanted, self.phase)
         changing = wanted != self.phase
         for i in np.flatnonzero(changing):
-            libsumo.trafficlight.setRedYellowGreenState(self.names[i], PHASES[self.phase[i]].replace('G', 'y'))
+            libsumo.trafficlight.setRedYellowGreenState(self.names[i], self.lights[i][self.phase[i]].replace('G', 'y').replace('g', 'y'))
         for second in range(STEP):
             if second == YELLOW:
                 for i in np.flatnonzero(changing):
-                    libsumo.trafficlight.setRedYellowGreenState(self.names[i], PHASES[wanted[i]])
+                    libsumo.trafficlight.setRedYellowGreenState(self.names[i], self.lights[i][wanted[i]])
             libsumo.simulationStep()
             self.lost += libsumo.vehicle.getIDCount() + len(libsumo.simulation.getPendingVehicles())
         self.since = np.where(changing, STEP - YELLOW, self.since + STEP)
@@ -130,7 +136,7 @@ class World:
         self.waited = (self.waited + STEP) * (np.eye(4)[wanted] == 0)
         self.second += STEP
         self.look()
-        return self.second >= HOUR
+        return self.second >= self.length
 
     def road_stopped(self):
         """Cars standing still on all the roads that lead to each intersection, seen or not. Used only to teach."""
@@ -162,8 +168,3 @@ class World:
     def result(self):
         """Average time that a car spends to cross the city, in seconds."""
         return self.lost / max(1, self.cars)
-
-
-def network_file():
-    from .city import build
-    return build()
