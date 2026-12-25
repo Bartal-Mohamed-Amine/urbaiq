@@ -1,0 +1,49 @@
+name: Experiment
+
+# Ten trainings at the same time (two brains, five tries each), then every method on the same unseen hours.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [urbaiq/**, .github/workflows/experiment.yml]
+
+permissions:
+  contents: write
+
+concurrency: {group: experiment, cancel-in-progress: true}
+
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      matrix:
+        hears: [alone, border]
+        attempt: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install -r requirements.txt
+      - run: python -m urbaiq.learn ${{ matrix.hears }} ${{ matrix.attempt }} --hours 1000
+      - uses: actions/upload-artifact@v4
+        with: {name: "${{ matrix.hears }}-${{ matrix.attempt }}", path: results}
+
+  compare:
+    needs: learn
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with: {path: results, merge-multiple: true}
+      - run: python -m urbaiq.compare results 40
+      - name: Keep the results on their own branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan results-only && git rm -rfq --cached . && git add -f results
+          git commit -qm "Results of ${GITHUB_SHA::7}" && git push -f origin results-only:results
