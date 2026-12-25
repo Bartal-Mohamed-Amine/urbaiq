@@ -1,0 +1,39 @@
+{
+ "days": 60,
+ "seconds_per_car": {
+  "fixed": 312.7,
+  "clock": 237.4,
+  "alone": 241.6,
+  "together": 237.0
+ },
+ "lanes_lent_per_day": {
+  "fixed": 0.0,
+  "clock": 40.0,
+  "alone": 24.4,
+  "together": 40.0
+ },
+ "together_better_than_fixed_percent": {
+  "mean": 22.9,
+  "interval_95": [
+   21.1,
+   24.7
+  ],
+  "days_won": 100
+ },
+ "together_better_than_clock_percent": {
+  "mean": 0.1,
+  "interval_95": [
+   -0.4,
+   0.6
+  ],
+  "days_won": 40
+ },
+ "together_better_than_alone_percent": {
+  "mean": 1.8,
+  "interval_95": [
+   1.6,
+   2.1
+  ],
+  "days_won": 97
+ }
+}
