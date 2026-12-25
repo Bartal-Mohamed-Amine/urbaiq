@@ -1,0 +1,3395 @@
+<?xml version='1.0' encoding='utf-8'?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (3338918 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <bounds minlat="33.5801100" minlon="-7.6371300" maxlat="33.5858800" maxlon="-7.6288900" />
+ <node id="26133430" lat="33.5793834" lon="-7.6356624" />
+ <node id="26133569" lat="33.5833340" lon="-7.6319230" />
+ <node id="334635071" lat="33.5863200" lon="-7.6308909" />
+ <node id="334652659" lat="33.5829366" lon="-7.6293225" />
+ <node id="409061283" lat="33.5854197" lon="-7.6306942" />
+ <node id="409061286" lat="33.5850087" lon="-7.6313522" />
+ <node id="409061289" lat="33.5847777" lon="-7.6320750" />
+ <node id="409062975" lat="33.5858325" lon="-7.6313198" />
+ <node id="409062977" lat="33.5853453" lon="-7.6317562" />
+ <node id="409063183" lat="33.5847234" lon="-7.6328333" />
+ <node id="409063800" lat="33.5849195" lon="-7.6321202" />
+ <node id="409069700" lat="33.5857741" lon="-7.6322713" />
+ <node id="409069703" lat="33.5845032" lon="-7.6307456" />
+ <node id="409070301" lat="33.5849137" lon="-7.6330690" />
+ <node id="409070521" lat="33.5852203" lon="-7.6334389" />
+ <node id="409070812" lat="33.5855559" lon="-7.6338514" />
+ <node id="409076735" lat="33.5823935" lon="-7.6353876">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="409076739" lat="33.5826707" lon="-7.6350825" />
+ <node id="409076742" lat="33.5829394" lon="-7.6347932" />
+ <node id="409076744" lat="33.5832008" lon="-7.6345016" />
+ <node id="409076747" lat="33.5834830" lon="-7.6342161" />
+ <node id="409076749" lat="33.5837464" lon="-7.6339244" />
+ <node id="409076756" lat="33.5840042" lon="-7.6336281" />
+ <node id="409076759" lat="33.5843828" lon="-7.6332060" />
+ <node id="424054374" lat="33.5804096" lon="-7.6374969" />
+ <node id="424093545" lat="33.5814696" lon="-7.6304570" />
+ <node id="424093547" lat="33.5830410" lon="-7.6305739" />
+ <node id="424093550" lat="33.5832729" lon="-7.6304935" />
+ <node id="424093976" lat="33.5806939" lon="-7.6315418" />
+ <node id="424093979" lat="33.5808436" lon="-7.6303835" />
+ <node id="455732975" lat="33.5804565" lon="-7.6321412">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing_ref" v="zebra" />
+  <tag k="highway" v="crossing" />
+  <tag k="supervised" v="no" />
+ </node>
+ <node id="455732976" lat="33.5809690" lon="-7.6321086">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="455732977" lat="33.5810328" lon="-7.6320958" />
+ <node id="455732978" lat="33.5813876" lon="-7.6319225" />
+ <node id="455732980" lat="33.5819352" lon="-7.6314175" />
+ <node id="455732981" lat="33.5822024" lon="-7.6309656" />
+ <node id="455732985" lat="33.5825158" lon="-7.6298278" />
+ <node id="455732987" lat="33.5825387" lon="-7.6296266" />
+ <node id="455732988" lat="33.5826286" lon="-7.6287627" />
+ <node id="455732990" lat="33.5787582" lon="-7.6298361" />
+ <node id="455732997" lat="33.5790211" lon="-7.6316071" />
+ <node id="455732999" lat="33.5792550" lon="-7.6315797" />
+ <node id="455733000" lat="33.5793980" lon="-7.6312910" />
+ <node id="455733001" lat="33.5795934" lon="-7.6310417" />
+ <node id="455733002" lat="33.5796884" lon="-7.6309814" />
+ <node id="455733003" lat="33.5798707" lon="-7.6309610" />
+ <node id="455733004" lat="33.5801829" lon="-7.6311383" />
+ <node id="455733005" lat="33.5803263" lon="-7.6313508" />
+ <node id="455733027" lat="33.5800311" lon="-7.6293660" />
+ <node id="455734102" lat="33.5789877" lon="-7.6329931" />
+ <node id="455734103" lat="33.5792248" lon="-7.6328547" />
+ <node id="455734106" lat="33.5798844" lon="-7.6322942" />
+ <node id="455734107" lat="33.5800642" lon="-7.6322153" />
+ <node id="455734108" lat="33.5802861" lon="-7.6321639" />
+ <node id="455735974" lat="33.5845614" lon="-7.6387463" />
+ <node id="455735976" lat="33.5842819" lon="-7.6390318" />
+ <node id="455735978" lat="33.5840043" lon="-7.6393072" />
+ <node id="455735985" lat="33.5866592" lon="-7.6314571" />
+ <node id="455735986" lat="33.5847774" lon="-7.6321744" />
+ <node id="455735987" lat="33.5823819" lon="-7.6328387" />
+ <node id="455735988" lat="33.5820912" lon="-7.6331193" />
+ <node id="455735989" lat="33.5856984" lon="-7.6348148" />
+ <node id="455735990" lat="33.5850324" lon="-7.6355392" />
+ <node id="455735991" lat="33.5847733" lon="-7.6358324" />
+ <node id="455735992" lat="33.5845037" lon="-7.6361147" />
+ <node id="455735993" lat="33.5842349" lon="-7.6364005" />
+ <node id="455735994" lat="33.5839739" lon="-7.6366930" />
+ <node id="455735995" lat="33.5836842" lon="-7.6370046" />
+ <node id="455735998" lat="33.5848495" lon="-7.6384544" />
+ <node id="455735999" lat="33.5859281" lon="-7.6384929" />
+ <node id="455736000" lat="33.5859366" lon="-7.6378785" />
+ <node id="455736001" lat="33.5859429" lon="-7.6372575" />
+ <node id="455736003" lat="33.5859499" lon="-7.6365713" />
+ <node id="455736004" lat="33.5851951" lon="-7.6356514" />
+ <node id="455736007" lat="33.5859560" lon="-7.6356758" />
+ <node id="459996440" lat="33.5852954" lon="-7.6352450" />
+ <node id="459996445" lat="33.5820704" lon="-7.6387442" />
+ <node id="738451724" lat="33.5836466" lon="-7.6301989" />
+ <node id="738452092" lat="33.5809001" lon="-7.6295376" />
+ <node id="738452096" lat="33.5806446" lon="-7.6297663" />
+ <node id="738452098" lat="33.5803765" lon="-7.6299820" />
+ <node id="738452099" lat="33.5801823" lon="-7.6301123" />
+ <node id="738452101" lat="33.5797933" lon="-7.6301117" />
+ <node id="760280165" lat="33.5858282" lon="-7.6300793" />
+ <node id="760280166" lat="33.5860283" lon="-7.6325757" />
+ <node id="760280167" lat="33.5863188" lon="-7.6329243" />
+ <node id="760280168" lat="33.5826014" lon="-7.6381680" />
+ <node id="760280169" lat="33.5813064" lon="-7.6365564" />
+ <node id="760280170" lat="33.5842763" lon="-7.6309930" />
+ <node id="760280171" lat="33.5815765" lon="-7.6362731" />
+ <node id="760280172" lat="33.5818466" lon="-7.6359894" />
+ <node id="760280173" lat="33.5821150" lon="-7.6356942" />
+ <node id="760280176" lat="33.5792379" lon="-7.6299781" />
+ <node id="1130761382" lat="33.5862772" lon="-7.6289112" />
+ <node id="1130774240" lat="33.5852236" lon="-7.6342344" />
+ <node id="1130774243" lat="33.5845412" lon="-7.6342977" />
+ <node id="1130774245" lat="33.5848122" lon="-7.6329496" />
+ <node id="1130774247" lat="33.5848468" lon="-7.6317189" />
+ <node id="1130774249" lat="33.5835447" lon="-7.6287929" />
+ <node id="1130774252" lat="33.5833570" lon="-7.6359180" />
+ <node id="1130774261" lat="33.5845402" lon="-7.6349092" />
+ <node id="1130774262" lat="33.5842719" lon="-7.6345860" />
+ <node id="1130774269" lat="33.5838797" lon="-7.6353370" />
+ <node id="1130774272" lat="33.5836199" lon="-7.6356257" />
+ <node id="1130774275" lat="33.5848378" lon="-7.6346657" />
+ <node id="1130774276" lat="33.5849374" lon="-7.6338843" />
+ <node id="1130774277" lat="33.5860722" lon="-7.6302232" />
+ <node id="1130774280" lat="33.5843638" lon="-7.6347959" />
+ <node id="1130774296" lat="33.5864352" lon="-7.6308304" />
+ <node id="1130774299" lat="33.5867572" lon="-7.6313731" />
+ <node id="1130774301" lat="33.5841391" lon="-7.6350438" />
+ <node id="1130779573" lat="33.5774042" lon="-7.6294062" />
+ <node id="1130781110" lat="33.5810635" lon="-7.6287066" />
+ <node id="1130781112" lat="33.5814591" lon="-7.6291990" />
+ <node id="1130781121" lat="33.5814134" lon="-7.6312353" />
+ <node id="1130781122" lat="33.5815436" lon="-7.6298418" />
+ <node id="1130781123" lat="33.5811699" lon="-7.6286815" />
+ <node id="1130781125" lat="33.5815417" lon="-7.6296361" />
+ <node id="1130781126" lat="33.5814017" lon="-7.6309665" />
+ <node id="1534877433" lat="33.5795912" lon="-7.6354583" />
+ <node id="1534877438" lat="33.5797635" lon="-7.6349795" />
+ <node id="1625065553" lat="33.5794835" lon="-7.6358129" />
+ <node id="1625065557" lat="33.5805211" lon="-7.6373799" />
+ <node id="1625065576" lat="33.5817295" lon="-7.6391032" />
+ <node id="1849822890" lat="33.5801685" lon="-7.6351202" />
+ <node id="1849822893" lat="33.5804410" lon="-7.6348504" />
+ <node id="1849822902" lat="33.5809800" lon="-7.6342947" />
+ <node id="1849822906" lat="33.5815360" lon="-7.6336599" />
+ <node id="1849822908" lat="33.5817118" lon="-7.6334904" />
+ <node id="2126803229" lat="33.5810154" lon="-7.6341735" />
+ <node id="2126803359" lat="33.5795168" lon="-7.6356524" />
+ <node id="2126803360" lat="33.5812542" lon="-7.6339392">
+  <tag k="crossing" v="marked" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="2139416058" lat="33.5851422" lon="-7.6381587" />
+ <node id="2139416074" lat="33.5828721" lon="-7.6323606" />
+ <node id="2139416084" lat="33.5797326" lon="-7.6362473" />
+ <node id="2139416085" lat="33.5800539" lon="-7.6320946" />
+ <node id="2139416099" lat="33.5827273" lon="-7.6305895" />
+ <node id="2139416102" lat="33.5836079" lon="-7.6311395" />
+ <node id="2139416108" lat="33.5789261" lon="-7.6328830" />
+ <node id="2139416111" lat="33.5823857" lon="-7.6316789" />
+ <node id="2139416125" lat="33.5811875" lon="-7.6319034" />
+ <node id="2139416137" lat="33.5824181" lon="-7.6298036" />
+ <node id="2139416140" lat="33.5784572" lon="-7.6331417" />
+ <node id="2139416156" lat="33.5786526" lon="-7.6329554" />
+ <node id="2139416198" lat="33.5820676" lon="-7.6312238" />
+ <node id="2139416211" lat="33.5818060" lon="-7.6314043" />
+ <node id="2139416246" lat="33.5779478" lon="-7.6333901" />
+ <node id="2139416263" lat="33.5824794" lon="-7.6293470" />
+ <node id="2139416268" lat="33.5835229" lon="-7.6317471" />
+ <node id="2139416312" lat="33.5819947" lon="-7.6311397" />
+ <node id="2139416348" lat="33.5808575" lon="-7.6370299" />
+ <node id="2139416358" lat="33.5801572" lon="-7.6357520" />
+ <node id="2139416370" lat="33.5832945" lon="-7.6314161" />
+ <node id="2139416385" lat="33.5831233" lon="-7.6311680" />
+ <node id="2139416392" lat="33.5802767" lon="-7.6320330" />
+ <node id="2139416396" lat="33.5826651" lon="-7.6325625" />
+ <node id="2139416428" lat="33.5823532" lon="-7.6301472" />
+ <node id="2139416435" lat="33.5829377" lon="-7.6322959" />
+ <node id="2139416446" lat="33.5791706" lon="-7.6327501" />
+ <node id="2139416448" lat="33.5784546" lon="-7.6330086" />
+ <node id="2139416454" lat="33.5834470" lon="-7.6308578" />
+ <node id="2139416461" lat="33.5804002" lon="-7.6354444" />
+ <node id="2139416559" lat="33.5780435" lon="-7.6333194" />
+ <node id="2139416568" lat="33.5782070" lon="-7.6332305" />
+ <node id="2139416602" lat="33.5840500" lon="-7.6312190" />
+ <node id="2186546360" lat="33.5855974" lon="-7.6295661" />
+ <node id="2245088865" lat="33.5855178" lon="-7.6367576" />
+ <node id="2245088866" lat="33.5849947" lon="-7.6373542" />
+ <node id="2245088867" lat="33.5818135" lon="-7.6333906" />
+ <node id="2245088868" lat="33.5847342" lon="-7.6376513" />
+ <node id="2245088869" lat="33.5852558" lon="-7.6370564" />
+ <node id="2508507261" lat="33.5828101" lon="-7.6291369" />
+ <node id="2709406925" lat="33.5810444" lon="-7.6288504" />
+ <node id="2916732800" lat="33.5823711" lon="-7.6378906" />
+ <node id="2916737102" lat="33.5821208" lon="-7.6375888" />
+ <node id="2916737104" lat="33.5818750" lon="-7.6372817" />
+ <node id="2916737105" lat="33.5808108" lon="-7.6377961" />
+ <node id="2916737106" lat="33.5815823" lon="-7.6369156" />
+ <node id="3464032538" lat="33.5843412" lon="-7.6397406" />
+ <node id="3464032541" lat="33.5847122" lon="-7.6395717" />
+ <node id="3464032543" lat="33.5851117" lon="-7.6394380" />
+ <node id="3464032554" lat="33.5807172" lon="-7.6345761" />
+ <node id="3530622427" lat="33.5828681" lon="-7.6378799" />
+ <node id="3530622428" lat="33.5831297" lon="-7.6375933" />
+ <node id="3530622429" lat="33.5833989" lon="-7.6373070" />
+ <node id="4184377396" lat="33.5812756" lon="-7.6287581" />
+ <node id="4190455902" lat="33.5847950" lon="-7.6346173" />
+ <node id="5547661352" lat="33.5806125" lon="-7.6365828" />
+ <node id="5547661353" lat="33.5809679" lon="-7.6361506" />
+ <node id="5547661354" lat="33.5803623" lon="-7.6361263" />
+ <node id="5547661355" lat="33.5806480" lon="-7.6357537" />
+ <node id="5549875441" lat="33.5803298" lon="-7.6332885" />
+ <node id="5549875444" lat="33.5801044" lon="-7.6302046" />
+ <node id="5549875446" lat="33.5799647" lon="-7.6335953" />
+ <node id="5574756930" lat="33.5813197" lon="-7.6288234" />
+ <node id="5574756931" lat="33.5813923" lon="-7.6289924" />
+ <node id="5574756932" lat="33.5815007" lon="-7.6293397" />
+ <node id="5574756933" lat="33.5815231" lon="-7.6294872" />
+ <node id="5612187103" lat="33.5837010" lon="-7.6315674" />
+ <node id="5636200684" lat="33.5800407" lon="-7.6310242" />
+ <node id="5636200685" lat="33.5804788" lon="-7.6314842" />
+ <node id="5636200687" lat="33.5805100" lon="-7.6337708">
+  <tag k="highway" v="turning_circle" />
+ </node>
+ <node id="5636200688" lat="33.5806433" lon="-7.6332331" />
+ <node id="5636200689" lat="33.5804395" lon="-7.6329007" />
+ <node id="5636200691" lat="33.5844376" lon="-7.6280189">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing_ref" v="zebra" />
+  <tag k="highway" v="crossing" />
+  <tag k="supervised" v="no" />
+ </node>
+ <node id="5636200692" lat="33.5837339" lon="-7.6286303">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing_ref" v="zebra" />
+  <tag k="highway" v="crossing" />
+  <tag k="supervised" v="no" />
+ </node>
+ <node id="5636200706" lat="33.5824565" lon="-7.6301691" />
+ <node id="5638347727" lat="33.5799332" lon="-7.6351213" />
+ <node id="5638347763" lat="33.5798784" lon="-7.6321721" />
+ <node id="5638347914" lat="33.5804582" lon="-7.6320205">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing_ref" v="zebra" />
+  <tag k="highway" v="crossing" />
+  <tag k="supervised" v="no" />
+ </node>
+ <node id="5638347920" lat="33.5796946" lon="-7.6343018" />
+ <node id="5638347940" lat="33.5816527" lon="-7.6335484" />
+ <node id="5638348150" lat="33.5838826" lon="-7.6285018">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="5638348156" lat="33.5839419" lon="-7.6305440" />
+ <node id="5638348163" lat="33.5834625" lon="-7.6299679" />
+ <node id="5638348164" lat="33.5834951" lon="-7.6303449" />
+ <node id="5638523783" lat="33.5791407" lon="-7.6316186" />
+ <node id="5640584550" lat="33.5779902" lon="-7.6333536" />
+ <node id="5640584551" lat="33.5779232" lon="-7.6334252" />
+ <node id="5640584552" lat="33.5778948" lon="-7.6334775" />
+ <node id="5682335733" lat="33.5865699" lon="-7.6356989">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing_ref" v="zebra" />
+  <tag k="highway" v="crossing" />
+  <tag k="traffic_calming" v="table" />
+ </node>
+ <node id="5682789494" lat="33.5854292" lon="-7.6391798">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6651437287" lat="33.5806296" lon="-7.6331733" />
+ <node id="6651437288" lat="33.5806374" lon="-7.6332584" />
+ <node id="6651437290" lat="33.5799337" lon="-7.6336359" />
+ <node id="6651437291" lat="33.5799108" lon="-7.6336809" />
+ <node id="6651437296" lat="33.5780178" lon="-7.6333348" />
+ <node id="6651437326" lat="33.5826577" lon="-7.6338275" />
+ <node id="6651437332" lat="33.5821951" lon="-7.6370464" />
+ <node id="6651437335" lat="33.5810688" lon="-7.6356362" />
+ <node id="6651437336" lat="33.5808298" lon="-7.6359761" />
+ <node id="6651437338" lat="33.5800499" lon="-7.6358742" />
+ <node id="6657310430" lat="33.5811118" lon="-7.6363283" />
+ <node id="6657310434" lat="33.5787102" lon="-7.6330768" />
+ <node id="6657310435" lat="33.5785648" lon="-7.6331150" />
+ <node id="6657312342" lat="33.5815071" lon="-7.6331939" />
+ <node id="6657312343" lat="33.5814453" lon="-7.6332496" />
+ <node id="6657312344" lat="33.5783477" lon="-7.6331753" />
+ <node id="6657340089" lat="33.5828260" lon="-7.6340364" />
+ <node id="6657340091" lat="33.5829516" lon="-7.6354300" />
+ <node id="6657340095" lat="33.5824317" lon="-7.6373418" />
+ <node id="6837411013" lat="33.5859295" lon="-7.6346918" />
+ <node id="6840256015" lat="33.5834041" lon="-7.6304200" />
+ <node id="6840256017" lat="33.5836224" lon="-7.6310536" />
+ <node id="6840256018" lat="33.5836280" lon="-7.6310831" />
+ <node id="6840256019" lat="33.5836257" lon="-7.6311153" />
+ <node id="6840256020" lat="33.5834961" lon="-7.6308578" />
+ <node id="6840256021" lat="33.5834716" lon="-7.6308525" />
+ <node id="6840256027" lat="33.5848692" lon="-7.6321453" />
+ <node id="6840256030" lat="33.5849443" lon="-7.6314700" />
+ <node id="6840256031" lat="33.5849001" lon="-7.6315708" />
+ <node id="6840256032" lat="33.5847666" lon="-7.6324377" />
+ <node id="6840256035" lat="33.5845989" lon="-7.6329701" />
+ <node id="6841344742" lat="33.5797548" lon="-7.6309638" />
+ <node id="6841344743" lat="33.5795054" lon="-7.6311197" />
+ <node id="6841344744" lat="33.5808082" lon="-7.6295187" />
+ <node id="6847019885" lat="33.5799695" lon="-7.6322472" />
+ <node id="6847019886" lat="33.5796735" lon="-7.6323054" />
+ <node id="6847019887" lat="33.5792254" lon="-7.6327072" />
+ <node id="6847019888" lat="33.5792907" lon="-7.6328024" />
+ <node id="6847034429" lat="33.5823273" lon="-7.6306285" />
+ <node id="6847034430" lat="33.5821974" lon="-7.6306997">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6847034431" lat="33.5824920" lon="-7.6290750" />
+ <node id="6847034432" lat="33.5825831" lon="-7.6292320" />
+ <node id="6847034434" lat="33.5799789" lon="-7.6309935" />
+ <node id="6847034435" lat="33.5800952" lon="-7.6310583" />
+ <node id="6847035937" lat="33.5797296" lon="-7.6324153" />
+ <node id="6847461837" lat="33.5833297" lon="-7.6328051" />
+ <node id="9295682647" lat="33.5859875" lon="-7.6344068" />
+ <node id="9719920326" lat="33.5817432" lon="-7.6347470" />
+ <node id="9719920329" lat="33.5815239" lon="-7.6349814" />
+ <node id="9720203385" lat="33.5849755" lon="-7.6302215" />
+ <node id="9736367327" lat="33.5830551" lon="-7.6355527" />
+ <node id="10164420473" lat="33.5786745" lon="-7.6330868" />
+ <node id="12179426914" lat="33.5853189" lon="-7.6298414" />
+ <node id="12184520951" lat="33.5857917" lon="-7.6389659">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12184855666" lat="33.5780379" lon="-7.6296035" />
+ <node id="12189812637" lat="33.5846340" lon="-7.6394718">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12189812638" lat="33.5842504" lon="-7.6396251">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12194381397" lat="33.5858561" lon="-7.6371576">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12194381399" lat="33.5858651" lon="-7.6364685">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12194426301" lat="33.5860499" lon="-7.6356792">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12200455521" lat="33.5858522" lon="-7.6377761">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12200455522" lat="33.5858492" lon="-7.6384058">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12200455523" lat="33.5858611" lon="-7.6356719">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12202274709" lat="33.5860468" lon="-7.6345383" />
+ <node id="12208922175" lat="33.5806230" lon="-7.6320177" />
+ <node id="12208922176" lat="33.5822851" lon="-7.6304216" />
+ <node id="12248741902" lat="33.5825882" lon="-7.6288424" />
+ <node id="12428738965" lat="33.5838590" lon="-7.6285198">
+  <tag k="direction" v="backward" />
+  <tag k="highway" v="stop" />
+ </node>
+ <node id="12428738966" lat="33.5837004" lon="-7.6286554">
+  <tag k="direction" v="forward" />
+  <tag k="highway" v="stop" />
+ </node>
+ <node id="12464296066" lat="33.5795316" lon="-7.6357631">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+  <tag k="traffic_signals:direction" v="forward" />
+ </node>
+ <node id="12586141637" lat="33.5844630" lon="-7.6348863" />
+ <node id="12586141638" lat="33.5844448" lon="-7.6348752" />
+ <node id="12699487447" lat="33.5792000" lon="-7.6316067" />
+ <node id="12699487448" lat="33.5793042" lon="-7.6315252" />
+ <node id="12699487449" lat="33.5793411" lon="-7.6314393" />
+ <node id="12699487450" lat="33.5794412" lon="-7.6312034" />
+ <node id="12699487451" lat="33.5805046" lon="-7.6298897" />
+ <node id="12699487452" lat="33.5807494" lon="-7.6296154" />
+ <node id="12699746909" lat="33.5847946" lon="-7.6319280" />
+ <node id="12699746910" lat="33.5848170" lon="-7.6318392" />
+ <node id="12700863444" lat="33.5857100" lon="-7.6298773">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12700863445" lat="33.5858018" lon="-7.6297902">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12700863448" lat="33.5857111" lon="-7.6297666" />
+ <node id="12700863449" lat="33.5838413" lon="-7.6285325" />
+ <node id="12702263084" lat="33.5848295" lon="-7.6321624" />
+ <node id="12702263085" lat="33.5849603" lon="-7.6320914" />
+ <node id="12703486876" lat="33.5854603" lon="-7.6297693" />
+ <node id="12703486877" lat="33.5854670" lon="-7.6296851" />
+ <node id="12703486878" lat="33.5853979" lon="-7.6296857" />
+ <node id="12703486879" lat="33.5853798" lon="-7.6298492" />
+ <node id="12703486882" lat="33.5853281" lon="-7.6297637" />
+ <node id="12703486883" lat="33.5846388" lon="-7.6305951" />
+ <node id="12703486889" lat="33.5853521" lon="-7.6297369">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12703486890" lat="33.5854128" lon="-7.6298164">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12704397308" lat="33.5845786" lon="-7.6278924" />
+ <node id="12786277753" lat="33.5858033" lon="-7.6293677">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:island" v="no" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12786277764" lat="33.5854694" lon="-7.6293558">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12786277782" lat="33.5856922" lon="-7.6298450">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+  <tag k="traffic_signals:direction" v="forward" />
+ </node>
+ <node id="12786277783" lat="33.5857868" lon="-7.6297633" />
+ <node id="12786277784" lat="33.5854891" lon="-7.6293882">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+  <tag k="traffic_signals:direction" v="forward" />
+ </node>
+ <node id="12786277785" lat="33.5853818" lon="-7.6297037">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+  <tag k="traffic_signals:direction" v="forward" />
+ </node>
+ <node id="12786277786" lat="33.5857800" lon="-7.6293902">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+  <tag k="traffic_signals:direction" v="backward" />
+ </node>
+ <node id="12842158481" lat="33.5803345" lon="-7.6348456" />
+ <node id="12852932912" lat="33.5778710" lon="-7.6335282">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13064647475" lat="33.5850274" lon="-7.6393326">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13064692703" lat="33.5849032" lon="-7.6385231">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13064712630" lat="33.5846080" lon="-7.6388048">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13064712635" lat="33.5843290" lon="-7.6390920">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13064712640" lat="33.5840434" lon="-7.6393565">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13099640645" lat="33.5796621" lon="-7.6343350" />
+ <node id="13099640646" lat="33.5796308" lon="-7.6343538">
+  <tag k="highway" v="turning_circle" />
+ </node>
+ <node id="13104151024" lat="33.5827122" lon="-7.6291652" />
+ <node id="13105807579" lat="33.5815465" lon="-7.6297451" />
+ <node id="13105807580" lat="33.5824519" lon="-7.6295780" />
+ <node id="13105807581" lat="33.5824878" lon="-7.6292106" />
+ <node id="13105807595" lat="33.5825928" lon="-7.6289734" />
+ <node id="13105807596" lat="33.5826477" lon="-7.6291916" />
+ <node id="13105809502" lat="33.5823898" lon="-7.6305694" />
+ <node id="13105809503" lat="33.5821855" lon="-7.6305318" />
+ <node id="13105809518" lat="33.5820735" lon="-7.6309979" />
+ <node id="13105809519" lat="33.5821129" lon="-7.6309125" />
+ <node id="13105809520" lat="33.5821477" lon="-7.6310803" />
+ <node id="13105809521" lat="33.5822897" lon="-7.6307444">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13105809522" lat="33.5823185" lon="-7.6302943" />
+ <node id="13105809523" lat="33.5823861" lon="-7.6299820" />
+ <node id="13105809524" lat="33.5824876" lon="-7.6300179" />
+ <node id="13105809526" lat="33.5814626" lon="-7.6314017" />
+ <node id="13105809527" lat="33.5814343" lon="-7.6313212" />
+ <node id="13105809528" lat="33.5814002" lon="-7.6311378" />
+ <node id="13105809529" lat="33.5813939" lon="-7.6310411" />
+ <node id="13105809530" lat="33.5815985" lon="-7.6317511" />
+ <node id="13105809532" lat="33.5816114" lon="-7.6316079" />
+ <node id="13105809548" lat="33.5814398" lon="-7.6317504" />
+ <node id="13105809549" lat="33.5813530" lon="-7.6318124" />
+ <node id="13105809550" lat="33.5812768" lon="-7.6318597" />
+ <node id="13105809551" lat="33.5810710" lon="-7.6319503" />
+ <node id="13105809552" lat="33.5811437" lon="-7.6320556" />
+ <node id="13105809553" lat="33.5812385" lon="-7.6320102" />
+ <node id="13105809554" lat="33.5813240" lon="-7.6319620" />
+ <node id="13105809556" lat="33.5814899" lon="-7.6318502" />
+ <node id="13105809557" lat="33.5814468" lon="-7.6318832" />
+ <node id="13105809558" lat="33.5817537" lon="-7.6316139" />
+ <node id="13105809559" lat="33.5818344" lon="-7.6315348" />
+ <node id="13105809560" lat="33.5818857" lon="-7.6314780" />
+ <node id="13105809561" lat="33.5819959" lon="-7.6313309" />
+ <node id="13105809563" lat="33.5817366" lon="-7.6314814" />
+ <node id="13105809564" lat="33.5818841" lon="-7.6313075" />
+ <node id="13105809565" lat="33.5819418" lon="-7.6312215" />
+ <node id="13105809566" lat="33.5809036" lon="-7.6322958" />
+ <node id="13105809567" lat="33.5808297" lon="-7.6323391" />
+ <node id="13105809568" lat="33.5808324" lon="-7.6322584" />
+ <node id="13105809569" lat="33.5807396" lon="-7.6320123" />
+ <node id="13105809583" lat="33.5794457" lon="-7.6325118" />
+ <node id="13105809585" lat="33.5807829" lon="-7.6321298" />
+ <node id="13105809586" lat="33.5805989" lon="-7.6321383" />
+ <node id="13107599823" lat="33.5828656" lon="-7.6305978" />
+ <node id="13107599824" lat="33.5829483" lon="-7.6305908" />
+ <node id="13107599825" lat="33.5831786" lon="-7.6305322" />
+ <node id="13107599826" lat="33.5833421" lon="-7.6304587" />
+ <node id="13109992652" lat="33.5806359" lon="-7.6319434">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13109992653" lat="33.5808186" lon="-7.6322269">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13109992654" lat="33.5805728" lon="-7.6322602">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13123142472" lat="33.5837232" lon="-7.6370529">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13123142475" lat="33.5847960" lon="-7.6383848">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13123142488" lat="33.5839286" lon="-7.6373056">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13249718630" lat="33.5834325" lon="-7.6320434">
+  <tag k="crossing:signals" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13249718633" lat="33.5830213" lon="-7.6292458">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13249718634" lat="33.5824243" lon="-7.6305712">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13249718635" lat="33.5821275" lon="-7.6305266">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13249718636" lat="33.5816939" lon="-7.6318120">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13249718637" lat="33.5785982" lon="-7.6331067">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13249718638" lat="33.5785711" lon="-7.6329772">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13249718640" lat="33.5787663" lon="-7.6329263">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13249718641" lat="33.5787880" lon="-7.6330533">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13249969784" lat="33.5847802" lon="-7.6326314">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13250012806" lat="33.5853719" lon="-7.6344158">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13250012807" lat="33.5859217" lon="-7.6343104">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13250012808" lat="33.5850530" lon="-7.6332336">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13250012809" lat="33.5797759" lon="-7.6323791">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13250012810" lat="33.5797247" lon="-7.6322728">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13252393635" lat="33.5806820" lon="-7.6316220" />
+ <node id="13260727285" lat="33.5811932" lon="-7.6364237" />
+ <node id="13266847629" lat="33.5857088" lon="-7.6340403" />
+ <node id="13266847648" lat="33.5858599" lon="-7.6342344" />
+ <node id="13266847649" lat="33.5855317" lon="-7.6346114" />
+ <node id="13269999491" lat="33.5809233" lon="-7.6319868" />
+ <node id="13287264216" lat="33.5816947" lon="-7.6351874" />
+ <node id="13325097379" lat="33.5822277" lon="-7.6306015" />
+ <node id="13325097380" lat="33.5822634" lon="-7.6304897" />
+ <node id="13325097381" lat="33.5823589" lon="-7.6305162" />
+ <node id="13325097387" lat="33.5824869" lon="-7.6288278" />
+ <node id="13325097388" lat="33.5824070" lon="-7.6287094" />
+ <node id="13333601701" lat="33.5816759" lon="-7.6317872" />
+ <node id="13333601702" lat="33.5815312" lon="-7.6315466" />
+ <node id="13333601704" lat="33.5815423" lon="-7.6316689" />
+ <node id="13333601706" lat="33.5816674" lon="-7.6316894" />
+ <node id="13335880058" lat="33.5814895" lon="-7.6314680" />
+ <node id="13335880059" lat="33.5815432" lon="-7.6315659" />
+ <node id="13335880060" lat="33.5815851" lon="-7.6315968" />
+ <node id="13335880061" lat="33.5815627" lon="-7.6315834" />
+ <node id="13335880062" lat="33.5816622" lon="-7.6316611" />
+ <node id="13335880063" lat="33.5816353" lon="-7.6316196" />
+ <node id="13335880064" lat="33.5816521" lon="-7.6316383" />
+ <node id="13335880065" lat="33.5816587" lon="-7.6317719" />
+ <node id="13335880066" lat="33.5815495" lon="-7.6316951" />
+ <node id="13335880067" lat="33.5815785" lon="-7.6317375" />
+ <node id="13335880068" lat="33.5815618" lon="-7.6317184" />
+ <node id="13335880069" lat="33.5816186" lon="-7.6317544" />
+ <node id="13335880070" lat="33.5816394" lon="-7.6317608" />
+ <node id="13335953236" lat="33.5804134" lon="-7.6314385" />
+ <node id="13335953237" lat="33.5803676" lon="-7.6313991" />
+ <node id="13335953238" lat="33.5801391" lon="-7.6310958" />
+ <node id="13335953239" lat="33.5799285" lon="-7.6309739" />
+ <node id="13335953240" lat="33.5798109" lon="-7.6309587" />
+ <node id="13335953274" lat="33.5805702" lon="-7.6315180" />
+ <node id="13335953275" lat="33.5802716" lon="-7.6312698" />
+ <node id="13336224941" lat="33.5808875" lon="-7.6303881">
+  <tag k="direction" v="backward" />
+  <tag k="highway" v="stop" />
+  <tag k="stop" v="minor" />
+ </node>
+ <node id="13336445772" lat="33.5800304" lon="-7.6343025" />
+ <node id="13336445773" lat="33.5802233" lon="-7.6336833" />
+ <node id="13336451528" lat="33.5807437" lon="-7.6311808" />
+ <node id="13336451537" lat="33.5807168" lon="-7.6313893" />
+ <node id="13336451540" lat="33.5809538" lon="-7.6319807">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13336451541" lat="33.5810894" lon="-7.6320769" />
+ <node id="13336451542" lat="33.5815464" lon="-7.6318007" />
+ <node id="13336451543" lat="33.5811331" lon="-7.6319278" />
+ <node id="13336451544" lat="33.5806420" lon="-7.6332040" />
+ <node id="13336599441" lat="33.5810466" lon="-7.6325086" />
+ <node id="13336599442" lat="33.5809820" lon="-7.6325644" />
+ <node id="13337016554" lat="33.5809078" lon="-7.6341893" />
+ <node id="13337016568" lat="33.5823272" lon="-7.6328911" />
+ <node id="13337016569" lat="33.5821817" lon="-7.6330318" />
+ <node id="13337016570" lat="33.5826452" lon="-7.6331699" />
+ <node id="13337016571" lat="33.5822595" lon="-7.6330248" />
+ <node id="13337016572" lat="33.5823193" lon="-7.6329684" />
+ <node id="13337016573" lat="33.5822642" lon="-7.6328847" />
+ <node id="13337016574" lat="33.5822001" lon="-7.6329450" />
+ <node id="13337016579" lat="33.5822316" lon="-7.6329154">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13337016580" lat="33.5822896" lon="-7.6329964">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13337016581" lat="33.5815195" lon="-7.6336775" />
+ <node id="13337016582" lat="33.5814057" lon="-7.6337905" />
+ <node id="13337016583" lat="33.5814701" lon="-7.6337872" />
+ <node id="13337016584" lat="33.5815127" lon="-7.6337433" />
+ <node id="13337016585" lat="33.5814662" lon="-7.6336744" />
+ <node id="13337016586" lat="33.5814190" lon="-7.6337217" />
+ <node id="13337016593" lat="33.5814873" lon="-7.6337695">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13337016594" lat="33.5814407" lon="-7.6337000">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13337016599" lat="33.5816343" lon="-7.6333782">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13337016600" lat="33.5815753" lon="-7.6334370">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13337023716" lat="33.5816231" lon="-7.6337693">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13337023722" lat="33.5818975" lon="-7.6334953">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13337023724" lat="33.5821733" lon="-7.6332219">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13337138325" lat="33.5808095" lon="-7.6322021">
+  <tag k="direction" v="forward" />
+  <tag k="highway" v="stop" />
+  <tag k="stop" v="minor" />
+ </node>
+ <node id="13337178310" lat="33.5825028" lon="-7.6299177" />
+ <node id="13337178369" lat="33.5790947" lon="-7.6316196" />
+ <node id="13348763575" lat="33.5847681" lon="-7.6323033" />
+ <node id="13351397831" lat="33.5856639" lon="-7.6347726">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13768782133" lat="33.5823040" lon="-7.6327225">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13895157365" lat="33.5840079" lon="-7.6367358">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13903284901" lat="33.5847669" lon="-7.6376140">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13903284904" lat="33.5849575" lon="-7.6373967">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13914964130" lat="33.5850238" lon="-7.6373905">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13915496603" lat="33.5849638" lon="-7.6373158">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13915496607" lat="33.5850285" lon="-7.6373157">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13915496611" lat="33.5852206" lon="-7.6370966">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13915496614" lat="33.5842706" lon="-7.6364453">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13921503814" lat="33.5845222" lon="-7.6386961">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13921503826" lat="33.5834366" lon="-7.6373536">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13924231676" lat="33.5826797" lon="-7.6288680">
+  <tag k="highway" v="stop" />
+ </node>
+ <node id="13924231677" lat="33.5826196" lon="-7.6292092">
+  <tag k="highway" v="stop" />
+ </node>
+ <node id="13948123362" lat="33.5845894" lon="-7.6362253">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13948123368" lat="33.5852215" lon="-7.6370136">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13948348289" lat="33.5856397" lon="-7.6348661">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13948397355" lat="33.5851139" lon="-7.6356435">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13948746733" lat="33.5853232" lon="-7.6358058">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13948746737" lat="33.5848691" lon="-7.6359515">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13948746746" lat="33.5853739" lon="-7.6356569">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13948789508" lat="33.5852908" lon="-7.6370987">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13948789512" lat="33.5852914" lon="-7.6370158">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13948789516" lat="33.5854805" lon="-7.6368001">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13954024956" lat="33.5842496" lon="-7.6389915">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13954024960" lat="33.5831713" lon="-7.6376452">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="14350193935" lat="33.5829599" lon="-7.6379953">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="14350193943" lat="33.5839612" lon="-7.6392531">
+  <tag k="crossing" v="unmarked" />
+  <tag k="crossing:markings" v="no" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="14357429958" lat="33.5851088" lon="-7.6356407" />
+ <node id="14357429959" lat="33.5851053" lon="-7.6356368" />
+ <node id="14357550894" lat="33.5860180" lon="-7.6344703" />
+ <node id="14507165677" lat="33.5846529" lon="-7.6394959">
+  <tag k="highway" v="stop" />
+ </node>
+ <node id="14519521968" lat="33.5867123" lon="-7.6312977">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+  <tag k="traffic_signals:direction" v="forward" />
+ </node>
+ <node id="14519555619" lat="33.5865911" lon="-7.6313486">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="14519555620" lat="33.5866898" lon="-7.6312577">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="14519555623" lat="33.5865661" lon="-7.6315413">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="14519555628" lat="33.5862449" lon="-7.6309602">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <way id="30343824">
+  <nd ref="334652659" />
+  <nd ref="5638348163" />
+  <nd ref="738451724" />
+  <nd ref="5638348156" />
+  <nd ref="760280170" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="lit" v="yes" />
+  <tag k="name" v="Rue Charam Al Cheikh زنقة شرم الشيخ" />
+  <tag k="name:ar" v="زنقة شرم الشيخ" />
+  <tag k="name:fr" v="Rue Charam Al Cheikh" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="30343829">
+  <nd ref="334652659" />
+  <nd ref="13249718633" />
+  <nd ref="1130774249" />
+  <nd ref="12428738966" />
+  <nd ref="5636200692" />
+  <nd ref="12700863449" />
+  <nd ref="12428738965" />
+  <nd ref="5638348150" />
+  <nd ref="5636200691" />
+  <nd ref="12704397308" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Ibnou Bouraid" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="34882008">
+  <nd ref="760280165" />
+  <nd ref="409061283" />
+  <nd ref="409061286" />
+  <nd ref="6840256030" />
+  <nd ref="6840256031" />
+  <nd ref="1130774247" />
+  <nd ref="12699746910" />
+  <nd ref="12699746909" />
+  <nd ref="409061289" />
+  <tag k="highway" v="residential" />
+  <tag k="lane_markings" v="no" />
+  <tag k="name" v="Rue Zaid Ibn Rifaa" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="good" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="34882022">
+  <nd ref="455735986" />
+  <nd ref="12702263084" />
+  <nd ref="6840256027" />
+  <nd ref="409063800" />
+  <nd ref="12702263085" />
+  <nd ref="409062977" />
+  <nd ref="409062975" />
+  <nd ref="14519555628" />
+  <nd ref="334635071" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Rue Alkassar" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="34882025">
+  <nd ref="1130774276" />
+  <nd ref="1130774245" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Zaid Ibn Rifaa" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="34882125">
+  <nd ref="455735985" />
+  <nd ref="14519555623" />
+  <nd ref="409069700" />
+  <nd ref="409070301" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Aziz Bilal زنقة عزيز بلال" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="34882128">
+  <nd ref="409070521" />
+  <nd ref="760280166" />
+  <tag k="highway" v="residential" />
+  <tag k="lane_markings" v="no" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Abou Al Mouataz Al Falaki" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="34882129">
+  <nd ref="760280167" />
+  <nd ref="409070812" />
+  <tag k="highway" v="residential" />
+  <tag k="lane_markings" v="no" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Al Manaziz زنقة المنازيز" />
+  <tag k="name:ar" v="زنقة المنازيز" />
+  <tag k="name:fr" v="Rue Al Manaziz" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="34882152">
+  <nd ref="409063183" />
+  <nd ref="1130774245" />
+  <nd ref="409070301" />
+  <nd ref="13250012808" />
+  <nd ref="409070521" />
+  <nd ref="409070812" />
+  <nd ref="13266847629" />
+  <nd ref="13266847648" />
+  <nd ref="13250012807" />
+  <nd ref="9295682647" />
+  <nd ref="14357550894" />
+  <nd ref="12202274709" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Abou Abdellah Nafii زنقة أبو عبدالله نافع" />
+  <tag k="name:ar" v="زنقة أبو عبدالله نافع" />
+  <tag k="name:fr" v="Rue Abou Abdellah Nafii" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="34882325">
+  <nd ref="424054374" />
+  <nd ref="1625065557" />
+  <nd ref="2139416348" />
+  <nd ref="760280169" />
+  <nd ref="760280171" />
+  <nd ref="760280172" />
+  <nd ref="760280173" />
+  <nd ref="409076735" />
+  <nd ref="409076739" />
+  <nd ref="409076742" />
+  <nd ref="409076744" />
+  <nd ref="409076747" />
+  <nd ref="409076749" />
+  <nd ref="409076756" />
+  <nd ref="409076759" />
+  <nd ref="6840256035" />
+  <nd ref="409063183" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Ibnou Nafiss زنقة ابن نفيس" />
+  <tag k="name:ar" v="زنقة ابن نفيس" />
+  <tag k="name:fr" v="Rue Ibnou Nafiss" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="good" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="38518214">
+  <nd ref="6837411013" />
+  <nd ref="455735989" />
+  <nd ref="13948348289" />
+  <nd ref="459996440" />
+  <nd ref="455735990" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Assaad Ibn Zorara زنقة أسعد ابن زرارة" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="38518216">
+  <nd ref="2245088867" />
+  <nd ref="13337023722" />
+  <nd ref="409076742" />
+  <nd ref="1130774272" />
+  <nd ref="455735993" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Rue Abou Ishaq Almarouni زنقة أبو إسحاق الماروني" />
+  <tag k="name:ar" v="زنقة أبو إسحاق الماروني" />
+  <tag k="name:fr" v="Rue Abou Ishaq Almarouni" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="38518217">
+  <nd ref="455736000" />
+  <nd ref="12200455521" />
+  <nd ref="13948789508" />
+  <nd ref="2245088869" />
+  <nd ref="13948123368" />
+  <nd ref="13948123362" />
+  <nd ref="455735992" />
+  <nd ref="1130774269" />
+  <nd ref="409076744" />
+  <nd ref="6657340089" />
+  <nd ref="6651437326" />
+  <nd ref="13337023724" />
+  <nd ref="455735988" />
+  <tag k="highway" v="residential" />
+  <tag k="lane_markings" v="no" />
+  <tag k="name" v="Rue Abdellah Rajii زنقة عبدالله راجع" />
+  <tag k="name:ar" v="زنقة عبدالله راجع" />
+  <tag k="name:fr" v="Rue Abdellah Rajii" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+  <tag k="width" v="6" />
+ </way>
+ <way id="38518218">
+  <nd ref="455735987" />
+  <nd ref="13337016570" />
+  <nd ref="409076747" />
+  <nd ref="1130774301" />
+  <nd ref="455735991" />
+  <nd ref="13948746737" />
+  <nd ref="2245088865" />
+  <nd ref="12194381397" />
+  <nd ref="455736001" />
+  <tag k="check_date" v="2024-11-02" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Abou Assalt Andaloussi زنقة أبو السلط الأندلسي" />
+  <tag k="name:ar" v="زنقة أبو السلط الأندلسي" />
+  <tag k="name:fr" v="Rue Abou Assalt Andaloussi" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="38518220">
+  <nd ref="455735990" />
+  <nd ref="1130774261" />
+  <nd ref="12586141637" />
+  <nd ref="12586141638" />
+  <nd ref="1130774280" />
+  <nd ref="1130774262" />
+  <nd ref="409076749" />
+  <nd ref="2139416396" />
+  <tag k="check_date" v="2024-10-13" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Ahmed Barakat زنقة أحمد بركات" />
+  <tag k="name:ar" v="زنقة أحمد بركات" />
+  <tag k="name:fr" v="Rue Ahmed Barakat" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="38518222">
+  <nd ref="455736004" />
+  <nd ref="13948746746" />
+  <nd ref="12200455523" />
+  <nd ref="455736007" />
+  <nd ref="12194426301" />
+  <nd ref="5682335733" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue des Landes" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="38518223">
+  <nd ref="2139416435" />
+  <nd ref="6847461837" />
+  <nd ref="409076756" />
+  <nd ref="1130774243" />
+  <nd ref="4190455902" />
+  <nd ref="1130774275" />
+  <nd ref="459996440" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue de l'Atlas زنقة الأطلس" />
+  <tag k="name:ar" v="زنقة الأطلس" />
+  <tag k="name:fr" v="Rue de l'Atlas" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="38518224">
+  <nd ref="455735989" />
+  <nd ref="13351397831" />
+  <nd ref="13266847649" />
+  <nd ref="13250012806" />
+  <nd ref="1130774240" />
+  <nd ref="1130774276" />
+  <nd ref="409076759" />
+  <nd ref="13249718630" />
+  <nd ref="26133569" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue du Marché زنقة السوق" />
+  <tag k="name:ar" v="زنقة السوق" />
+  <tag k="name:fr" v="Rue du Marché" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="38785100">
+  <nd ref="5612187103" />
+  <nd ref="409063183" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="lit" v="yes" />
+  <tag k="name" v="Rue Abou Abdellah Nafii زنقة أبو عبدالله نافع" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="59541107">
+  <nd ref="455733027" />
+  <nd ref="6841344744" />
+  <nd ref="738452092" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue V. P. Pinatel" />
+  <tag k="source" v="Yahoo" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="59541109">
+  <nd ref="6841344744" />
+  <nd ref="12699487452" />
+  <nd ref="738452096" />
+  <nd ref="12699487451" />
+  <nd ref="738452098" />
+  <nd ref="738452099" />
+  <nd ref="5549875444" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Ibnou Al Amid" />
+  <tag k="source" v="Yahoo" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="97667265">
+  <nd ref="12700863445" />
+  <nd ref="1130774277" />
+  <nd ref="1130774296" />
+  <nd ref="14519555620" />
+  <nd ref="14519521968" />
+  <nd ref="1130774299" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="4" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Mohamed Zerktouni شارع محمد الزرقطوني" />
+  <tag k="name:ar" v="شارع محمد الزرقطوني" />
+  <tag k="name:fr" v="Boulevard Mohamed Zerktouni" />
+  <tag k="oneway" v="yes" />
+  <tag k="short_name" v="Boulevard Zerktouni شارع الزرقطوني" />
+  <tag k="short_name:ar" v="شارع الزرقطوني" />
+  <tag k="short_name:fr" v="Boulevard Zerktouni" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+  <tag k="wikidata" v="Q131421783" />
+  <tag k="wikipedia" v="fr:Boulevard Mohamed Zerktouni" />
+ </way>
+ <way id="97667270">
+  <nd ref="1130774262" />
+  <nd ref="1130774243" />
+  <nd ref="1130774276" />
+  <tag k="highway" v="residential" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="97667273">
+  <nd ref="409061283" />
+  <nd ref="409062975" />
+  <tag k="highway" v="residential" />
+  <tag k="lane_markings" v="no" />
+  <tag k="name" v="Rue Abou Abras Assepti" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="97667274">
+  <nd ref="1130774240" />
+  <nd ref="1130774275" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Rue El Hafid Ibnou Nain" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="97668119">
+  <nd ref="455735987" />
+  <nd ref="13768782133" />
+  <nd ref="13249718636" />
+  <nd ref="13333601701" />
+  <nd ref="13335880065" />
+  <nd ref="13335880070" />
+  <nd ref="13335880069" />
+  <nd ref="13105809530" />
+  <nd ref="13335880067" />
+  <nd ref="13335880068" />
+  <nd ref="13335880066" />
+  <nd ref="13333601704" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Ibrahim Ben Adham زنقة إبراهيم بن أدهم" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="97668126">
+  <nd ref="13325097388" />
+  <nd ref="1130781112" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Otarid" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="97668130">
+  <nd ref="1130781125" />
+  <nd ref="2139416137" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Azzohara" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="149534107">
+  <nd ref="1534877438" />
+  <nd ref="13336445772" />
+  <nd ref="13336445773" />
+  <nd ref="5549875441" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Mohamed Bahi زنقة محمد باهي" />
+  <tag k="name:ar" v="زنقة محمد باهي" />
+  <tag k="name:fr" v="Rue Mohamed Bahi" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="149539155">
+  <nd ref="26133430" />
+  <nd ref="1534877433" />
+  <nd ref="5638347727" />
+  <nd ref="13337016554" />
+  <nd ref="2126803229" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="174297822">
+  <nd ref="13105809568" />
+  <nd ref="13105809566" />
+  <nd ref="13336599441" />
+  <nd ref="6657312342" />
+  <nd ref="13337016599" />
+  <nd ref="1849822908" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Al Maidani زنقة الميداني" />
+  <tag k="name:ar" v="زنقة الميداني" />
+  <tag k="name:fr" v="Rue Al Maidani" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="174297850">
+  <nd ref="12184520951" />
+  <nd ref="2139416058" />
+  <nd ref="2245088868" />
+  <nd ref="13895157365" />
+  <nd ref="455735994" />
+  <nd ref="1130774252" />
+  <nd ref="9736367327" />
+  <nd ref="6657340091" />
+  <nd ref="409076739" />
+  <nd ref="13337023716" />
+  <nd ref="1849822906" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Ahmed El Majjati زنقة أحمد المجاطي" />
+  <tag k="name:ar" v="زنقة أحمد المجاطي" />
+  <tag k="name:fr" v="Rue Ahmed El Majjati" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="202733808">
+  <nd ref="2126803359" />
+  <nd ref="12842158481" />
+  <nd ref="2126803229" />
+  <tag k="bicycle" v="no" />
+  <tag k="cutting" v="yes" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="primary" />
+  <tag k="horse" v="no" />
+  <tag k="lanes" v="2" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="202733814">
+  <nd ref="2139416074" />
+  <nd ref="2139416435" />
+  <tag k="check_date" v="2025-03-26" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="203937524">
+  <nd ref="2139416268" />
+  <nd ref="2139416370" />
+  <nd ref="2139416385" />
+  <nd ref="2139416099" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Tal Zaatar زنقة تل الزعتر" />
+  <tag k="name:ar" v="زنقة تل الزعتر" />
+  <tag k="name:fr" v="Rue Tal Zaatar" />
+  <tag k="old_name" v="Rue du Louvre" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="203937556">
+  <nd ref="2139416358" />
+  <nd ref="5547661354" />
+  <nd ref="5547661352" />
+  <nd ref="2139416348" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Mohamed Al Hodaiki زنقة محمد الحديقي" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="203937560">
+  <nd ref="2139416084" />
+  <nd ref="6651437338" />
+  <nd ref="2139416358" />
+  <nd ref="2139416461" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Al Khalil زنقة الخليل" />
+  <tag k="name:ar" v="زنقة الخليل" />
+  <tag k="name:fr" v="Rue Al Khalil" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="203937566">
+  <nd ref="2139416312" />
+  <nd ref="2139416198" />
+  <nd ref="2139416111" />
+  <nd ref="2139416074" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Abou Bakr Al Makhzoumi زنقة أبو بكر المخزومي" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="203937569">
+  <nd ref="2139416385" />
+  <nd ref="2139416454" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="215090994">
+  <nd ref="1130774269" />
+  <nd ref="1130774301" />
+  <nd ref="1130774280" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Place de Babel" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="215090995">
+  <nd ref="2245088868" />
+  <nd ref="13903284901" />
+  <nd ref="13903284904" />
+  <nd ref="2245088866" />
+  <nd ref="13915496607" />
+  <nd ref="13915496611" />
+  <nd ref="2245088869" />
+  <nd ref="13948789512" />
+  <nd ref="13948789516" />
+  <nd ref="2245088865" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Essoulaimania زنقة السليمانية" />
+  <tag k="name:ar" v="زنقة السليمانية" />
+  <tag k="name:fr" v="Rue Essoulaimania" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="215092800">
+  <nd ref="409061289" />
+  <nd ref="2139416602" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Ibn Al Arif إبن العارف" />
+  <tag k="name:ar" v="إبن العارف" />
+  <tag k="name:fr" v="Rue Ibn Al Arif" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="215092802">
+  <nd ref="1130774245" />
+  <nd ref="13249969784" />
+  <nd ref="6840256032" />
+  <nd ref="13348763575" />
+  <nd ref="455735986" />
+  <nd ref="409061289" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Rue Zaid Ibn Rifaa" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="243446010">
+  <nd ref="13105809502" />
+  <nd ref="13249718634" />
+  <nd ref="2139416099" />
+  <nd ref="13107599823" />
+  <nd ref="13107599824" />
+  <nd ref="424093547" />
+  <nd ref="13107599825" />
+  <nd ref="424093550" />
+  <nd ref="13107599826" />
+  <nd ref="6840256015" />
+  <nd ref="5638348164" />
+  <nd ref="738451724" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Al Mortada زنقة المرتضى" />
+  <tag k="name:ar" v="زنقة المرتضى" />
+  <tag k="name:fr" v="Rue Al Mortada" />
+  <tag k="oneway" v="no" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="243446015">
+  <nd ref="455732975" />
+  <nd ref="455734108" />
+  <nd ref="455734107" />
+  <nd ref="6847019885" />
+  <nd ref="455734106" />
+  <nd ref="13250012809" />
+  <nd ref="6847035937" />
+  <nd ref="6847019888" />
+  <nd ref="455734103" />
+  <nd ref="455734102" />
+  <nd ref="13249718641" />
+  <nd ref="6657310434" />
+  <nd ref="10164420473" />
+  <nd ref="13249718637" />
+  <nd ref="6657310435" />
+  <nd ref="2139416140" />
+  <nd ref="6657312344" />
+  <nd ref="2139416568" />
+  <nd ref="2139416559" />
+  <nd ref="6651437296" />
+  <nd ref="5640584550" />
+  <nd ref="2139416246" />
+  <nd ref="5640584551" />
+  <nd ref="5640584552" />
+  <nd ref="12852932912" />
+  <tag k="check_date" v="2024-10-13" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Boulevard du 9 Avril شارع 9 أبريل" />
+  <tag k="name:ar" v="شارع 9 أبريل" />
+  <tag k="name:fr" v="Boulevard du 9 Avril" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+  <tag k="turn:lanes" v="through|through;right|right" />
+ </way>
+ <way id="243446016">
+  <nd ref="2139416448" />
+  <nd ref="13249718638" />
+  <nd ref="2139416156" />
+  <nd ref="13249718640" />
+  <nd ref="2139416108" />
+  <nd ref="2139416446" />
+  <nd ref="6847019887" />
+  <nd ref="13105809583" />
+  <nd ref="6847019886" />
+  <nd ref="13250012810" />
+  <nd ref="5638347763" />
+  <nd ref="2139416085" />
+  <nd ref="2139416392" />
+  <nd ref="5638347914" />
+  <tag k="check_date" v="2025-08-29" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Boulevard du 9 Avril شارع 9 أبريل" />
+  <tag k="name:ar" v="شارع 9 أبريل" />
+  <tag k="name:fr" v="Boulevard du 9 Avril" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="250426638">
+  <nd ref="2126803229" />
+  <nd ref="1849822902" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="257513285">
+  <nd ref="1130774252" />
+  <nd ref="1130774272" />
+  <nd ref="1130774269" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Rue Al Khazin" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="288132613">
+  <nd ref="2916737106" />
+  <nd ref="2916737105" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue El Khatib Al Iraki" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="339220624">
+  <nd ref="3464032538" />
+  <nd ref="12189812638" />
+  <nd ref="13064712640" />
+  <nd ref="455735978" />
+  <nd ref="14350193943" />
+  <nd ref="14350193935" />
+  <nd ref="3530622427" />
+  <nd ref="6657340095" />
+  <nd ref="6651437332" />
+  <nd ref="760280171" />
+  <nd ref="6651437335" />
+  <nd ref="1849822893" />
+  <tag k="check_date" v="2024-09-26" />
+  <tag k="highway" v="residential" />
+  <tag k="image" v="https://d.rapidcdn.app/snapinsta?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJodHRwczovL3Njb250ZW50LmNkbmluc3RhZ3JhbS5jb20vdi90MzkuMzA4MDgtNi8zOTM0NzE3OTJfNzIxMTMyNTYzMzkxMDY5XzQxNDYyMjY3NTM0MDEwOTAxOV9uLmpwZz9zdHA9ZHN0LWpwZ19lMzVfczY0MHg2NDBfc2g" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Ibnou Fariss زنقة ابن فارس" />
+  <tag k="name:ar" v="زنقة ابن فارس" />
+  <tag k="name:fr" v="Rue Ibnou Fariss" />
+  <tag k="old_name:fr" v="Rue du Mont-Blanc" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="339220625">
+  <nd ref="3464032554" />
+  <nd ref="760280172" />
+  <nd ref="3530622428" />
+  <nd ref="13954024960" />
+  <nd ref="13954024956" />
+  <nd ref="455735976" />
+  <nd ref="13064712635" />
+  <nd ref="12189812637" />
+  <nd ref="14507165677" />
+  <nd ref="3464032541" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Ibnou Mounir زنقة ابن منير" />
+  <tag k="name:ar" v="زنقة ابن منير" />
+  <tag k="name:fr" v="Rue Ibnou Mounir" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="339220629">
+  <nd ref="3464032543" />
+  <nd ref="13064647475" />
+  <nd ref="13064712630" />
+  <nd ref="455735974" />
+  <nd ref="13921503814" />
+  <nd ref="13921503826" />
+  <nd ref="3530622429" />
+  <nd ref="760280173" />
+  <nd ref="13287264216" />
+  <nd ref="9719920329" />
+  <nd ref="1849822902" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Abou Zaid Addadoussi زنقة أبو زيد الدادوسي" />
+  <tag k="name:ar" v="زنقة أبو زيد الدادوسي" />
+  <tag k="name:fr" v="Rue Abou Zaid Addadoussi" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="339220630">
+  <nd ref="5682789494" />
+  <nd ref="13064692703" />
+  <nd ref="455735998" />
+  <nd ref="13123142475" />
+  <nd ref="13123142488" />
+  <nd ref="13123142472" />
+  <nd ref="455735995" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Oussama Ibnou Zaid زنقة أسامة بن زيد" />
+  <tag k="name:ar" v="زنقة أسامة بن زيد" />
+  <tag k="name:fr" v="Rue Oussama Ibnou Zaid" />
+  <tag k="old_name:fr" v="Rue du Jura" />
+  <tag k="oneway" v="no" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="418714051">
+  <nd ref="4190455902" />
+  <nd ref="1130774261" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="422535850">
+  <nd ref="1849822890" />
+  <nd ref="2139416461" />
+  <nd ref="5547661355" />
+  <nd ref="6651437336" />
+  <nd ref="5547661353" />
+  <nd ref="6657310430" />
+  <nd ref="13260727285" />
+  <nd ref="760280169" />
+  <nd ref="2916737106" />
+  <nd ref="2916737104" />
+  <nd ref="2916737102" />
+  <nd ref="2916732800" />
+  <nd ref="760280168" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Al Nahas Al Nahoui زنقة النحاس النحوي" />
+  <tag k="name:ar" v="زنقة النحاس النحوي" />
+  <tag k="name:fr" v="Rue Al Nahas Al Nahoui" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="423706666">
+  <nd ref="2186546360" />
+  <nd ref="12786277786" />
+  <nd ref="12786277753" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="4" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="575575271">
+  <nd ref="2139416102" />
+  <nd ref="2139416370" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="575575273">
+  <nd ref="2139416454" />
+  <nd ref="6840256021" />
+  <nd ref="6840256020" />
+  <nd ref="6840256017" />
+  <nd ref="6840256018" />
+  <nd ref="6840256019" />
+  <nd ref="2139416102" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="579216643">
+  <nd ref="5547661353" />
+  <nd ref="5547661352" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Mohamed Al Hodaiki زنقة محمد الحديقي" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="579216644">
+  <nd ref="5547661354" />
+  <nd ref="5547661355" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Mohamed Al Hodaiki زنقة محمد الحديقي" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="579513653">
+  <nd ref="12208922175" />
+  <nd ref="13109992652" />
+  <nd ref="13252393635" />
+  <nd ref="424093976" />
+  <nd ref="13336451537" />
+  <nd ref="13336451528" />
+  <nd ref="424093979" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Mohamed Bahi زنقة محمد باهي" />
+  <tag k="name:ar" v="زنقة محمد باهي" />
+  <tag k="name:fr" v="Rue Mohamed Bahi" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="579517516">
+  <nd ref="455732997" />
+  <nd ref="13337178369" />
+  <nd ref="5638523783" />
+  <nd ref="12699487447" />
+  <nd ref="455732999" />
+  <nd ref="12699487448" />
+  <nd ref="12699487449" />
+  <nd ref="455733000" />
+  <nd ref="12699487450" />
+  <nd ref="6841344743" />
+  <nd ref="455733001" />
+  <nd ref="455733002" />
+  <nd ref="6841344742" />
+  <nd ref="13335953240" />
+  <nd ref="455733003" />
+  <nd ref="13335953239" />
+  <nd ref="6847034434" />
+  <nd ref="5636200684" />
+  <nd ref="6847034435" />
+  <nd ref="13335953238" />
+  <nd ref="455733004" />
+  <nd ref="13335953275" />
+  <nd ref="455733005" />
+  <nd ref="13335953237" />
+  <nd ref="13335953236" />
+  <nd ref="5636200685" />
+  <nd ref="13335953274" />
+  <nd ref="424093976" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Abou Abdellah Ben Habab" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="579517520">
+  <nd ref="13099640646" />
+  <nd ref="13099640645" />
+  <nd ref="5638347920" />
+  <nd ref="6651437291" />
+  <nd ref="6651437290" />
+  <nd ref="5549875446" />
+  <nd ref="5549875441" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Impasse Rue Mohamed Bahi" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="579806766">
+  <nd ref="1130781112" />
+  <nd ref="5574756932" />
+  <nd ref="5574756933" />
+  <nd ref="1130781125" />
+  <nd ref="13105807579" />
+  <nd ref="1130781122" />
+  <nd ref="424093545" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Mansart زنقة مانسار" />
+  <tag k="name:ar" v="زنقة مانسار" />
+  <tag k="name:fr" v="Rue Mansart" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="584022369">
+  <nd ref="1130779573" />
+  <nd ref="12184855666" />
+  <nd ref="455732990" />
+  <nd ref="760280176" />
+  <nd ref="738452101" />
+  <nd ref="5549875444" />
+  <nd ref="424093979" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Al Mortada زنقة المرتضى" />
+  <tag k="name:ar" v="زنقة المرتضى" />
+  <tag k="name:fr" v="Rue Al Mortada" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="589938800">
+  <nd ref="738452092" />
+  <nd ref="2709406925" />
+  <nd ref="1130781110" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Mohamed Bahi زنقة محمد باهي" />
+  <tag k="name:ar" v="زنقة محمد باهي" />
+  <tag k="name:fr" v="Rue Mohamed Bahi" />
+  <tag k="surface" v="sett" />
+ </way>
+ <way id="590294813">
+  <nd ref="5636200687" />
+  <nd ref="6651437288" />
+  <nd ref="5636200688" />
+  <nd ref="13336451544" />
+  <nd ref="6651437287" />
+  <nd ref="5636200689" />
+  <tag k="highway" v="residential" />
+  <tag k="oneway" v="no" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="590584154">
+  <nd ref="424093545" />
+  <nd ref="1130781126" />
+  <nd ref="13105809529" />
+  <nd ref="13105809528" />
+  <nd ref="1130781121" />
+  <nd ref="13105809527" />
+  <nd ref="13105809526" />
+  <nd ref="13335880058" />
+  <nd ref="13333601702" />
+  <nd ref="13335880059" />
+  <nd ref="13335880061" />
+  <nd ref="13335880060" />
+  <nd ref="13105809532" />
+  <nd ref="13335880063" />
+  <nd ref="13335880064" />
+  <nd ref="13335880062" />
+  <nd ref="13333601706" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Mansart زنقة مانسار" />
+  <tag k="name:ar" v="زنقة مانسار" />
+  <tag k="name:fr" v="Rue Mansart" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="590584177">
+  <nd ref="5638347940" />
+  <nd ref="13337016600" />
+  <nd ref="6657312343" />
+  <nd ref="13336599442" />
+  <nd ref="13105809567" />
+  <nd ref="13105809568" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Al Maidani زنقة الميداني" />
+  <tag k="name:ar" v="زنقة الميداني" />
+  <tag k="name:fr" v="Rue Al Maidani" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="708461972">
+  <nd ref="6657312343" />
+  <nd ref="6657312342" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="744728872">
+  <nd ref="1130781123" />
+  <nd ref="4184377396" />
+  <nd ref="5574756930" />
+  <nd ref="5574756931" />
+  <nd ref="1130781112" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Mansart زنقة مانسار" />
+  <tag k="name:ar" v="زنقة مانسار" />
+  <tag k="name:fr" v="Rue Mansart" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="852390143">
+  <nd ref="455735985" />
+  <nd ref="14519555619" />
+  <nd ref="334635071" />
+  <nd ref="760280165" />
+  <nd ref="12700863444" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="4" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Mohamed Zerktouni شارع محمد الزرقطوني" />
+  <tag k="name:ar" v="شارع محمد الزرقطوني" />
+  <tag k="name:fr" v="Boulevard Mohamed Zerktouni" />
+  <tag k="oneway" v="yes" />
+  <tag k="short_name" v="Boulevard Zerktouni شارع الزرقطوني" />
+  <tag k="short_name:ar" v="شارع الزرقطوني" />
+  <tag k="short_name:fr" v="Boulevard Zerktouni" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+  <tag k="wikidata" v="Q131421783" />
+  <tag k="wikipedia" v="fr:Boulevard Mohamed Zerktouni" />
+ </way>
+ <way id="1057819147">
+  <nd ref="9719920329" />
+  <nd ref="9719920326" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="1318474990">
+  <nd ref="455736003" />
+  <nd ref="12194381399" />
+  <nd ref="13948746733" />
+  <nd ref="455736004" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Abou Hayane Attaouhidi زنقة أبو حيان التوحيدي" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1359712254">
+  <nd ref="455735993" />
+  <nd ref="13915496614" />
+  <nd ref="13915496603" />
+  <nd ref="2245088866" />
+  <nd ref="13914964130" />
+  <nd ref="12200455522" />
+  <nd ref="455735999" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Rue Abou Ishaq Almarouni زنقة أبو إسحاق الماروني" />
+  <tag k="name:ar" v="زنقة أبو إسحاق الماروني" />
+  <tag k="name:fr" v="Rue Abou Ishaq Almarouni" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371248075">
+  <nd ref="455732988" />
+  <nd ref="13924231676" />
+  <nd ref="2508507261" />
+  <nd ref="334652659" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="lit" v="yes" />
+  <tag k="name" v="Rue Charam Al Cheikh زنقة شرم الشيخ" />
+  <tag k="name:ar" v="زنقة شرم الشيخ" />
+  <tag k="name:fr" v="Rue Charam Al Cheikh" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371385761">
+  <nd ref="12786277764" />
+  <nd ref="12786277784" />
+  <nd ref="2186546360" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Mohamed Zerktouni شارع محمد الزرقطوني" />
+  <tag k="name:ar" v="شارع محمد الزرقطوني" />
+  <tag k="name:fr" v="Boulevard Mohamed Zerktouni" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="short_name" v="Boulevard Zerktouni شارع الزرقطوني" />
+  <tag k="short_name:ar" v="شارع الزرقطوني" />
+  <tag k="short_name:fr" v="Boulevard Zerktouni" />
+  <tag k="surface" v="asphalt" />
+  <tag k="wikidata" v="Q131421783" />
+  <tag k="wikipedia" v="fr:Boulevard Mohamed Zerktouni" />
+ </way>
+ <way id="1371644037">
+  <nd ref="2186546360" />
+  <nd ref="12703486877" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371644039">
+  <nd ref="2186546360" />
+  <nd ref="12700863448" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Mohamed Zerktouni شارع محمد الزرقطوني" />
+  <tag k="name:ar" v="شارع محمد الزرقطوني" />
+  <tag k="name:fr" v="Boulevard Mohamed Zerktouni" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="short_name" v="Boulevard Zerktouni شارع الزرقطوني" />
+  <tag k="short_name:ar" v="شارع الزرقطوني" />
+  <tag k="short_name:fr" v="Boulevard Zerktouni" />
+  <tag k="surface" v="asphalt" />
+  <tag k="wikidata" v="Q131421783" />
+  <tag k="wikipedia" v="fr:Boulevard Mohamed Zerktouni" />
+ </way>
+ <way id="1371900274">
+  <nd ref="12703486877" />
+  <nd ref="12703486876" />
+  <nd ref="12703486890" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="3" />
+  <tag k="lit" v="yes" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371900275">
+  <nd ref="12703486889" />
+  <nd ref="12786277785" />
+  <nd ref="12703486878" />
+  <nd ref="12703486877" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="3" />
+  <tag k="lit" v="yes" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371900276">
+  <nd ref="2139416074" />
+  <nd ref="2139416396" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371900278">
+  <nd ref="9720203385" />
+  <nd ref="12179426914" />
+  <tag k="check_date" v="2025-03-26" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371900279">
+  <nd ref="12703486883" />
+  <nd ref="9720203385" />
+  <tag k="check_date" v="2025-03-26" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371900280">
+  <nd ref="2139416602" />
+  <nd ref="760280170" />
+  <tag k="check_date" v="2025-03-26" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371900281">
+  <nd ref="760280170" />
+  <nd ref="409069703" />
+  <tag k="check_date" v="2025-03-26" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371900282">
+  <nd ref="409069703" />
+  <nd ref="12703486883" />
+  <tag k="check_date" v="2025-03-26" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371900283">
+  <nd ref="26133569" />
+  <nd ref="2139416268" />
+  <tag k="check_date" v="2025-03-26" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371900284">
+  <nd ref="2139416268" />
+  <nd ref="5612187103" />
+  <tag k="check_date" v="2025-03-26" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371900285">
+  <nd ref="2139416435" />
+  <nd ref="26133569" />
+  <tag k="check_date" v="2025-03-26" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1371900286">
+  <nd ref="2139416396" />
+  <nd ref="455735987" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1425630966">
+  <nd ref="2508507261" />
+  <nd ref="13104151024" />
+  <nd ref="13105807596" />
+  <nd ref="13924231677" />
+  <nd ref="6847034432" />
+  <tag k="highway" v="tertiary_link" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1425801143">
+  <nd ref="13105809532" />
+  <nd ref="13105809563" />
+  <nd ref="2139416211" />
+  <nd ref="13105809564" />
+  <nd ref="13105809565" />
+  <nd ref="2139416312" />
+  <nd ref="13105809518" />
+  <nd ref="13105809519" />
+  <nd ref="6847034430" />
+  <nd ref="13325097379" />
+  <nd ref="13325097380" />
+  <nd ref="12208922176" />
+  <nd ref="13105809522" />
+  <nd ref="2139416428" />
+  <nd ref="13105809523" />
+  <nd ref="2139416137" />
+  <nd ref="13105807580" />
+  <nd ref="2139416263" />
+  <nd ref="13105807581" />
+  <nd ref="6847034431" />
+  <nd ref="13325097387" />
+  <tag k="check_date" v="2024-10-13" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Boulevard du 9 Avril شارع 9 أبريل" />
+  <tag k="name:ar" v="شارع 9 أبريل" />
+  <tag k="name:fr" v="Boulevard du 9 Avril" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1425801144">
+  <nd ref="12248741902" />
+  <nd ref="13105807595" />
+  <nd ref="6847034432" />
+  <nd ref="455732987" />
+  <nd ref="455732985" />
+  <nd ref="13337178310" />
+  <nd ref="13105809524" />
+  <nd ref="5636200706" />
+  <nd ref="13325097381" />
+  <nd ref="6847034429" />
+  <nd ref="13105809521" />
+  <nd ref="455732981" />
+  <nd ref="13105809520" />
+  <nd ref="2139416198" />
+  <nd ref="13105809561" />
+  <nd ref="455732980" />
+  <nd ref="13105809560" />
+  <nd ref="13105809559" />
+  <nd ref="13105809558" />
+  <nd ref="13333601706" />
+  <nd ref="13105809530" />
+  <tag k="check_date" v="2024-10-13" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Boulevard du 9 Avril شارع 9 أبريل" />
+  <tag k="name:ar" v="شارع 9 أبريل" />
+  <tag k="name:fr" v="Boulevard du 9 Avril" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+  <tag k="turn:lanes" v="through|through;right|right" />
+ </way>
+ <way id="1425801163">
+  <nd ref="13109992653" />
+  <nd ref="13337138325" />
+  <nd ref="13105809585" />
+  <nd ref="13105809569" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Al Madani زنقة المدني" />
+  <tag k="name:ar" v="زنقة المدني" />
+  <tag k="name:fr" v="Rue Al Madani" />
+  <tag k="oneway" v="no" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1425801164">
+  <nd ref="5549875441" />
+  <nd ref="5636200689" />
+  <nd ref="13109992654" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Mohamed Bahi زنقة محمد باهي" />
+  <tag k="name:ar" v="زنقة محمد باهي" />
+  <tag k="name:fr" v="Rue Mohamed Bahi" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1425801166">
+  <nd ref="13105809586" />
+  <nd ref="12208922175" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Mohamed Bahi زنقة محمد باهي" />
+  <tag k="name:ar" v="زنقة محمد باهي" />
+  <tag k="name:fr" v="Rue Mohamed Bahi" />
+  <tag k="oneway" v="no" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1426161668">
+  <nd ref="13269999491" />
+  <nd ref="13336451540" />
+  <nd ref="13105809551" />
+  <nd ref="13336451543" />
+  <nd ref="2139416125" />
+  <nd ref="13105809550" />
+  <nd ref="13105809549" />
+  <nd ref="13105809548" />
+  <nd ref="13333601704" />
+  <nd ref="13105809532" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Boulevard du 9 Avril شارع 9 أبريل" />
+  <tag k="name:ar" v="شارع 9 أبريل" />
+  <tag k="name:fr" v="Boulevard du 9 Avril" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1426161669">
+  <nd ref="5638347914" />
+  <nd ref="12208922175" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Boulevard du 9 Avril شارع 9 أبريل" />
+  <tag k="name:ar" v="شارع 9 أبريل" />
+  <tag k="name:fr" v="Boulevard du 9 Avril" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1426161670">
+  <nd ref="13109992654" />
+  <nd ref="13105809586" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Mohamed Bahi زنقة محمد باهي" />
+  <tag k="name:ar" v="زنقة محمد باهي" />
+  <tag k="name:fr" v="Rue Mohamed Bahi" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1426161671">
+  <nd ref="13105809568" />
+  <nd ref="13109992653" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Al Madani زنقة المدني" />
+  <tag k="name:ar" v="زنقة المدني" />
+  <tag k="name:fr" v="Rue Al Madani" />
+  <tag k="oneway" v="no" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1426161672">
+  <nd ref="455732976" />
+  <nd ref="13105809585" />
+  <nd ref="13105809586" />
+  <nd ref="455732975" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Boulevard du 9 Avril شارع 9 أبريل" />
+  <tag k="name:ar" v="شارع 9 أبريل" />
+  <tag k="name:fr" v="Boulevard du 9 Avril" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+  <tag k="turn:lanes" v="through|through;right|right" />
+ </way>
+ <way id="1426161673">
+  <nd ref="13105809530" />
+  <nd ref="13336451542" />
+  <nd ref="13105809556" />
+  <nd ref="13105809557" />
+  <nd ref="455732978" />
+  <nd ref="13105809554" />
+  <nd ref="13105809553" />
+  <nd ref="13105809552" />
+  <nd ref="13336451541" />
+  <nd ref="455732977" />
+  <nd ref="455732976" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Boulevard du 9 Avril شارع 9 أبريل" />
+  <tag k="name:ar" v="شارع 9 أبريل" />
+  <tag k="name:fr" v="Boulevard du 9 Avril" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+  <tag k="turn:lanes" v="through|through;right|right" />
+ </way>
+ <way id="1444227371">
+  <nd ref="12704397308" />
+  <nd ref="12786277764" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Mohamed Zerktouni شارع محمد الزرقطوني" />
+  <tag k="name:ar" v="شارع محمد الزرقطوني" />
+  <tag k="name:fr" v="Boulevard Mohamed Zerktouni" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="short_name" v="Boulevard Zerktouni شارع الزرقطوني" />
+  <tag k="short_name:ar" v="شارع الزرقطوني" />
+  <tag k="short_name:fr" v="Boulevard Zerktouni" />
+  <tag k="surface" v="asphalt" />
+  <tag k="wikidata" v="Q131421783" />
+  <tag k="wikipedia" v="fr:Boulevard Mohamed Zerktouni" />
+ </way>
+ <way id="1444227372">
+  <nd ref="12703486890" />
+  <nd ref="12703486879" />
+  <nd ref="12179426914" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="3" />
+  <tag k="lit" v="yes" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1444227373">
+  <nd ref="12179426914" />
+  <nd ref="12703486882" />
+  <nd ref="12703486889" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="3" />
+  <tag k="lit" v="yes" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1444227374">
+  <nd ref="12700863448" />
+  <nd ref="12786277783" />
+  <nd ref="12700863445" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="4" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Mohamed Zerktouni شارع محمد الزرقطوني" />
+  <tag k="name:ar" v="شارع محمد الزرقطوني" />
+  <tag k="name:fr" v="Boulevard Mohamed Zerktouni" />
+  <tag k="oneway" v="yes" />
+  <tag k="short_name" v="Boulevard Zerktouni شارع الزرقطوني" />
+  <tag k="short_name:ar" v="شارع الزرقطوني" />
+  <tag k="short_name:fr" v="Boulevard Zerktouni" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+  <tag k="wikidata" v="Q131421783" />
+  <tag k="wikipedia" v="fr:Boulevard Mohamed Zerktouni" />
+ </way>
+ <way id="1444227375">
+  <nd ref="12700863444" />
+  <nd ref="12786277782" />
+  <nd ref="12700863448" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="4" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Mohamed Zerktouni شارع محمد الزرقطوني" />
+  <tag k="name:ar" v="شارع محمد الزرقطوني" />
+  <tag k="name:fr" v="Boulevard Mohamed Zerktouni" />
+  <tag k="oneway" v="yes" />
+  <tag k="short_name" v="Boulevard Zerktouni شارع الزرقطوني" />
+  <tag k="short_name:ar" v="شارع الزرقطوني" />
+  <tag k="short_name:fr" v="Boulevard Zerktouni" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+  <tag k="wikidata" v="Q131421783" />
+  <tag k="wikipedia" v="fr:Boulevard Mohamed Zerktouni" />
+ </way>
+ <way id="1444227376">
+  <nd ref="12786277753" />
+  <nd ref="1130761382" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="4" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1446253321">
+  <nd ref="12208922175" />
+  <nd ref="13105809569" />
+  <nd ref="13269999491" />
+  <tag k="foot" v="no" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Boulevard du 9 Avril شارع 9 أبريل" />
+  <tag k="name:ar" v="شارع 9 أبريل" />
+  <tag k="name:fr" v="Boulevard du 9 Avril" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1452992941">
+  <nd ref="13105809502" />
+  <nd ref="6847034429" />
+  <nd ref="13325097379" />
+  <nd ref="13105809503" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Al Mortada زنقة المرتضى" />
+  <tag k="name:ar" v="زنقة المرتضى" />
+  <tag k="name:fr" v="Rue Al Mortada" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1452992942">
+  <nd ref="13105809503" />
+  <nd ref="13325097380" />
+  <nd ref="13325097381" />
+  <nd ref="13105809502" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Al Mortada زنقة المرتضى" />
+  <tag k="name:ar" v="زنقة المرتضى" />
+  <tag k="name:fr" v="Rue Al Mortada" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454149259">
+  <nd ref="424093979" />
+  <nd ref="738452092" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Mohamed Bahi زنقة محمد باهي" />
+  <tag k="name:ar" v="زنقة محمد باهي" />
+  <tag k="name:fr" v="Rue Mohamed Bahi" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454149260">
+  <nd ref="424093979" />
+  <nd ref="13336224941" />
+  <nd ref="424093545" />
+  <nd ref="13249718635" />
+  <nd ref="13105809503" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Rue Al Mortada زنقة المرتضى" />
+  <tag k="name:ar" v="زنقة المرتضى" />
+  <tag k="name:fr" v="Rue Al Mortada" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454213830">
+  <nd ref="13336599441" />
+  <nd ref="13336599442" />
+  <tag k="highway" v="residential" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454259842">
+  <nd ref="1849822908" />
+  <nd ref="5638347940" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454259843">
+  <nd ref="5638347940" />
+  <nd ref="1849822906" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454259844">
+  <nd ref="2245088867" />
+  <nd ref="1849822908" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454259845">
+  <nd ref="13337016582" />
+  <nd ref="2126803360" />
+  <nd ref="2126803229" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454259846">
+  <nd ref="1849822902" />
+  <nd ref="3464032554" />
+  <nd ref="1849822893" />
+  <nd ref="1849822890" />
+  <nd ref="12464296066" />
+  <nd ref="1625065553" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454259847">
+  <nd ref="455735988" />
+  <nd ref="2245088867" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454259848">
+  <nd ref="13337016568" />
+  <nd ref="13337016572" />
+  <nd ref="13337016580" />
+  <nd ref="13337016571" />
+  <nd ref="13337016569" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="3" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454259849">
+  <nd ref="455735987" />
+  <nd ref="13337016568" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454259850">
+  <nd ref="13337016569" />
+  <nd ref="455735988" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454259851">
+  <nd ref="13337016569" />
+  <nd ref="13337016574" />
+  <nd ref="13337016579" />
+  <nd ref="13337016573" />
+  <nd ref="13337016568" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="3" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454259856">
+  <nd ref="1849822906" />
+  <nd ref="13337016581" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454259857">
+  <nd ref="13337016581" />
+  <nd ref="13337016584" />
+  <nd ref="13337016593" />
+  <nd ref="13337016583" />
+  <nd ref="13337016582" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="3" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1454259858">
+  <nd ref="13337016582" />
+  <nd ref="13337016586" />
+  <nd ref="13337016594" />
+  <nd ref="13337016585" />
+  <nd ref="13337016581" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="3" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="yes" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1525953285">
+  <nd ref="5612187103" />
+  <nd ref="2139416602" />
+  <tag k="check_date" v="2025-03-26" />
+  <tag k="highway" v="primary" />
+  <tag k="lanes" v="6" />
+  <tag k="lit" v="yes" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Boulevard Brahim Roudani شارع ابراهيم الروداني" />
+  <tag k="name:ar" v="شارع ابراهيم الروداني" />
+  <tag k="name:fr" v="Boulevard Brahim Roudani" />
+  <tag k="old_ref" v="N1" />
+  <tag k="oneway" v="no" />
+  <tag k="smoothness" v="excellent" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1527658655">
+  <nd ref="455735990" />
+  <nd ref="455735991" />
+  <nd ref="455735992" />
+  <nd ref="455735993" />
+  <nd ref="455735994" />
+  <nd ref="455735995" />
+  <nd ref="3530622429" />
+  <nd ref="3530622428" />
+  <nd ref="3530622427" />
+  <nd ref="760280168" />
+  <nd ref="459996445" />
+  <nd ref="1625065576" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Ahmed El Joumari زنقة أحمد الجوماري" />
+  <tag k="name:ar" v="زنقة أحمد الجوماري" />
+  <tag k="name:fr" v="Rue Ahmed El Joumari" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1530436720">
+  <nd ref="455736004" />
+  <nd ref="13948397355" />
+  <nd ref="14357429958" />
+  <nd ref="14357429959" />
+  <nd ref="455735990" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue des Landes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1597354629">
+  <nd ref="760280166" />
+  <nd ref="409069700" />
+  <nd ref="409062977" />
+  <nd ref="409061286" />
+  <nd ref="409069703" />
+  <tag k="highway" v="residential" />
+  <tag k="lanes" v="1" />
+  <tag k="name" v="Rue Daoud Dahiri زنقة داوود الظاهري" />
+  <tag k="name:ar" v="زنقة داوود الظاهري" />
+  <tag k="name:fr" v="Rue Daoud Dahiri" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <relation id="18893514">
+  <member type="node" ref="1130761382" role="via" />
+  <member type="way" ref="1444227376" role="from" />
+  <member type="way" ref="1444227376" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="18896241">
+  <member type="way" ref="30343829" role="from" />
+  <member type="node" ref="12704397308" role="via" />
+  <member type="way" ref="1444227371" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="18896244">
+  <member type="node" ref="12704397308" role="via" />
+  <member type="way" ref="1444227371" role="from" />
+  <member type="way" ref="1444227371" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="18898185">
+  <member type="way" ref="1371644039" role="from" />
+  <member type="node" ref="2186546360" role="via" />
+  <member type="way" ref="1371644039" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="18899601">
+  <member type="way" ref="1371385761" role="from" />
+  <member type="node" ref="2186546360" role="via" />
+  <member type="way" ref="1371385761" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="18899602">
+  <member type="way" ref="1371385761" role="from" />
+  <member type="node" ref="2186546360" role="via" />
+  <member type="way" ref="1371644037" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="18899603">
+  <member type="way" ref="1371644039" role="from" />
+  <member type="node" ref="2186546360" role="via" />
+  <member type="way" ref="423706666" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="18899609">
+  <member type="way" ref="1371900279" role="from" />
+  <member type="node" ref="9720203385" role="via" />
+  <member type="way" ref="1371900279" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="18899614">
+  <member type="way" ref="1371900282" role="from" />
+  <member type="node" ref="12703486883" role="via" />
+  <member type="way" ref="1371900282" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="18899621">
+  <member type="way" ref="1371900280" role="from" />
+  <member type="node" ref="760280170" role="via" />
+  <member type="way" ref="1371900280" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="18899630">
+  <member type="way" ref="1371900285" role="from" />
+  <member type="node" ref="2139416435" role="via" />
+  <member type="way" ref="1371900285" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19892953">
+  <member type="way" ref="1454259843" role="from" />
+  <member type="node" ref="5638347940" role="via" />
+  <member type="way" ref="1454259843" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19892955">
+  <member type="way" ref="1454259856" role="from" />
+  <member type="node" ref="1849822906" role="via" />
+  <member type="way" ref="1454259856" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19892956">
+  <member type="way" ref="1454259843" role="from" />
+  <member type="node" ref="1849822906" role="via" />
+  <member type="way" ref="1454259843" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19892959">
+  <member type="way" ref="1454259845" role="from" />
+  <member type="node" ref="2126803229" role="via" />
+  <member type="way" ref="1454259845" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19892963">
+  <member type="way" ref="1454259847" role="from" />
+  <member type="node" ref="2245088867" role="via" />
+  <member type="way" ref="1454259847" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19892967">
+  <member type="way" ref="1454259849" role="from" />
+  <member type="node" ref="455735987" role="via" />
+  <member type="way" ref="38518218" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19892968">
+  <member type="way" ref="1454259849" role="from" />
+  <member type="node" ref="455735987" role="via" />
+  <member type="way" ref="1454259849" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19892969">
+  <member type="way" ref="1371900286" role="from" />
+  <member type="node" ref="455735987" role="via" />
+  <member type="way" ref="1371900286" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19892970">
+  <member type="way" ref="1371900286" role="from" />
+  <member type="node" ref="455735987" role="via" />
+  <member type="way" ref="97668119" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19892973">
+  <member type="way" ref="1371900283" role="from" />
+  <member type="node" ref="2139416268" role="via" />
+  <member type="way" ref="1371900283" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19892979">
+  <member type="way" ref="1454259856" role="from" />
+  <member type="node" ref="13337016581" role="via" />
+  <member type="way" ref="1454259856" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19892980">
+  <member type="way" ref="1454259845" role="from" />
+  <member type="node" ref="13337016582" role="via" />
+  <member type="way" ref="1454259845" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814092">
+  <member type="way" ref="215092800" role="from" />
+  <member type="node" ref="2139416602" role="via" />
+  <member type="way" ref="1525953285" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814093">
+  <member type="way" ref="1597354629" role="from" />
+  <member type="node" ref="409069703" role="via" />
+  <member type="way" ref="1371900281" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814094">
+  <member type="way" ref="1371900282" role="from" />
+  <member type="node" ref="409069703" role="via" />
+  <member type="way" ref="1371900281" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814095">
+  <member type="way" ref="1371900281" role="from" />
+  <member type="node" ref="409069703" role="via" />
+  <member type="way" ref="1371900282" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814096">
+  <member type="way" ref="1371900279" role="from" />
+  <member type="node" ref="12703486883" role="via" />
+  <member type="way" ref="1371900282" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814098">
+  <member type="way" ref="1371900278" role="from" />
+  <member type="node" ref="9720203385" role="via" />
+  <member type="way" ref="1371900279" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814099">
+  <member type="way" ref="1371644037" role="from" />
+  <member type="node" ref="12703486877" role="via" />
+  <member type="way" ref="1371900274" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814100">
+  <member type="way" ref="1371644039" role="from" />
+  <member type="node" ref="12700863448" role="via" />
+  <member type="way" ref="1444227374" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814101">
+  <member type="way" ref="1444227375" role="from" />
+  <member type="node" ref="12700863448" role="via" />
+  <member type="way" ref="1371644039" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814102">
+  <member type="way" ref="1371900278" role="from" />
+  <member type="node" ref="12179426914" role="via" />
+  <member type="way" ref="1444227373" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814103">
+  <member type="way" ref="1444227372" role="from" />
+  <member type="node" ref="12179426914" role="via" />
+  <member type="way" ref="1371900278" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814104">
+  <member type="way" ref="1371900275" role="from" />
+  <member type="node" ref="12703486877" role="via" />
+  <member type="way" ref="1371644037" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814105">
+  <member type="way" ref="30343824" role="from" />
+  <member type="node" ref="760280170" role="via" />
+  <member type="way" ref="1371900281" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814106">
+  <member type="way" ref="1371900281" role="from" />
+  <member type="node" ref="760280170" role="via" />
+  <member type="way" ref="1371900280" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814107">
+  <member type="way" ref="1371900280" role="from" />
+  <member type="node" ref="2139416602" role="via" />
+  <member type="way" ref="1525953285" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814108">
+  <member type="way" ref="1525953285" role="from" />
+  <member type="node" ref="2139416602" role="via" />
+  <member type="way" ref="1371900280" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814109">
+  <member type="way" ref="1371900284" role="from" />
+  <member type="node" ref="2139416268" role="via" />
+  <member type="way" ref="1371900283" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814110">
+  <member type="way" ref="1371900283" role="from" />
+  <member type="node" ref="26133569" role="via" />
+  <member type="way" ref="1371900285" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814111">
+  <member type="way" ref="38518224" role="from" />
+  <member type="node" ref="26133569" role="via" />
+  <member type="way" ref="1371900285" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814112">
+  <member type="way" ref="1371900285" role="from" />
+  <member type="node" ref="26133569" role="via" />
+  <member type="way" ref="1371900283" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814113">
+  <member type="way" ref="202733814" role="from" />
+  <member type="node" ref="2139416435" role="via" />
+  <member type="way" ref="1371900285" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814114">
+  <member type="way" ref="203937566" role="from" />
+  <member type="node" ref="2139416074" role="via" />
+  <member type="way" ref="202733814" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814115">
+  <member type="way" ref="1371900276" role="from" />
+  <member type="node" ref="2139416074" role="via" />
+  <member type="way" ref="202733814" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814116">
+  <member type="way" ref="202733814" role="from" />
+  <member type="node" ref="2139416074" role="via" />
+  <member type="way" ref="1371900276" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814117">
+  <member type="way" ref="1371900276" role="from" />
+  <member type="node" ref="2139416396" role="via" />
+  <member type="way" ref="1371900286" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814118">
+  <member type="way" ref="38518220" role="from" />
+  <member type="node" ref="2139416396" role="via" />
+  <member type="way" ref="1371900286" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814119">
+  <member type="way" ref="1454259849" role="from" />
+  <member type="node" ref="13337016568" role="via" />
+  <member type="way" ref="1454259848" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814120">
+  <member type="way" ref="1454259851" role="from" />
+  <member type="node" ref="13337016568" role="via" />
+  <member type="way" ref="1454259849" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814121">
+  <member type="way" ref="1454259848" role="from" />
+  <member type="node" ref="13337016569" role="via" />
+  <member type="way" ref="1454259850" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814122">
+  <member type="way" ref="1454259850" role="from" />
+  <member type="node" ref="13337016569" role="via" />
+  <member type="way" ref="1454259851" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814123">
+  <member type="way" ref="1454259850" role="from" />
+  <member type="node" ref="455735988" role="via" />
+  <member type="way" ref="1454259847" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814124">
+  <member type="way" ref="38518217" role="from" />
+  <member type="node" ref="455735988" role="via" />
+  <member type="way" ref="1454259847" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814125">
+  <member type="way" ref="1454259847" role="from" />
+  <member type="node" ref="455735988" role="via" />
+  <member type="way" ref="1454259850" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814126">
+  <member type="way" ref="1454259844" role="from" />
+  <member type="node" ref="2245088867" role="via" />
+  <member type="way" ref="1454259847" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814127">
+  <member type="way" ref="1454259844" role="from" />
+  <member type="node" ref="1849822908" role="via" />
+  <member type="way" ref="1454259842" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814128">
+  <member type="way" ref="174297822" role="from" />
+  <member type="node" ref="1849822908" role="via" />
+  <member type="way" ref="1454259844" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814129">
+  <member type="way" ref="1454259842" role="from" />
+  <member type="node" ref="1849822908" role="via" />
+  <member type="way" ref="1454259844" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814130">
+  <member type="way" ref="1454259842" role="from" />
+  <member type="node" ref="5638347940" role="via" />
+  <member type="way" ref="1454259843" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814131">
+  <member type="way" ref="174297850" role="from" />
+  <member type="node" ref="1849822906" role="via" />
+  <member type="way" ref="1454259856" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814132">
+  <member type="way" ref="1454259857" role="from" />
+  <member type="node" ref="13337016582" role="via" />
+  <member type="way" ref="1454259845" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814133">
+  <member type="way" ref="1454259858" role="from" />
+  <member type="node" ref="13337016581" role="via" />
+  <member type="way" ref="1454259856" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814134">
+  <member type="way" ref="149539155" role="from" />
+  <member type="node" ref="2126803229" role="via" />
+  <member type="way" ref="1454259845" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20814135">
+  <member type="way" ref="202733808" role="from" />
+  <member type="node" ref="2126803229" role="via" />
+  <member type="way" ref="1454259845" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ </osm>
