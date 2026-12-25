@@ -74,6 +74,57 @@ class NeighbourEyes(MaxPressure):
         return np.clip((cycle - LOST) * need / need.sum(), self.least, self.most)
 
 
+class Checked(NeighbourEyes):
+    """A camera that is not believed any more is treated as broken. The two classes below differ only in how they judge."""
+
+    def __call__(self, world):
+        if self.come is None:
+            self.known = world.blind.copy()                 # these say themselves that they are broken
+        world.blind = self.known | self.judge(world)
+        return super().__call__(world)
+
+
+class Watchful(Checked):
+    """The neighbours check every camera: "we sent you ten cars, and you say that nobody came"."""
+
+    def __init__(self, window=18, enough=5, share=.25, **options):
+        super().__init__(**options)
+        self.window, self.enough, self.share = window, enough, share
+        self.said, self.saw, self.doubt = [], [], None
+
+    def judge(self, world):
+        told = np.array([[self.hears(world, i, side) for side in range(4)] for i in range(world.count)])
+        self.said = [*self.said, world.sent[TRAVEL] * told][-self.window:]          # sent 15 seconds ago, so they should be here
+        self.saw = [*self.saw, world.met * told][-self.window:]
+        said, saw = np.sum(self.said, 0), np.sum(self.saw, 0)
+        if self.doubt is None:
+            self.doubt = np.zeros_like(told)
+        # A doubt needs a clear contradiction, and ends only with a clear agreement
+        self.doubt = np.where(self.doubt, ~((said >= self.enough) & (saw > .5 * said)), (said >= self.enough) & (saw <= self.share * said))
+        return self.doubt.any(1)
+
+
+class CheckedAlone(Checked):
+    """No neighbour. An intersection doubts its own camera when the picture never changes, or when a road stays empty for long."""
+
+    def __init__(self, same=60, empty=400, **options):
+        super().__init__(**options)
+        self.same, self.empty = same, empty
+        self.last = None
+
+    def hears(self, world, i, side):
+        return False
+
+    def judge(self, world):
+        if self.last is None:
+            self.last, self.still, self.nobody = world.all_seen.copy(), np.zeros(world.count), np.zeros((world.count, 4))
+        same = (world.all_seen == self.last).all(1) & (world.all_seen.sum(1) > 0)
+        self.still = np.where(same, self.still + STEP, 0)
+        self.nobody = np.where(world.all_seen.reshape(-1, 4, 2).sum(2) == 0, self.nobody + STEP, 0)
+        self.last = world.all_seen.copy()
+        return (self.still >= self.same) | (self.nobody >= self.empty).any(1)
+
+
 class CoveredEars(NeighbourEyes):
     """The same cycle, but nobody tells anything. The difference between the two is what the neighbours bring."""
 
