@@ -76,7 +76,7 @@ class LateWorld(PlanWorld):
                     self.pool[k] += self.leave / self.leave.sum()
                     continue
                 likely = self.pool[before] + 1e-6
-                turn = np.flatnonzero(self.after[before] == k)              # empty when the simulator lifts a stuck car over a road
+                turn = np.flatnonzero(self.after[before] == k)              # empty when the simulator moves a car over a road
                 if len(turn) and hasattr(self, 'ways'):
                     likely = likely * (.05 + (self.ways[before].argmin(0) == turn[0]))
                 likely /= likely.sum()
