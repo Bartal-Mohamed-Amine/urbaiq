@@ -56,3 +56,11 @@ class MaxPressure(LongestQueue):
             pressure[:, 2 * side] = world.all_seen[:, 2 * side] - 2 * ahead[:, (side + 2) % 4]
             pressure[:, 2 * side + 1] = world.all_seen[:, 2 * side + 1] - ahead[:, (side + 1) % 4]
         return np.stack([pressure[:, a] + pressure[:, b] for a, b in SERVES], axis=1)
+
+
+class SafeMaxPressure(MaxPressure):
+    """Max pressure with the safety timer of real controllers: nobody waits longer than two minutes and a half."""
+
+    def rescue(self, world, choice):
+        late = np.where(world.waited > 150, world.waited, 0)
+        return super().rescue(world, np.where(late.any(1), late.argmax(1), choice))
