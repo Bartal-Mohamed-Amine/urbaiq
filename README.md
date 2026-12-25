@@ -230,6 +230,23 @@ In a busy city, signs and lanes together are the best I have: 23% fewer seconds 
 - **When the city is full, lending lanes hurts.** Both sides of the road are full, so the side that lends its lane loses as much as the other gains. Only sharing the traffic still helps.
 - **The left turns brought nothing.** My first trials had promised 9%, on six cities. A hundred cities say no.
 
+## Level 10: three ideas from doctorates
+
+**Protect the roads that block the others.** A full road is worse than a slow one: its queue reaches the crossroad behind it, and stops cars that go somewhere else. So [no light sends cars into a road that is almost full](urbaiq/protect.py).
+
+**Say less** and **think of the drivers as a crowd.** With signs that change every five seconds, these two brought nothing in my trials. But real signs are often late. So here every driver follows signs [that show the city of five minutes ago](urbaiq/late.py), and everybody goes to the road that *was* empty. Two answers:
+
+- **Say less:** when several turns are almost as good, the sign names them all, and the drivers spread by themselves.
+- **The crowd:** the city imagines the next ten minutes, sees where the crowd would wait, changes the signs, and starts again, four times. It does not know where anybody goes: it guesses, from the turns that the cameras count.
+
+**What counts as success, written before the test,** each on 100 new cities:
+
+| Idea | Rule |
+|---|---|
+| Protect, in a full city | at least 1% faster than max pressure, interval above zero |
+| Say less, with signs 5 minutes late | at least 10% faster than late signs that name the best turn, interval above zero |
+| The crowd, with signs 5 minutes late | at least 10% faster than late signs that name the best turn, interval above zero |
+
 ## What the maths says
 
 I read the research on traffic after level 4, and it explained several of my results. **[MATHS.md](MATHS.md)** goes level by level, with the doctorates on each question.
