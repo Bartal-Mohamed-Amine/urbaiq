@@ -4,7 +4,7 @@ import numpy as np
 import libsumo
 import sumolib
 
-from .city import network
+from .city import SIDE, network
 from .traffic import HOUR, write
 
 STEP, YELLOW, LEAST_GREEN = 5, 3, 10            # seconds
@@ -15,13 +15,17 @@ LOCAL, BORDER = 26, 20                          # numbers seen by the cameras, a
 
 
 class World:
-    def __init__(self, seed, broken=0, cars_per_hour=None, sumo_seed=None, frozen=0, empty=0):
+    def __init__(self, seed, broken=0, cars_per_hour=None, sumo_seed=None, frozen=0, empty=0, dark=0):
         self.file, self.cars = write(seed, cars_per_hour)
         self.seed = seed if sumo_seed is None else sumo_seed
         self.lay_out()
         # Intersections whose cameras do not work during this hour
         self.blind = np.zeros(self.count, bool)
         self.blind[np.random.default_rng([seed, 77]).permutation(self.count)[:broken]] = True
+        if dark:                # a whole square of the city goes silent, for example after a power cut
+            row, column = np.random.default_rng([seed, 76]).integers(0, SIDE - dark + 1, 2)
+            place = np.array([(ord(name[0]) - 65, int(name[1:])) for name in self.names])
+            self.blind |= ((place >= (column, row)) & (place < (column + dark, row + dark))).all(1)
         # Cameras that will freeze: they keep showing the same picture, and nobody is told
         order = np.random.default_rng([seed, 78]).permutation(self.count)
         order = order[~self.blind[order]]
