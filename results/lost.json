@@ -1,0 +1,53 @@
+{
+ "hours": 100,
+ "broken": 8,
+ "seconds_per_car": {
+  "all_arrive": 284.7,
+  "counts_30": 284.6,
+  "counts_60": 290.5,
+  "totals_30": 283.9,
+  "totals_60": 284.7
+ },
+ "counts_30_better_than_all_arrive_percent": {
+  "mean": 0.1,
+  "interval_95": [
+   -0.5,
+   0.6
+  ]
+ },
+ "counts_60_better_than_all_arrive_percent": {
+  "mean": -1.9,
+  "interval_95": [
+   -3.0,
+   -0.9
+  ]
+ },
+ "totals_30_better_than_all_arrive_percent": {
+  "mean": 0.3,
+  "interval_95": [
+   0.0,
+   0.5
+  ]
+ },
+ "totals_60_better_than_all_arrive_percent": {
+  "mean": 0.1,
+  "interval_95": [
+   -0.4,
+   0.5
+  ]
+ },
+ "totals_60_better_than_counts_60_percent": {
+  "mean": 1.7,
+  "interval_95": [
+   0.8,
+   2.7
+  ]
+ },
+ "totals_30_better_than_counts_30_percent": {
+  "mean": 0.1,
+  "interval_95": [
+   -0.5,
+   0.7
+  ]
+ }
+}
