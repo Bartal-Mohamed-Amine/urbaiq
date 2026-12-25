@@ -137,9 +137,27 @@ A message that says *three cars since my last message* is gone for ever when it 
 
 Running totals make the loss disappear. But the damage was smaller than I expected: with simple counts and 60% of the messages lost, the city is only 1.9% slower. The green time depends on *how the traffic is shared* between the roads, and losing messages everywhere hardly changes the shares. Running totals still cost nothing, so they stay.
 
+## Level 7: roads that breathe
+
+In the morning, one side of the road is full and the other is empty. In the evening, it is the opposite. So the empty side lends its middle lane: 2 + 2 lanes become 3 + 1.
+
+Cities that do this change the lane at the same time every day. Here the intersections decide. Those of the same row share what they count, compare the time lost with each choice, and turn their lanes together. A lane opens to one side only when the last car of the other side has left it, and [a test](tests/test_lanes.py) checks this at every step.
+
+Each day has a morning rush and an evening rush, squeezed into two hours. Four ways to use the lanes: **fixed** (2 + 2 all day), a **clock**, each road **alone** with its own cameras, and the roads of a row **together**.
+
+**What counts as success, written before the test,** on 60 new days of each kind:
+
+| Kind of day | The roads together must be |
+|---|---|
+| Usual | at least 10% faster than fixed lanes, and at most 3% slower than the clock (whole 95% interval) |
+| The rush comes late | at least 2% faster than the clock, interval above zero |
+| The rush goes the other way | at least 10% faster than the clock, interval above zero |
+| Holiday, no rush | at most 1% slower than fixed lanes (whole interval) |
+| Usual, with 6 of 16 cameras broken | at least 15% faster than each road alone, interval above zero |
+
 ## What the maths says
 
-I read the research on traffic after level 4, and it explained several of my results.
+I read the research on traffic after level 4, and it explained several of my results. **[MATHS.md](MATHS.md)** goes level by level, with the doctorates on each question.
 
 - **Why level 1 failed.** Max pressure is [proven](https://link.springer.com/10.1007/978-1-4614-6243-9_2) to keep the queues under control whenever any method can (in a simplified model where roads never fill up), using only the queues next to each intersection. There was little left for messages to win.
 - **Why the neighbours can replace a camera.** Finding the traffic of a road that nobody counts, from the roads around it, is a [known problem](https://doi.org/10.1016/j.trb.2012.02.001) with exact answers. That research asks where to put the sensors. Here the sensors have failed, and the lights must go on.
