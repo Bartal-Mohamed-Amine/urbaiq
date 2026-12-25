@@ -1,0 +1,65 @@
+# The maths behind UrbaIQ
+
+Traffic is a serious subject in mathematics, with its own doctorates. This page says which question each level of UrbaIQ touches, what is known, and what this project adds or does not add.
+
+## 1. Which light should be green? (levels 1 to 4)
+
+Think of each road as a queue. Max pressure gives the green to the movement with the largest
+
+> pressure = cars waiting here − cars already waiting on the road after
+
+Varaiya [proved](https://link.springer.com/10.1007/978-1-4614-6243-9_2) in 2013 that if any controller can keep the queues of a city from growing for ever, this one can too, while looking only at the queues next to each intersection. The proof follows the sum of the squares of all the queues and shows that it must come down when it is large (a Lyapunov function).
+
+Doctorates: [Nilsson, Lund, 2019](https://lup.lub.lu.se/record/09c366e7-2e30-4a34-b424-2c16fa613260) proves a similar result for another local rule, and compares it with max pressure in a grid city. [Xu, Minnesota](https://conservancy.umn.edu/items/993052d6-3239-4091-a4c1-cc4c99c46ff0) brings max pressure closer to real streets, with buses.
+
+**For UrbaIQ:** it explains why level 1 failed. When every camera works, there is little left for messages between intersections to win.
+
+## 2. What happens on a road that nobody sees? (levels 2, 3 and 5)
+
+Cars do not vanish. At every intersection,
+
+> cars in = cars out
+
+Enough counted roads give all the others. This is called flow observability. [Ng, 2012](https://doi.org/10.1016/j.trb.2012.02.001) finds how few sensors are needed, from the intersections alone.
+
+Doctorates: [Salari, Calgary, 2019](https://prism.ucalgary.ca/handle/1880/111190) places sensors so that the city can still be read when some fail. [A dissertation at UC Irvine](https://its.uci.edu/?p=80342) finds unhealthy sensors by the way they break the conservation of cars.
+
+**For UrbaIQ:** finding liars with the conservation of cars is a known idea. This project connects it to the lights: it measures what the city gains when the neighbours take over.
+
+## 3. How does a queue move? (not used yet)
+
+Seen from far, cars flow like a fluid whose speed depends on its density ρ:
+
+> ∂ρ/∂t + ∂f(ρ)/∂x = 0
+
+A queue is a shock wave of this equation (Lighthill, Whitham and Richards, 1955 and 1956).
+
+Doctorates: [Delle Monache, Nice, 2014](https://theses.fr/2014NICE4056/abes) studies junctions and who should have priority. [Costeseque, Paris-Est, 2014](https://theses.fr/2014PEST1081/abes) uses Hamilton-Jacobi equations on networks. [Singh, Kaiserslautern, 2006](https://kluedo.ub.rptu.de/files/1772/thesis.pdf) chooses how to share traffic between roads.
+
+**For UrbaIQ:** the simulator moves every car one by one, so this equation is not needed to run it. It would help to predict when a wave reaches the next light.
+
+## 4. How many cars can a city hold?
+
+[Geroliminis and Daganzo](https://escholarship.org/uc/item/1b07t4q7) measured in Yokohama that a large part of a city has one curve: more cars means more movement, up to a point. After it, more cars means less.
+
+Doctorates: [Geroliminis, Berkeley, 2007](https://escholarship.org/uc/item/5wg9j6z7) on this curve. [Ramezani, EPFL, 2014](https://infoscience.epfl.ch/record/203612) on holding cars at the edge of a full zone. [Saeedmanesh, EPFL, 2018](https://infoscience.epfl.ch/entities/publication/a077f945-6491-4e20-9c1e-b775e3d1b0ff/thesisdetails) on cutting a city into good zones.
+
+**For UrbaIQ:** my city also stops gaining when more cars come. Holding cars at the edge of districts did not help in my trials.
+
+## 5. Can closing a road help everybody?
+
+Yes. Every driver takes the way that is best for himself, and the result can be worse for all (Braess, 1968).
+
+Doctorate: [Roughgarden, Cornell, 2002](https://www.timroughgarden.org/papers/thesis.pdf) measures how much selfish choices cost. He also showed that finding which roads to close is [hard even for a computer](https://www.cs.cornell.edu/timr/papers/nd_hard_full.pdf).
+
+**For UrbaIQ:** I tried it on 12 random model cities where drivers choose their way. Closing the best roads saved 0.5% at most, and often nothing.
+
+## 6. Who gets the lane in the middle? (level 7)
+
+The time lost on a road climbs with the fourth power of how full it is (the BPR curve, 1964):
+
+> time = free time × (1 + 0.15 × (cars / capacity)⁴)
+
+So a lane is worth far more on the full side than on the empty one. [Wollenstein-Betech and others, 2021](https://arxiv.org/abs/2107.06937) choose the best lanes to turn in a whole network. [Hausknecht and others, 2011](https://www.cs.utexas.edu/~chiu/papers/Hausknecht11Dynamic-original.pdf) already let lanes follow the traffic live.
+
+**For UrbaIQ:** lending lanes is a known idea, and so is doing it live. The question here is another one: does it still work **when cameras are broken**, if the roads decide together?
