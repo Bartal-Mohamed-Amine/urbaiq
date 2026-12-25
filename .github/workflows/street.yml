@@ -1,0 +1,37 @@
+name: Street
+
+# Level 11: signs in real streets, on hours that nothing else uses. Started by hand.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  hours:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      matrix:
+        case: [busy, quiet]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: grep -v torch requirements.txt | pip install -r /dev/stdin
+      - run: python -m urbaiq.street results 100 ${{ matrix.case }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "street-${{ matrix.case }}", path: results}
+  keep:
+    needs: hours
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: results, merge-multiple: true}
+      - name: Keep the results on their own branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan results-only && git rm -rfq --cached . && git add -f results
+          git commit -qm "Street of ${GITHUB_SHA::7}" && git push -f origin results-only:results-street
