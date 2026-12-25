@@ -17,9 +17,7 @@ class Fixed:
         return np.searchsorted(self.times, now, side='right')
 
 
-def rescue(world, choice):
-    """An intersection that sees nothing goes back to a fixed cycle, as real ones do."""
-    return np.where(world.blind, Fixed()(world), choice)
+BACKUP = Fixed(40, 7)          # the best of six cycles, tried on hours that no test uses
 
 
 class LongestQueue:
@@ -34,7 +32,11 @@ class LongestQueue:
     def __call__(self, world):
         scores = self.scores(world)
         scores[np.arange(world.count), world.phase] += self.stay
-        return rescue(world, scores.argmax(1))
+        return self.rescue(world, scores.argmax(1))
+
+    def rescue(self, world, choice):
+        """An intersection that sees nothing goes back to a fixed cycle, as real ones do."""
+        return np.where(world.blind, BACKUP(world), choice)
 
 
 class MaxPressure(LongestQueue):
