@@ -1,0 +1,41 @@
+{
+ "hours": 100,
+ "seconds_per_car": {
+  "on_time": 247.8,
+  "late": 368.6,
+  "late_say_less": 300.8,
+  "late_crowd": 292.3
+ },
+ "late_better_than_on_time_percent": {
+  "mean": -47.7,
+  "interval_95": [
+   -52.5,
+   -43.4
+  ],
+  "hours_won": 0
+ },
+ "late_say_less_better_than_late_percent": {
+  "mean": 17.6,
+  "interval_95": [
+   15.7,
+   19.4
+  ],
+  "hours_won": 98
+ },
+ "late_crowd_better_than_late_percent": {
+  "mean": 19.6,
+  "interval_95": [
+   17.4,
+   21.9
+  ],
+  "hours_won": 96
+ },
+ "late_say_less_better_than_late_crowd_percent": {
+  "mean": -3.6,
+  "interval_95": [
+   -5.8,
+   -1.4
+  ],
+  "hours_won": 33
+ }
+}

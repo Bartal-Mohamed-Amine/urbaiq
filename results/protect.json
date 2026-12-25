@@ -1,0 +1,15 @@
+{
+ "hours": 100,
+ "seconds_per_car": {
+  "max_pressure": 485.9,
+  "protect": 486.7
+ },
+ "protect_better_than_max_pressure_percent": {
+  "mean": -0.2,
+  "interval_95": [
+   -0.8,
+   0.4
+  ],
+  "hours_won": 40
+ }
+}
