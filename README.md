@@ -18,6 +18,7 @@ The city is a grid of 16 intersections in [SUMO](https://eclipse.dev/sumo/), a t
 | When a camera is broken, can the neighbours replace it? | **Yes.** Up to 9% less travel time than the usual backup |
 | When a camera lies, can the neighbours catch it? | **Yes.** In about a minute, and the city stays almost normal |
 | When a whole district goes silent, can equations find its traffic? | **A little.** 1.5% better than only asking the neighbours |
+| Can the empty side of a road lend a lane to the full side? | **Yes.** 23% less travel time, and 44% less than roads that decide alone when cameras break |
 | When 60% of the messages are lost, does it still work? | **Yes.** No difference, if each message carries a running total |
 
 Seconds that a car needs to cross the city, on average over 60 hours of traffic:
@@ -145,15 +146,30 @@ Cities that do this change the lane at the same time every day. Here the interse
 
 Each day has a morning rush and an evening rush, squeezed into two hours. Four ways to use the lanes: **fixed** (2 + 2 all day), a **clock**, each road **alone** with its own cameras, and the roads of a row **together**.
 
-**What counts as success, written before the test,** on 60 new days of each kind:
+![The same road with fixed lanes, in the morning and in the evening](docs/lanes.svg)
 
-| Kind of day | The roads together must be |
-|---|---|
-| Usual | at least 10% faster than fixed lanes, and at most 3% slower than the clock (whole 95% interval) |
-| The rush comes late | at least 2% faster than the clock, interval above zero |
-| The rush goes the other way | at least 10% faster than the clock, interval above zero |
-| Holiday, no rush | at most 1% slower than fixed lanes (whole interval) |
-| Usual, with 6 of 16 cameras broken | at least 15% faster than each road alone, interval above zero |
+Seconds that a car needs to cross the city, on 60 new days of each kind:
+
+| Kind of day | Fixed | Clock | Each road alone | **Together** |
+|---|---|---|---|---|
+| Usual | 313 | 237 | 242 | **237** |
+| The rush comes late | 294 | 254 | 236 | **232** |
+| The rush goes the other way | 314 | 331 | 241 | **237** |
+| Holiday, no rush | 200 | 196 | 200 | **200** |
+| Usual, with 6 of 16 cameras broken | 635 | 302 | 619 | **323** |
+
+| Rule written before the test | Result | |
+|---|---|---|
+| Usual: at least 10% faster than fixed lanes | 22.9% (between 21.1 and 24.7) | Passed |
+| Usual: at most 3% slower than the clock | the same (between 0.4% slower and 0.6% faster) | Passed |
+| Late rush: at least 2% faster than the clock | 8.0% (between 6.2 and 9.9) | Passed |
+| Rush the other way: at least 10% faster than the clock | 26.8% (between 24.6 and 29.0) | Passed |
+| Holiday: at most 1% slower than fixed lanes | the same | Passed |
+| 6 broken cameras: at least 15% faster than each road alone | 44.0% (between 40.6 and 47.2) | Passed |
+
+When every camera works, a road can decide almost as well alone: talking brings less than 2%. **When cameras break, talking is what saves the city.** A road next to a blind crossroad cannot compare its two sides, so it never lends its lane, and one stuck road is enough to block its row. Together, the crossroads that still see decide for the blind ones.
+
+The clock keeps one win: on a usual day with broken cameras, it is 7% faster, because it needs no camera at all. A real city should keep it as a last resort.
 
 ## What the maths says
 
@@ -178,6 +194,8 @@ I read the research on traffic after level 4, and it explained several of my res
 - The usual flow of a road and the share of cars that turn were set by hand for this city.
 - The faults are simple. A camera that miscounts a little would be harder to catch.
 
+- In level 7, drivers keep the way they had planned. Real ones would move to the road with three lanes. The tide only goes between west and east, and only these roads lend lanes.
+
 ## Next
 
 A real neighbourhood instead of a grid, with its real streets. Then messages from somebody who lies.
@@ -194,8 +212,9 @@ python -m urbaiq.trust results 60    # level 3: cameras that lie
 python -m urbaiq.whole results 60    # level 4: everything together
 python -m urbaiq.district results 200  # level 5: a silent district
 python -m urbaiq.lost results 100    # level 6: lost messages
+python -m urbaiq.tides results 60 usual  # level 7: lanes that change direction
 ```
 
-The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist), [`results-trust`](../../tree/results-trust), [`results-whole`](../../tree/results-whole), [`results-district`](../../tree/results-district) and [`results-lost`](../../tree/results-lost).
+The full numbers are on the branches [`results`](../../tree/results), [`results-resist`](../../tree/results-resist), [`results-trust`](../../tree/results-trust), [`results-whole`](../../tree/results-whole), [`results-district`](../../tree/results-district), [`results-lost`](../../tree/results-lost) and [`results-tides`](../../tree/results-tides).
 
 MIT license.
