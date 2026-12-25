@@ -3,7 +3,7 @@ import pytest
 
 from urbaiq.city import gates, paths
 from urbaiq.compare import interval
-from urbaiq.eyes import CoveredEars, NeighbourEyes
+from urbaiq.eyes import CheckedAlone, CoveredEars, NeighbourEyes, Watchful
 from urbaiq.mind import INPUTS, SIZE, choose, see, think
 from urbaiq.traffic import write
 from urbaiq.usual import Fixed, MaxPressure
@@ -154,3 +154,26 @@ def test_the_busy_road_gets_more_green():
     act.come, act.left = np.array([[.2, 1.5, .2, 1.5]]), np.array([[.04, .3, .04, .3]])
     greens = act.greens(0)
     assert greens[2] > 1.5 * greens[0]
+
+
+def test_neighbours_catch_a_frozen_camera_and_accuse_nobody_else():
+    world, act = World(4, cars_per_hour=5000, frozen=2).start(), Watchful()
+    for _ in range(300):
+        world.step(act(world))
+        if world.second <= world.fault_at:
+            assert not world.blind.any()
+    assert (world.blind == world.freezes).all()
+
+
+def test_a_frozen_camera_really_shows_an_old_picture():
+    world = World(4, cars_per_hour=5000, frozen=2).start()
+    drive(world, Fixed(), 130)
+    picture = world.all_seen[world.freezes].copy()
+    drive(world, Fixed(), 30)
+    assert (world.all_seen[world.freezes] == picture).all()
+    assert (world.seen[world.freezes] != picture).any()
+
+
+def test_the_rival_without_neighbours_hears_nothing():
+    world = World(4, cars_per_hour=5000, frozen=2).start()
+    assert not any(CheckedAlone().hears(world, i, side) for i in range(world.count) for side in range(4))
