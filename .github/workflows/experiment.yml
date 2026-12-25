@@ -1,11 +1,9 @@
 name: Experiment
 
 # Ten trainings at the same time (two brains, five tries each), then every method on the same unseen hours.
+# It is started by hand, so that a small change of the code does not erase a result.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [urbaiq/**, .github/workflows/experiment.yml]
 
 permissions:
   contents: write
