@@ -4,11 +4,15 @@ It does not try to guess every car. That was tried: a wrong guess makes a queue 
 corrects. It keeps a cycle that forgets nobody, and the neighbours tell how to share it: how many cars they sent to me,
 and how many came out of my green lights.
 """
+from pathlib import Path
+
 import numpy as np
 
+from .mind import Trained
 from .usual import MaxPressure
 from .world import LEAST_GREEN, STEP
 
+BRAINS = Path(__file__).parent.parent / 'brains'
 PASS = np.array([.95, .5])      # cars per second through a green light: straight and right on two lanes, left on one
 TRAVEL = 3                      # steps of five seconds that a car needs to reach the camera of the next intersection
 LOST = 16                       # seconds of each cycle when nobody passes
@@ -35,7 +39,7 @@ class NeighbourEyes(MaxPressure):
             self.left = np.full((n, 4), USUAL * STEP * USUAL_LEFT)      # those that turn left
             self.lights = [np.zeros(n, int)] * (TRAVEL + 1)
             self.ends = np.zeros(n)
-        choice = super().__call__(world)
+        choice = self.usual(world)
         for i in np.flatnonzero(world.blind):
             self.listen(world, i)
             choice[i] = world.phase[i]
@@ -44,6 +48,10 @@ class NeighbourEyes(MaxPressure):
                 self.ends[i] = world.second + 3 + self.greens(i)[choice[i]]
         self.lights = [world.phase.copy(), *self.lights[:-1]]
         return choice
+
+    def usual(self, world):
+        """What to do where the camera works."""
+        return MaxPressure.__call__(self, world)
 
     def rescue(self, world, choice):
         return choice                   # the blind ones are treated above
@@ -130,3 +138,14 @@ class CoveredEars(NeighbourEyes):
 
     def hears(self, world, i, side):
         return False
+
+
+class Whole(Watchful):
+    """The best pieces together: a brain that learned alone where the camera is trusted, and the neighbours everywhere else."""
+
+    def __init__(self, brain=BRAINS / 'alone-0.npz', **options):
+        super().__init__(**options)
+        self.brain = Trained(brain)
+
+    def usual(self, world):
+        return self.brain(world)
