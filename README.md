@@ -33,7 +33,17 @@ It is compared with two others, on 100 hours of traffic that nothing else uses, 
 
 **What counts as success, written before the test.** With 4 and with 8 broken cameras: at least 3% less travel time than the usual backup, at least 2% less than covered ears, and every 95% interval above zero.
 
-### What did not work
+## Level 3: neighbours catch the liars
+
+A broken camera that says so is the easy case. A **frozen** camera keeps showing the same picture. The light believes it, always gives green to the same road, and the queues reach the next intersections. In my first tries, two frozen cameras out of 16 made the average trip four times longer.
+
+But the neighbours know better: *we sent you ten cars, and you say that nobody came.* A camera that contradicts them is not believed any more, and its intersection becomes a blind one, helped by level 2.
+
+Two faults: 2 cameras that freeze, and 4 cameras that show one road as empty. The rivals are strong on purpose: max pressure with the safety timer of real controllers, and an intersection that **checks itself alone** (a picture that never changes, a road that stays empty for too long), with the best of five settings.
+
+**What counts as success, written before the test,** on 60 hours that nothing else uses: for both faults, at least 3% less travel time than checking alone, with the 95% interval above zero. And without any fault, at most 0.5% slower than plain max pressure.
+
+## What did not work
 
 - **Guessing the hidden queues.** A small neural network learned to guess them from the messages, and its guesses were decent. But when it guessed a queue too small, it stopped serving it, the queue grew, and it never found out. Cars lost 25% more time than with the usual backup.
 - **Holding the green for a group of cars that a neighbour announces.** Slightly worse than not holding it.
@@ -55,6 +65,7 @@ python -m pytest
 python -m urbaiq.learn border 0      # one training
 python -m urbaiq.compare results 40  # every method on the same hours
 python -m urbaiq.resist results 100  # more and more broken cameras
+python -m urbaiq.trust results 60    # cameras that lie
 ```
 
 MIT license.
