@@ -10,10 +10,10 @@ import sumo
 import sumolib
 
 os.environ.setdefault('SUMO_HOME', sumo.SUMO_HOME)
-SIDE = 4            # intersections on each side
+SIDE = int(os.environ.get('URBAIQ_SIDE', 4))     # intersections on each side
 ROAD = 250          # metres between two intersections
 HERE = Path(os.environ.get('URBAIQ_CACHE', Path(__file__).parent.parent / 'cache'))
-NET = HERE / 'city.net.xml'
+NET = HERE / f'city{SIDE}.net.xml'
 
 
 def build():

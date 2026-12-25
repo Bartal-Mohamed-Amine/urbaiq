@@ -2,7 +2,7 @@
 import math
 import random
 
-from .city import HERE, build, gates, paths
+from .city import HERE, SIDE, build, gates, paths
 
 HOUR = 3600
 SIDES = ('west', 'east', 'south', 'north')
@@ -11,15 +11,15 @@ OPPOSITE = {'west': 'east', 'east': 'west', 'south': 'north', 'north': 'south'}
 
 def write(seed, cars_per_hour=None):
     """Write the cars of one hour, and return the file with their number."""
-    file = HERE / f'traffic-{seed}-{cars_per_hour}.rou.xml'
+    file = HERE / f'traffic{SIDE}-{seed}-{cars_per_hour}.rou.xml'
     rng = random.Random(f'traffic {seed}')
-    level = cars_per_hour or rng.uniform(3000, 6500)
+    level = cars_per_hour or rng.uniform(3000, 6500) * SIDE / 4      # as many cars for each gate, in any size of city
     main, peak = rng.choice(SIDES), rng.uniform(900, 2700)
     lean = rng.uniform(.25, .55)                    # share of cars that follow the rush
     waves = rng.uniform(0, .8)                      # how much the cars arrive in groups
     period, phase = rng.uniform(80, 160), rng.uniform(0, 100)
     doors, lines, second = gates(), [], 0.0
-    favourite = {way: rng.choices(range(4), [1, 1, 1, 3])[0] for way in SIDES}
+    favourite = {way: rng.choices(range(SIDE), [1] * (SIDE - 1) + [3])[0] for way in SIDES}
     top = level / HOUR * 1.5 * (1 + waves)
     while True:
         second += rng.expovariate(top)
