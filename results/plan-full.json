@@ -1,0 +1,42 @@
+{
+ "hours": 100,
+ "seconds_per_car": {
+  "phones_only": 619.0,
+  "signs": 477.2,
+  "lanes": 669.0,
+  "signs_and_lanes": 484.0,
+  "everything": 488.2
+ },
+ "signs_and_lanes_better_than_signs_percent": {
+  "mean": -1.8,
+  "interval_95": [
+   -4.7,
+   0.9
+  ],
+  "hours_won": 50
+ },
+ "signs_and_lanes_better_than_lanes_percent": {
+  "mean": 25.2,
+  "interval_95": [
+   22.1,
+   28.2
+  ],
+  "hours_won": 93
+ },
+ "everything_better_than_signs_and_lanes_percent": {
+  "mean": -1.9,
+  "interval_95": [
+   -4.8,
+   1.0
+  ],
+  "hours_won": 50
+ },
+ "everything_better_than_phones_only_percent": {
+  "mean": 18.4,
+  "interval_95": [
+   14.7,
+   21.9
+  ],
+  "hours_won": 87
+ }
+}
