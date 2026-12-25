@@ -1,0 +1,6 @@
+eclipse-sumo==1.29.0.1
+libsumo==1.29.0.1
+sumolib==1.29.0
+numpy>=2
+torch>=2.6
+pytest>=8
