@@ -63,3 +63,17 @@ The time lost on a road climbs with the fourth power of how full it is (the BPR 
 So a lane is worth far more on the full side than on the empty one. [Wollenstein-Betech and others, 2021](https://arxiv.org/abs/2107.06937) choose the best lanes to turn in a whole network. [Hausknecht and others, 2011](https://www.cs.utexas.edu/~chiu/papers/Hausknecht11Dynamic-original.pdf) already let lanes follow the traffic live.
 
 **For UrbaIQ:** lending lanes is a known idea, and so is doing it live. The question here is another one: does it still work **when cameras are broken**, if the roads decide together? In my tests, yes: they are 44% faster than roads that decide alone.
+
+## 7. Who should go left, and who should go right? (level 8)
+
+Wardrop named the two sides of this question in 1952. **User equilibrium:** no driver can gain by changing his way. This is what phones lead to. **System optimum:** the total time of everybody is the smallest. The gap between the two is the price of anarchy.
+
+To move from the first to the second, each driver should see not only the time of a road, but also what he costs to the others:
+
+> cost shown = time + cars on the road × how much one more car slows them
+
+UrbaIQ uses a simple version: each car already on a road counts for three more seconds.
+
+Known work: [Zaidi, Kulcsár and Wymeersch, 2016](https://research.chalmers.se/en/publication/512008) guide cars and lights together, with the rules of communication networks. [Han and others](https://arxiv.org/abs/1809.05933) study electronic signs over many days, and warn that they can make things worse in the long run, because drivers adapt.
+
+**For UrbaIQ:** the price of anarchy is small in my cities, 1.9%. The big gain is somewhere else: signs reach the drivers that phones do not.
